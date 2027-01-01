@@ -18,6 +18,8 @@ This register tracks the mechanical sources for R06A, R06B, AUX5-R01, and CAN34-
 
 Three UNO Q mounting centers and the board outline registered the artwork to the STEP. The fourth mounting center in the Allegro layout differs from the STEP reference by 0.25 mm in X in the assembled orientation. The STEP controls the mechanical holes and the mating checks. Use the supplied [dimensioned CAD drawings](Modular-OBD-R06-Fit-Drawings.pdf) for nominal enclosure review and confirm the actual board before finalizing retention.
 
+The mated and exploded render overlays use the Arduino top-side pads at their published positions. Small omitted packages use footprint-based visual envelopes. The dimensional files use the STEP solids and original mounting geometry. [Render detail counts](../docs/evidence/UNO-Q-Render-Detail.json)
+
 ## Update order
 
 Update the KiCad PCB, schematic and parts data together. Check the current placement against the source drawings before regenerating the populated STEP. Re-export the relevant fabrication and placement files when the PCB revision changes. Regenerate the drawings and views from those same input revisions and publish them in the same GitHub update. The [Fusion refresh script](README.md#open-the-current-version-in-fusion) resolves the published model from the same commit as its [SHA-256 manifest](../SHA256SUMS.txt).

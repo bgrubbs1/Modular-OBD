@@ -8,16 +8,13 @@ import hashlib
 import json
 import re
 import tempfile
-from pathlib import Path
+from pathlib import Path, PurePosixPath
+from urllib.parse import quote
 from urllib.request import Request, urlopen
 
 REPOSITORY = "bgrubbs1/Modular-OBD"
-MODELS = {
-    "mated": "mechanical/Modular-OBD-R06-UNO-Q-Mated-Detail.step",
-    "standalone": "mechanical/Modular-OBD-R06-Standalone-Detail.step",
-    "exploded": "mechanical/Modular-OBD-R06-UNO-Q-Exploded-Detail.step",
-    "expansion": "mechanical/Modular-OBD-R06-Expansion-Fit.step",
-}
+VIEWS = ("mated", "standalone", "exploded", "expansion")
+CATALOG = "mechanical/fusion-models.json"
 
 
 def open_url(url, accept):
@@ -25,9 +22,18 @@ def open_url(url, accept):
     return urlopen(request, timeout=30)
 
 
+def file_digest(manifest, filename):
+    records = (line.split(maxsplit=1) for line in manifest.splitlines() if line.strip())
+    matching = [digest for digest, path in records if path == filename]
+    if len(matching) != 1 or not re.fullmatch(r"[0-9a-f]{64}", matching[0]):
+        raise ValueError(f"Invalid or missing SHA-256 entry for {filename}.")
+    return matching[0]
+
+
 def fetch_model(view, directory):
     """Return the local STEP and its immutable GitHub source and digest."""
-    relative_path = MODELS[view]
+    if view not in VIEWS:
+        raise ValueError(f"Unknown Modular OBD view {view}.")
     with open_url(f"https://api.github.com/repos/{REPOSITORY}/commits/main",
                   "application/vnd.github+json") as response:
         commit = json.load(response)["sha"]
@@ -37,22 +43,28 @@ def fetch_model(view, directory):
     raw_root = f"https://raw.githubusercontent.com/{REPOSITORY}/{commit}"
     with open_url(f"{raw_root}/SHA256SUMS.txt", "text/plain") as response:
         manifest = response.read().decode("utf-8")
-    records = (line.split(maxsplit=1) for line in manifest.splitlines() if line.strip())
-    matching = [digest for digest, path in records if path == relative_path]
-    if len(matching) != 1 or not re.fullmatch(r"[0-9a-f]{64}", matching[0]):
-        raise ValueError(f"Invalid or missing SHA-256 entry for {relative_path}.")
+    catalog_sha = file_digest(manifest, CATALOG)
+    with open_url(f"{raw_root}/{CATALOG}", "application/json") as response:
+        catalog_bytes = response.read()
+    if hashlib.sha256(catalog_bytes).hexdigest() != catalog_sha:
+        raise ValueError("The CAD index does not match the public manifest.")
+    relative_path = json.loads(catalog_bytes)["views"][view]
+    path = PurePosixPath(relative_path)
+    if path.parts[:1] != ("mechanical",) or ".." in path.parts or path.suffix != ".step":
+        raise ValueError(f"Invalid CAD source path {relative_path}.")
+    expected = file_digest(manifest, relative_path)
 
     model = directory / Path(relative_path).name
     digest = hashlib.sha256()
-    with open_url(f"{raw_root}/{relative_path}", "application/octet-stream") as response:
+    with open_url(f"{raw_root}/{quote(relative_path)}", "application/octet-stream") as response:
         with model.open("wb") as output:
             while chunk := response.read(256 * 1024):
                 output.write(chunk)
                 digest.update(chunk)
-    if digest.hexdigest() != matching[0]:
+    if digest.hexdigest() != expected:
         raise ValueError("The STEP file SHA-256 does not match the public manifest.")
 
-    return model, commit, f"https://github.com/{REPOSITORY}/blob/{commit}/{relative_path}", matching[0]
+    return model, commit, f"https://github.com/{REPOSITORY}/blob/{commit}/{relative_path}", expected
 
 
 def run(_context):
@@ -66,7 +78,7 @@ def run(_context):
     if canceled:
         return
     view = view.strip().casefold()
-    if view not in MODELS:
+    if view not in VIEWS:
         ui.messageBox("Enter mated, standalone, exploded, or expansion.")
         return
 

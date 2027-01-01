@@ -18,7 +18,7 @@ The plug-inclusive envelope is **99.25 × 53.34 × 25.61 mm** standalone and **9
 2. In Fusion, open **Utilities → Scripts and Add-Ins** and add that folder as a script.
 3. Run **Open Latest Modular OBD**. Choose `mated`, `standalone`, `exploded`, or `expansion`.
 
-The script resolves GitHub `main` to a commit, checks the selected STEP against that commit’s SHA-256 manifest, and opens a new Fusion design. It records the source URL, hash, and commit. Run the script again to refresh.
+The script resolves GitHub `main` to a commit, verifies that commit’s [model index](fusion-models.json) and the selected STEP against the SHA-256 manifest, and opens a new Fusion design. It records the source URL, hash, and commit. Select **Open Latest Modular OBD** again to pick up a published revision. Maintainers update the model index when releasing a new assembly.
 
 ## Expansion stack and individual boards
 

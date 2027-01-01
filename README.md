@@ -19,7 +19,7 @@ Both boards passed KiCad electrical, routing, and schematic parity checks. Stand
 | --- | --- |
 | ![R06A and R06B mated to the official Arduino UNO Q model](media/modular-obd-r06-mated.png) | ![Exploded view showing R06A, R06B, retaining hardware, and the optional Arduino UNO Q](media/modular-obd-r06-exploded.png) |
 
-The modeled PCB face gap between R06A and R06B is **3.60 mm**. Including the J1962 plug, the stack measures **99.25 × 53.34 × 25.61 mm** standalone and **99.25 × 53.34 × 32.71 mm** with the UNO Q. Four aligned fasteners retain the boards and carry the spacer sleeves. The models use the official Arduino ABX00162 STEP for mating geometry and Arduino’s Allegro layout for additional board detail. [Fit measurements](docs/verification.md)
+The modeled PCB face gap between R06A and R06B is **3.60 mm**. Including the J1962 plug, the stack measures **99.25 × 53.34 × 25.61 mm** standalone and **99.25 × 53.34 × 32.71 mm** with the UNO Q. Four aligned fasteners retain the boards and carry the spacer sleeves. The models use the official Arduino ABX00162 STEP for mating geometry and Arduino’s Allegro layout for additional board detail. The renders show the top pad layout and visual outlines for small passive packages. [Fit measurements](docs/verification.md)
 
 [Fusion and STEP assemblies](mechanical/README.md) · [Dimensioned drawings](mechanical/Modular-OBD-R06-Fit-Drawings.pdf) · [Component model sources](mechanical/Component-Model-Sources.md) · [Open current CAD in Fusion](mechanical/README.md#open-the-current-version-in-fusion)
 

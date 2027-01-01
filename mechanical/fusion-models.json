@@ -1,0 +1,9 @@
+{
+  "revision": "R06",
+  "views": {
+    "mated": "mechanical/Modular-OBD-R06-UNO-Q-Mated-Detail.step",
+    "standalone": "mechanical/Modular-OBD-R06-Standalone-Detail.step",
+    "exploded": "mechanical/Modular-OBD-R06-UNO-Q-Exploded-Detail.step",
+    "expansion": "mechanical/Modular-OBD-R06-Expansion-Fit.step"
+  }
+}
