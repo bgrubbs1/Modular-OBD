@@ -38,4 +38,4 @@ The nominal fit check modeled the board bodies, connector engagement, screw head
 3. Capture simultaneous synthetic traffic on both CAN channels and measure drops.
 4. Verify connector seating, threaded assembly retention, and cable access on populated hardware.
 
-The snapshot contains hardware design and fabrication data. A validated M463 firmware image, vehicle compatibility, and sustained capture rates have yet to be demonstrated for this revision.
+The [M463 receive-only firmware and CANExplorer bridge](../firmware/m0-r06/README.md) passed synthetic capture tests. USB enumeration on the populated board, vehicle compatibility and sustained capture rates remain unverified.

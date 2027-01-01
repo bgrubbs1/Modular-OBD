@@ -11,7 +11,7 @@ Modular OBD is a compact, two-board USB vehicle-data acquisition prototype. The 
 | [R06A](hardware/R06A/M0-R06A-USB-CAN.kicad_pro) | Nuvoton M463SGCAE, USB-C, two isolated CAN FD channels, J1962 plug | 80.00 × 53.34 × 1.60 mm | 4 |
 | [R06B](hardware/R06B/M0-R06B-STACK.kicad_pro) | Stack connector, UNO Q mating headers, isolated one-way log link | 61.50 × 53.34 × 1.60 mm | 2 |
 
-Both boards passed KiCad electrical, routing, and schematic parity checks. Standalone USB capture, physical mating, and operation on a vehicle still need bench validation.
+Both boards passed KiCad electrical, routing, and schematic parity checks. The [R06 USB firmware and CANExplorer bridge](firmware/m0-r06/README.md) passed synthetic two- and four-channel capture tests. Standalone USB on hardware, physical mating, and operation on a vehicle still need bench validation.
 
 ## Arduino UNO Q
 
