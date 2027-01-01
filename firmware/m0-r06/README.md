@@ -21,6 +21,8 @@ The build emits ELF, BIN, Intel HEX, linker maps and BIN hashes. `--bench-id` re
 
 ## CANExplorer on Windows
 
+For PC installs and software contributions, use the [dedicated Modular OBD Software repository](https://github.com/bgrubbs1/Modular-OBD-Software). It provides a portable Windows setup and launchers for one, two or four channels. The firmware snapshot below documents the original bridge for this revision.
+
 The [local bridge](usb_bridge.py) needs [PyUSB and libusb-package](requirements-host.txt). With the R06A powered from a data-capable USB-C connection, start the bridge from the repo root.
 
 ```powershell

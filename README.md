@@ -13,6 +13,8 @@ Modular OBD is a compact, two-board USB vehicle-data acquisition prototype. The 
 
 Both boards passed KiCad electrical, routing, and schematic parity checks. The [R06 USB firmware and CANExplorer bridge](firmware/m0-r06/README.md) passed synthetic two- and four-channel capture tests. Standalone USB on hardware, physical mating, and operation on a vehicle still need bench validation.
 
+Install the PC capture bridge from the [Modular OBD Software repository](https://github.com/bgrubbs1/Modular-OBD-Software). It contains the Windows installer, single- and multi-channel launchers, and the software contribution guide.
+
 ## Arduino UNO Q
 
 | Mated assembly | Exploded assembly |
