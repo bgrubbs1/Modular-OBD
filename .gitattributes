@@ -11,3 +11,5 @@ SHA256SUMS.txt text eol=lf
 *.f3d binary
 media/*.png binary
 tools/** text eol=lf
+*.dxf binary
+*.pdf binary

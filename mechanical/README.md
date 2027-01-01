@@ -22,7 +22,7 @@ The script resolves GitHub `main` to a commit, checks the selected STEP against 
 
 ## Expansion stack and individual boards
 
-The nominal [R06 + UNO Q + AUX5-R01 + CAN34-R02 fit model](Modular-OBD-R06-Expansion-Fit.step) measures **99.25 × 53.34 × 49.14 mm** including the vehicle plug. The add-ons use four common mounting axes and 9.00 mm and 8.50 mm PCB face gaps. The latter leaves at least 8.50 mm from AUX5 board copper to CAN34 isolated board copper. Check fitted connectors, cables, and fastener engagement on a populated stack. [Mechanical fit](../docs/evidence/R06-Expansion-Fit.json) · [Interboard copper check](../docs/evidence/R06-Expansion-Copper-Fit.json)
+The nominal [R06 + UNO Q + AUX5-R01 + CAN34-R02 fit model](Modular-OBD-R06-Expansion-Fit.step) ([Fusion](Modular-OBD-R06-Expansion-Fit.f3d)) measures **99.25 × 53.34 × 49.14 mm** including the vehicle plug. The add-ons use four common mounting axes and 9.00 mm and 8.50 mm PCB face gaps. The latter leaves at least 8.50 mm from AUX5 board copper to CAN34 isolated board copper. Check fitted connectors, cables, and fastener engagement on a populated stack. [Mechanical fit](../docs/evidence/R06-Expansion-Fit.json) · [Interboard copper check](../docs/evidence/R06-Expansion-Copper-Fit.json)
 
 | Board | Models |
 | --- | --- |
