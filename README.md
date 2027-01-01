@@ -1,47 +1,45 @@
 # Modular OBD
 
-Modular OBD is a compact, two-board USB vehicle-data acquisition prototype. The R06A carrier has two isolated CAN FD channels and is designed for direct USB-C capture to a computer. The R06B companion lets the same stack mate with an optional Arduino UNO Q for local decoding, logging, and analysis.
+Modular OBD is a compact, two-board USB vehicle-data acquisition prototype. The R06A carrier has two isolated CAN FD channels and is designed for direct USB-C capture to a computer. The R06B companion mates with an optional Arduino UNO Q for local decoding, logging, and analysis.
 
-**Prototype status.** Both R06 boards passed KiCad electrical and board checks. Standalone USB capture, physical mating, and operation on a vehicle remain unverified. These files document the engineering prototype.
+![Standalone Modular OBD R06 prototype, showing the current boards and the J1962 plug](media/modular-obd-r06-standalone.png)
+
+*CAD render of the R06 prototype submitted for quote.*
 
 | Board | Purpose | PCB size | Copper layers |
 | --- | --- | --- | --- |
 | [R06A](hardware/R06A/M0-R06A-USB-CAN.kicad_pro) | Nuvoton M463SGCAE, USB-C, two isolated CAN FD channels, J1962 plug | 80.00 × 53.34 × 1.60 mm | 4 |
 | [R06B](hardware/R06B/M0-R06B-STACK.kicad_pro) | Stack connector, UNO Q mating headers, isolated one-way log link | 61.50 × 53.34 × 1.60 mm | 2 |
 
-```mermaid
-flowchart LR
-    vehicle["J1962 and CAN 2 field port"] --- base["R06A · USB and dual CAN FD"]
-    base --- pc["Computer over USB-C"]
-    base --> companion["R06B · isolated log link"]
-    companion --> uno["Optional Arduino UNO Q"]
-    expansion["Future expansion"] -.-> base
-```
+Both boards passed KiCad electrical, routing, and schematic parity checks. Standalone USB capture, physical mating, and operation on a vehicle still need bench validation.
 
-The modeled stack has a **3.60 mm PCB face gap**. Its standalone envelope including the plug is **99.25 × 53.34 × 25.61 mm**. Adding the UNO Q raises the nominal height to **32.71 mm**. The four aligned mounting axes accommodate spacer sleeves on the same fasteners that retain the stack.
+## Arduino UNO Q
 
-## Design files
+| Mated assembly | Exploded assembly |
+| --- | --- |
+| ![R06A and R06B mated to the official Arduino UNO Q model](media/modular-obd-r06-mated.png) | ![Exploded view showing R06A, R06B, retaining hardware, and the optional Arduino UNO Q](media/modular-obd-r06-exploded.png) |
 
-- [R06A KiCad design and complete BOM](hardware/R06A)
-- [R06B KiCad design and complete BOM](hardware/R06B)
-- [PCBWay quote settings and exact upload files](manufacturing/README.md)
-- [Assembly and sourcing notes](docs/assembly.md)
-- [Populated STEP assemblies, UNO Q fit model, and bare board CAD](mechanical/README.md)
-- [Mechanical interface, checks, and bench status](docs/verification.md)
-- [File integrity manifest](SHA256SUMS.txt)
+The modeled PCB face gap between R06A and R06B is **3.60 mm**. Including the J1962 plug, the stack measures **99.25 × 53.34 × 25.61 mm** standalone and **99.25 × 53.34 × 32.71 mm** with the UNO Q. Four aligned fasteners retain the boards and carry the spacer sleeves. The renders use the official Arduino UNO Q ABX00162 CAD geometry. [Fit measurements](docs/verification.md)
 
-Open the `.kicad_pro` in each hardware directory with KiCad 10. Keep the supplied schematic, PCB, and project libraries together.
+[Download Fusion and STEP assemblies](mechanical/README.md) · [Open the current GitHub CAD in Fusion](mechanical/README.md#open-the-current-version-in-fusion)
+
+## Design and manufacturing
+
+| Board | Complete parts list | Factory parts list |
+| --- | --- | --- |
+| [R06A KiCad](hardware/R06A) | [R06A BOM](hardware/R06A/R06A-BOM.csv) | [R06A factory BOM](manufacturing/R06A/R06A-Factory-BOM.csv) |
+| [R06B KiCad](hardware/R06B) | [R06B BOM](hardware/R06B/R06B-BOM.csv) | [R06B factory BOM](manufacturing/R06B/R06B-Factory-BOM.csv) |
+
+[PCBWay options, exact Gerbers, and placement files](manufacturing/README.md) · [Assembly notes](docs/assembly.md) · [SHA-256 manifest](SHA256SUMS.txt)
 
 ## Expansion
 
-R06A provides four upper female header strips. R06B has the complementary mechanical positions for the UNO Q underneath. The implemented UNO Q connection is an isolated, one-way UART log path. The UNO Q has its own supply. The stack does not carry USB VBUS or raw J1962 pin 16 power to it.
+R06A reserves upper female header positions. R06B mates to the UNO Q beneath the base and carries an isolated, one-way UART log link. The UNO Q uses its own supply. Additional CAN channels use the optional J8 host connection and separate power. J8 is unpopulated in the R06 quote.
 
-Future boards can use the common mechanical footprint for CAN 3/4 or more channels, auxiliary power, light-truck and UTV interfaces, or a heavy-duty interface. These additions need their own electrical and mechanical qualification. The optional R06A J8 host-side link footprint is unpopulated. The current base contains two CAN channels.
+The expansion files track the regulated 5 V AUX board, isolated CAN channels 3 and 4, a heavy-duty J1939 harness, and light-truck and UTV interface requirements. [Expansion CAD, BOMs, and verification status](hardware/expansion/README.md)
 
-[Download the AUX5 and CAN 3/4 engineering CAD and BOMs](hardware/expansion/README.md).
+## Credits
 
-## Component references
+Modular OBD draws on the open-hardware Macchina M2 project by Macchina LLC. The R06 USB carrier, UNO Q stack, and expansion designs are specific to Modular OBD. [Macchina M2 source](https://github.com/macchina/m2-hardware) · [Macchina open hardware and licensing](https://docs.macchina.cc/product-documentation/m2-docs/detailed-reference/open-source/)
 
-- [Nuvoton M463SGCAE](https://www.nuvoton.com/products/microcontrollers/arm-cortex-m4-mcus/m463-can-fd-usb-hs-series/m463sgcae/?tab=1)
-- [Analog Devices ADM3055E](https://www.analog.com/en/products/adm3055e.html)
-- [Arduino UNO Q pinout and mechanical resources](https://docs.arduino.cc/hardware/uno-q/)
+The assembly views use the official Arduino UNO Q STEP by Arduino SA. The UNO Q was repositioned and recolored for the assembled and exploded views. The adapted Arduino geometry and the views containing it are offered under CC BY-SA 4.0. [Arduino source](https://docs.arduino.cc/resources/models/ABX00162-step.zip) · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)

@@ -1,20 +1,28 @@
 # Mechanical CAD
 
-The STEP files open in Fusion 360 and other STEP-compatible CAD tools. The editable schematic and PCB sources are the [R06A KiCad project](../hardware/R06A) and [R06B KiCad project](../hardware/R06B).
+| Assembly | Fusion 360 archive | STEP |
+| --- | --- | --- |
+| R06 standalone, including the J1962 plug and fasteners | [Fusion](Modular-OBD-R06-Standalone.f3d) | [STEP](M0-R06-Standalone.step) |
+| R06 mated to the official Arduino UNO Q | [Fusion](Modular-OBD-R06-UNO-Q.f3d) | [STEP](M0-R06-UNO-Q-Mate.step) |
+| R06 and UNO Q exploded along the stack axis | [Fusion](Modular-OBD-R06-UNO-Q-Exploded.f3d) | [STEP](Modular-OBD-R06-UNO-Q-Exploded.step) |
 
-| File | Contents |
+The nominal envelope including the J1962 plug is 99.25 × 53.34 × 25.61 mm standalone and 99.25 × 53.34 × 32.71 mm with the UNO Q. The 3.60 mm R06 board-face gap and connector seating were checked in CAD. The exploded view separates the boards and fasteners for inspection. Populated fit and retention still need a physical check. [Dimension and fit evidence](../docs/verification.md)
+
+## Open the current version in Fusion
+
+1. Download or clone this repository and keep the script and manifest together in [OpenLatestModularOBD](../tools/fusion/OpenLatestModularOBD).
+2. In Fusion, open **Utilities → Scripts and Add-Ins** and add that folder as a script.
+3. Run **Open Latest Modular OBD** and choose `mated`, `standalone`, or `exploded`.
+
+The script resolves GitHub `main` to a specific commit, checks the chosen STEP against that commit’s SHA-256 manifest, and opens it as a new Fusion design. The design records the source URL, hash, and commit. Run the script again to refresh. Edit board placement and outlines in their native KiCad project before updating the exported assemblies.
+
+## Individual boards
+
+| Board | Models |
 | --- | --- |
-| [R06 standalone assembly](M0-R06-Standalone.step) | Both populated R06 boards with the J1962 plug, connector geometry, spacers, and screws |
-| [R06 with UNO Q](M0-R06-UNO-Q-Mate.step) | Both populated R06 boards and the Arduino UNO Q mechanical reference in the mated position |
-| [R06A KiCad board model](R06A-Native-Geometry.step) · [R06B KiCad board model](R06B-Native-Geometry.step) | Individual PCB and library geometry used in the fit study |
-| [R06A substrate](R06A-substrate.step) · [R06B substrate](R06B-substrate.step) | Bare board outlines and drill geometry |
-| [AUX5 populated preview](AUX5-R01-Populated.step) · [AUX5 substrate](AUX5-R01-substrate.step) | Engineering CAD for regulated 5 V distribution |
-| [CAN 3/4 populated preview](CAN34-R01-Populated-Review.step) | Engineering fit model for the two-channel receive-only add-on |
+| R06A carrier | [KiCad model](R06A-Native-Geometry.step) · [Substrate](R06A-substrate.step) |
+| R06B companion | [KiCad model](R06B-Native-Geometry.step) · [Substrate](R06B-substrate.step) |
+| AUX5-R01 | [Populated STEP](AUX5-R01-Populated.step) · [Substrate](AUX5-R01-substrate.step) |
+| CAN34-R01 | [Engineering review STEP](CAN34-R01-Populated-Review.step) |
 
-The nominal R06 stack measures 99.25 × 53.34 × 25.61 mm standalone and 99.25 × 53.34 × 32.71 mm with the UNO Q, including the J1962 plug. The CAD fit uses a 3.60 mm board-face gap. The populated hardware fit and retention remain bench checks. [Fit measurements and verification](../docs/verification.md)
-
-The with-UNO-Q assembly positions the simplified ABX00162 STEP geometry by Arduino SA. The Arduino geometry is attributed to Arduino SA under CC BY-SA 4.0. Its placement and neutral display color were changed for this fit study. [Original Arduino STEP files](https://docs.arduino.cc/resources/models/ABX00162-step.zip) · [CC BY-SA 4.0 terms](https://creativecommons.org/licenses/by-sa/4.0/)
-
-The native board STEP files use KiCad library models where available. The CAN 3/4 STEP includes a 3.20 × 2.50 × 1.20 mm datasheet envelope for the Abracon ASE oscillator and an envelope for the field connector. [KiCad library terms](https://www.kicad.org/libraries/license/) · [Abracon ASE dimensions](https://abracon.com/parametric/oscillators/ASE-40.000MHZ-L-C-T)
-
-[File integrity manifest](../SHA256SUMS.txt)
+The UNO Q models and adapted views credit Arduino SA under CC BY-SA 4.0. The native board STEP files use KiCad library models where available. The CAN 3/4 STEP includes datasheet part envelopes for the Abracon ASE oscillator and the field connector. [Arduino STEP source](https://docs.arduino.cc/resources/models/ABX00162-step.zip) · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) · [KiCad library terms](https://www.kicad.org/libraries/license/) · [Abracon ASE dimensions](https://abracon.com/parametric/oscillators/ASE-40.000MHZ-L-C-T)
