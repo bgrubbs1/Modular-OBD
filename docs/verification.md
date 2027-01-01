@@ -2,7 +2,7 @@
 
 ## Electrical CAD
 
-The publication copies were checked again with KiCad 10.0.5, including zone refill and schematic parity. Their PCB file hashes matched the archived verification receipt.
+The publication copies were checked again with KiCad 10.0.5, including zone refill and schematic parity. Their PCB file hashes matched the archived verification receipt. The 2027-01-01 recheck publishes both base boards' native reports and the expanded-rule results for four add-ons. [KiCad recheck and input hashes](evidence/kicad-recheck-20270101/README.md)
 
 | Check | R06A | R06B |
 | --- | --- | --- |

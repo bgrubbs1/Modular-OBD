@@ -14,7 +14,8 @@ The PCB's service edge notches leave room for lower field connectors. Isolated C
 
 ## Verification
 
-- ERC/DRC/connectivity/parity passed. Current limit, recovery after a fault, two-channel load, thermal margin and shutdown backfeed remain physical checks.
+- R01 passed ERC, DRC, connectivity, and schematic parity with the additional rules enabled. [Native KiCad reports](../../docs/evidence/kicad-recheck-20270101/README.md#routed-expansions)
+- Current limit, recovery after a fault, two-channel load, thermal margin and shutdown backfeed remain physical checks.
 
 ## Design files
 

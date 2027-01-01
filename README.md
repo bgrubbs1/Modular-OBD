@@ -11,9 +11,9 @@ Modular OBD is a compact, two-board USB vehicle-data acquisition prototype. The 
 | [R06A](hardware/R06A/M0-R06A-USB-CAN.kicad_pro) | Nuvoton M463SGCAE, USB-C, two isolated CAN FD channels, J1962 plug | 80.00 × 53.34 × 1.60 mm | 4 |
 | [R06B](hardware/R06B/M0-R06B-STACK.kicad_pro) | Stack connector, UNO Q mating headers, isolated one-way log link | 61.50 × 53.34 × 1.60 mm | 2 |
 
-Both boards passed KiCad electrical, routing, and schematic parity checks. The [R06 USB firmware and CANExplorer bridge](firmware/m0-r06/README.md) passed synthetic two- and four-channel capture tests. Standalone USB on hardware, physical mating, and operation on a vehicle still need bench validation.
+Both boards passed the KiCad 10.0.5 electrical, routing, and schematic parity recheck. Standalone USB on populated hardware, physical mating, and vehicle operation still need bench validation. [Native KiCad reports](docs/evidence/kicad-recheck-20270101/README.md#r06-base)
 
-Install the PC capture bridge from the [Modular OBD Software repository](https://github.com/bgrubbs1/Modular-OBD-Software). It contains the Windows installer, single- and multi-channel launchers, and the software contribution guide.
+USB Capture v0.2.0 has one-, two-, and four-channel Windows launchers, session loss reporting, and offline CSV and optional DBC analysis. The companion R06 firmware and host software preserved all 448 synthetic frames in CANExplorer. [Windows release](https://github.com/bgrubbs1/Modular-OBD-Software/releases/tag/v0.2.0) · [R06 firmware](firmware/m0-r06/README.md) · [Software source and credits](https://github.com/bgrubbs1/Modular-OBD-Software/blob/v0.2.0/CREDITS.md)
 
 ## Arduino UNO Q
 
@@ -42,7 +42,9 @@ The modeled PCB face gap between R06A and R06B is **3.60 mm**. Including the J19
 - **Four independent CAN channels** · R06A provides CAN 1/2. [CAN34-R02](modules/can34/README.md) adds CAN 3/4. It uses the optional J8 SPI connection, a separate 3.3 V host reference, and regulated 5 V from [AUX5](modules/aux5/README.md). J8 is unpopulated in the current PCBWay base quote. [Four-channel bench plan](docs/four-channel-bench.md)
 - **Truck and UTV profiles** · [J1939 Type II](modules/truck-j1939/README.md) reuses an isolated CAN channel. [24 V power](modules/truck-power/README.md), [J1708](modules/j1708/README.md), [Ranger J1850 PWM](modules/legacy-j1850/README.md), and the [Polaris harness](modules/utv/README.md) have separate engineering evidence and acceptance checks.
 
-The checked R06 + UNO Q + AUX5 + CAN34 nominal CAD configuration is **49.14 mm high**, including the plug. The per-module records distinguish routed designs, harness drawings, and planned interfaces. [Fusion fit assembly](mechanical/Modular-OBD-R06-Expansion-Fit.f3d) · [STEP fit assembly](mechanical/Modular-OBD-R06-Expansion-Fit.step)
+The nominal CAD stack with R06, UNO Q, AUX5, and CAN34 is **49.14 mm high**, including the plug. [Fusion fit assembly](mechanical/Modular-OBD-R06-Expansion-Fit.f3d) · [STEP fit assembly](mechanical/Modular-OBD-R06-Expansion-Fit.step)
+
+CAN34-R02, AUX5-R01, J1850-RX-R01, and J1708-RX-R01 all passed the KiCad recheck. The J1850 and J1708 boards are receive fixtures. The J1939 Type II harness has a drawing and wire list. The Polaris harness and protected 12/24 V power layer remain at interface design. [Expansion results](docs/evidence/kicad-recheck-20270101/README.md#routed-expansions)
 
 [Choose a configuration and view the flowchart](docs/choose-a-module.md) · [All 16 modules, drawings, and Git branches](modules/README.md) · [Local plugins and skills](docs/module-development.md) · [Engineering references](docs/implementation-references.md)
 

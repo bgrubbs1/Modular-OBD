@@ -10,4 +10,6 @@ AUX5-R01 and CAN34-R02 pass KiCad ERC, DRC, connectivity, and schematic parity. 
 
 The J1850 PWM/VPW and J1708 receive fixtures have [routed native CAD, parts lists, and Fusion files](../../modules/README.md). Both passed KiCad ERC, DRC, open and parity checks. The Polaris model, year, and connector are still unknown. [Vehicle interfaces](Vehicle-Interfaces.md) · [CANExplorer capability coverage](CANExplorer-Coverage.md) · [R06A J8 signal map](R06A-J8.csv)
 
+The 2027-01-01 recheck includes native ERC and DRC reports for all four routed expansions. All four boards returned zero findings, opens, and parity mismatches with the additional checks enabled. [KiCad recheck and input hashes](../../docs/evidence/kicad-recheck-20270101/README.md#routed-expansions)
+
 PCBWay quote files for the base are in the R06A and R06B folders. [R06 quote package](../../manufacturing/README.md)

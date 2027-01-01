@@ -14,7 +14,8 @@ R06A and CAN34 can expose four logical channels once J8, service firmware and po
 
 ## Verification
 
-- R02 DRC/ERC/parity and CAD connectivity passed. The nominal adjacent AUX5-to-CAN34 copper spacing in the checked stack is 8.50 mm. Independent capture, hardware silence, boot backfeed and the cable bend are bench acceptance gates.
+- R02 passed ERC, DRC, connectivity, and schematic parity with the additional rules enabled. [Native KiCad reports](../../docs/evidence/kicad-recheck-20270101/README.md#routed-expansions)
+- The nominal adjacent AUX5-to-CAN34 copper spacing in the checked stack is 8.50 mm. Independent capture, hardware silence, boot backfeed and the cable bend are bench acceptance gates.
 
 ## Design files
 

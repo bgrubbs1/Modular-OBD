@@ -1,0 +1,157 @@
+{
+  "date": "2027-01-01",
+  "source_commit": "a4afc071f66c331455f5995cc3482579adce2554",
+  "kicad_version": "10.0.5",
+  "zone_refill": true,
+  "boards": [
+    {
+      "board": "R06A",
+      "rules": "checked-in",
+      "committed_input_sha256": {
+        "hardware/R06A/M0-R06A-USB-CAN.kicad_pcb": "f1e60b9be710f5f6eea1bdfe45b2b6ad3d4c8e63b343942da22e1e8f0b1a32b2",
+        "hardware/R06A/M0-R06A-USB-CAN.kicad_sch": "77d52123333e91a3a68ad3b3ca8d4f3a8f6f42ee4b80d8fcd03ffe6d688f7bd0",
+        "hardware/R06A/M0-R06A-USB-CAN.kicad_pro": "daaa38ef46ce6434e092bf461af1aca69f92d937fb68927e071e9c49439871e5"
+      },
+      "reports": {
+        "erc": "R06A-ERC.json",
+        "drc": "R06A-DRC.json"
+      },
+      "ignored_rules": {
+        "erc": [],
+        "drc": []
+      },
+      "results": {
+        "erc_findings": 0,
+        "drc_findings": 0,
+        "opens": 0,
+        "schematic_parity": 0
+      }
+    },
+    {
+      "board": "R06B",
+      "rules": "checked-in",
+      "committed_input_sha256": {
+        "hardware/R06B/M0-R06B-STACK.kicad_pcb": "333b96b1ec471a7fd00895a90cd290cb9f8e5df4bd19ed35c0270c98a799ca27",
+        "hardware/R06B/M0-R06B-STACK.kicad_sch": "7b4cbfa528fc353ed29ea12bdd2fb4a373fddc143f66f7846334a98da170ee54",
+        "hardware/R06B/M0-R06B-STACK.kicad_pro": "3aa8dedd873cc3b2b8a591082487fce34b2d00cfe7f0262814b1a0e90389d51b"
+      },
+      "reports": {
+        "erc": "R06B-ERC.json",
+        "drc": "R06B-DRC.json"
+      },
+      "ignored_rules": {
+        "erc": [
+          "single_global_label",
+          "four_way_junction",
+          "simulation_model_issue",
+          "footprint_filter"
+        ],
+        "drc": [
+          "missing_courtyard",
+          "track_not_centered_on_via",
+          "tuning_profile_track_geometries",
+          "footprint_filters_mismatch",
+          "footprint_type_mismatch"
+        ]
+      },
+      "results": {
+        "erc_findings": 0,
+        "drc_findings": 0,
+        "opens": 0,
+        "schematic_parity": 0
+      }
+    },
+    {
+      "board": "AUX5-R01",
+      "rules": "expanded",
+      "committed_input_sha256": {
+        "hardware/expansion/AUX5-R01/AUX5-R01.kicad_pcb": "7ad1669a17f2a07a6f5f17472c5a9936b1f795bef938345d3d331e5121628d91",
+        "hardware/expansion/AUX5-R01/AUX5-R01.kicad_sch": "9f776b87af6204828d4abf9919c7e101ee2deb44f853dfa007e44bc66df106a7",
+        "hardware/expansion/AUX5-R01/AUX5-R01.kicad_pro": "5943da791a83220455dadfe4c628557178043dda1c586b05f7c9eea2fc5a59d9"
+      },
+      "reports": {
+        "erc": "AUX5-R01-ERC.json",
+        "drc": "AUX5-R01-DRC.json"
+      },
+      "ignored_rules": {
+        "erc": [],
+        "drc": []
+      },
+      "results": {
+        "erc_findings": 0,
+        "drc_findings": 0,
+        "opens": 0,
+        "schematic_parity": 0
+      }
+    },
+    {
+      "board": "CAN34-R02",
+      "rules": "expanded",
+      "committed_input_sha256": {
+        "hardware/expansion/CAN34-R02/CAN34-R02.kicad_pcb": "dbdd43126551be847d717caea48985ac2ceb22382e7ddc26b818ba5ff439076c",
+        "hardware/expansion/CAN34-R02/CAN34-R02.kicad_sch": "21b7d458e0d2cacbc9df382f3207ea228791ed51bf8b83284ebdb72f4af38ae0",
+        "hardware/expansion/CAN34-R02/CAN34-R02.kicad_pro": "d5a77a1a7e0f4952457311281809ac2091d471147a5502cfda54665fe140abbf"
+      },
+      "reports": {
+        "erc": "CAN34-R02-ERC.json",
+        "drc": "CAN34-R02-DRC.json"
+      },
+      "ignored_rules": {
+        "erc": [],
+        "drc": []
+      },
+      "results": {
+        "erc_findings": 0,
+        "drc_findings": 0,
+        "opens": 0,
+        "schematic_parity": 0
+      }
+    },
+    {
+      "board": "J1708-RX-R01",
+      "rules": "expanded",
+      "committed_input_sha256": {
+        "hardware/expansion/J1708-RX-R01/J1708-RX-R01.kicad_pcb": "4d62a118ddacd062c46e15fc4fd6cd0699396830b48c152648d31abd44505b64",
+        "hardware/expansion/J1708-RX-R01/J1708-RX-R01.kicad_sch": "84b9ec1174f3d97a0e930be2313fe65ec645e5c5ba5f9c06e56cda685cef58f6",
+        "hardware/expansion/J1708-RX-R01/J1708-RX-R01.kicad_pro": "8616627b5f345ce8d5f8692ea16b18d2cf161698939e7e851b0dbdfafe80ac04"
+      },
+      "reports": {
+        "erc": "J1708-RX-R01-ERC.json",
+        "drc": "J1708-RX-R01-DRC.json"
+      },
+      "ignored_rules": {
+        "erc": [],
+        "drc": []
+      },
+      "results": {
+        "erc_findings": 0,
+        "drc_findings": 0,
+        "opens": 0,
+        "schematic_parity": 0
+      }
+    },
+    {
+      "board": "J1850-RX-R01",
+      "rules": "expanded",
+      "committed_input_sha256": {
+        "hardware/expansion/J1850-RX-R01/J1850-RX-R01.kicad_pcb": "c933a4b1b918f20c837209d458cf6eb848f91d1ef5df641e243dcf9dfc1c1fd1",
+        "hardware/expansion/J1850-RX-R01/J1850-RX-R01.kicad_sch": "2a669cf347ff527d9b8d5690613892941ac77f0c1273c805410358a296ed0e8c",
+        "hardware/expansion/J1850-RX-R01/J1850-RX-R01.kicad_pro": "a067c37b925c1dbcfa9921826276aed6e4b05ac16aaacd9ce4676e44eba964f6"
+      },
+      "reports": {
+        "erc": "J1850-RX-R01-ERC.json",
+        "drc": "J1850-RX-R01-DRC.json"
+      },
+      "ignored_rules": {
+        "erc": [],
+        "drc": []
+      },
+      "results": {
+        "erc_findings": 0,
+        "drc_findings": 0,
+        "opens": 0,
+        "schematic_parity": 0
+      }
+    }
+  ]
+}

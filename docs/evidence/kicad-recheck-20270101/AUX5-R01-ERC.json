@@ -1,0 +1,20 @@
+{
+    "$schema": "https://schemas.kicad.org/erc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2027-01-01T15:28:59",
+    "ignored_checks": [],
+    "included_severities": [
+        "error",
+        "warning",
+        "exclusion"
+    ],
+    "kicad_version": "10.0.5",
+    "sheets": [
+        {
+            "path": "/",
+            "uuid_path": "/cf0ab316-1c31-5d55-a80d-e848fc407315",
+            "violations": []
+        }
+    ],
+    "source": "AUX5-R01.kicad_sch"
+}

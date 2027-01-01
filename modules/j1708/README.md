@@ -26,6 +26,6 @@ The two-layer layout routes the input pair directly to the receiver side of U1 a
 - [Board file](../../hardware/expansion/J1708-RX-R01/J1708-RX-R01.kicad_pcb)
 - [Full BOM](../../hardware/expansion/J1708-RX-R01/J1708-RX-R01-BOM.csv)
 - [Populated STEP](../../mechanical/J1708-RX-R01-Populated.step)
-- [KiCad ERC](../../docs/evidence/J1708-RX-R01-ERC.json)
-- [KiCad DRC, opens and parity](../../docs/evidence/J1708-RX-R01-DRC.json)
+- [KiCad ERC](../../docs/evidence/kicad-recheck-20270101/J1708-RX-R01-ERC.json)
+- [KiCad DRC, opens and parity](../../docs/evidence/kicad-recheck-20270101/J1708-RX-R01-DRC.json)
 - [Native Fusion archive](../../mechanical/J1708-RX-R01-Fixture.f3d)

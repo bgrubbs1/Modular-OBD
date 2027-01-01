@@ -1,6 +1,6 @@
 # Module catalogue
 
-Each branch starts from the same checked release. The main branch indexes all modules with their current documented maturity.
+Each module has a branch linked from this catalogue. The 2027-01-01 KiCad recheck covers both base boards and four routed expansion PCBs. Enclosure and cable fit, electrical behavior, and capture on populated hardware remain bench checks. The statuses below distinguish checked PCBs, receive fixtures, harness drawings, and interfaces. [Native KiCad reports and scope](../docs/evidence/kicad-recheck-20270101/README.md)
 
 | Module | Revision and status | Drawings | Manufacturer sources | Git branch |
 | --- | --- | --- | --- | --- |
