@@ -1,0 +1,4 @@
+(fp_lib_table (version 7)
+(lib (name "M0-Local") (type "KiCad") (uri "${KIPRJMOD}/M0-Local.pretty") (options "") (descr "R06 geometry"))
+(lib (name "M0-Mech") (type "KiCad") (uri "${KIPRJMOD}/M0-Mech.pretty") (options "") (descr "R06 geometry"))
+)

@@ -1,6 +1,6 @@
 # R06 fabrication and assembly
 
-The base uses one R06A and one R06B. The prototype quote configuration is five fabricated units of each design, with one of each assembled from the five. This yields one prototype pair and four spare bare pairs. Supply, assembly, shipping, duties, and tax are separate quote items.
+The base uses one R06A and one R06B. The prototype quote configuration is five fabricated units of each design, with one of each assembled from the five. This yields one prototype pair and four spare bare pairs. Supply, assembly, shipping, duties, and tax are separate quote items. [Selected PCBWay settings and upload checklist](../manufacturing/README.md)
 
 | Detail | R06A | R06B |
 | --- | --- | --- |

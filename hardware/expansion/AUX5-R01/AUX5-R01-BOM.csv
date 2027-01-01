@@ -1,0 +1,9 @@
+Ref,Value,MPN,Footprint,Source
+J1,Regulated 5 V input,SM04B-GHS-TB(LF)(SN),Connector_JST:JST_GH_SM04B-GHS-TB_1x04-1MP_P1.25mm_Horizontal,https://www.jst-mfg.com/product/detail_e.php?series=105
+J2,Current-limited 5 V output,SM05B-GHS-TB(LF)(SN),Connector_JST:JST_GH_SM05B-GHS-TB_1x05-1MP_P1.25mm_Horizontal,https://www.jst-mfg.com/product/detail_e.php?series=105
+U1,LM66100 ideal diode,LM66100DCKR,Package_TO_SOT_SMD:SOT-363_SC-70-6,https://www.ti.com/lit/ds/symlink/lm66100.pdf
+U2,TPS2553-1 latching limiter,TPS2553DBVR-1,Package_TO_SOT_SMD:SOT-23-6,https://www.ti.com/lit/ds/symlink/tps2553-1.pdf
+C1,1 uF input bypass,GRM21BR71E105KA99L,Capacitor_SMD:C_0805_2012Metric,
+C2,1 uF limiter input bypass,GRM21BR71E105KA99L,Capacitor_SMD:C_0805_2012Metric,
+C3,10 uF output bypass,GRM21BR71E106KA73L,Capacitor_SMD:C_0805_2012Metric,
+R1,27.4 k current limit,RC0603FR-0727K4L,Resistor_SMD:R_0603_1608Metric,

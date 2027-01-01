@@ -7,3 +7,4 @@ docs/evidence/** -text
 SHA256SUMS.txt text eol=lf
 .gitattributes text eol=lf
 .gitignore text eol=lf
+*.step binary

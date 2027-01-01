@@ -24,10 +24,9 @@ The modeled stack has a **3.60 mm PCB face gap**. Its standalone envelope includ
 
 - [R06A KiCad design and complete BOM](hardware/R06A)
 - [R06B KiCad design and complete BOM](hardware/R06B)
-- [R06A fabrication, factory BOM, and placements](manufacturing/R06A)
-- [R06B fabrication, factory BOM, and placements](manufacturing/R06B)
+- [PCBWay quote settings and exact upload files](manufacturing/README.md)
 - [Assembly and sourcing notes](docs/assembly.md)
-- [Board-only STEP models](mechanical)
+- [Populated STEP assemblies, UNO Q fit model, and bare board CAD](mechanical/README.md)
 - [Mechanical interface, checks, and bench status](docs/verification.md)
 - [File integrity manifest](SHA256SUMS.txt)
 
@@ -38,6 +37,8 @@ Open the `.kicad_pro` in each hardware directory with KiCad 10. Keep the supplie
 R06A provides four upper female header strips. R06B has the complementary mechanical positions for the UNO Q underneath. The implemented UNO Q connection is an isolated, one-way UART log path. The UNO Q has its own supply. The stack does not carry USB VBUS or raw J1962 pin 16 power to it.
 
 Future boards can use the common mechanical footprint for CAN 3/4 or more channels, auxiliary power, light-truck and UTV interfaces, or a heavy-duty interface. These additions need their own electrical and mechanical qualification. The optional R06A J8 host-side link footprint is unpopulated. The current base contains two CAN channels.
+
+[Download the AUX5 and CAN 3/4 engineering CAD and BOMs](hardware/expansion/README.md).
 
 ## Component references
 
