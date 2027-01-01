@@ -1,0 +1,73 @@
+{
+  "method": "3D bound on native PCB copper shapes with conservative inner-layer Z.",
+  "pairs": {
+    "5.0": {
+      "minimum_mm": 5.0,
+      "witness": [
+        "AUX_GND",
+        0,
+        "CAN3_ISO_5V",
+        2,
+        0.0,
+        5.0
+      ]
+    },
+    "6.5": {
+      "minimum_mm": 6.5,
+      "witness": [
+        "AUX_GND",
+        0,
+        "CAN3_ISO_5V",
+        2,
+        0.0,
+        6.5
+      ]
+    },
+    "7.0": {
+      "minimum_mm": 7.0,
+      "witness": [
+        "AUX_GND",
+        0,
+        "CAN3_ISO_5V",
+        2,
+        0.0,
+        7.0
+      ]
+    },
+    "7.5": {
+      "minimum_mm": 7.5,
+      "witness": [
+        "AUX_GND",
+        0,
+        "CAN3_ISO_5V",
+        2,
+        0.0,
+        7.5
+      ]
+    },
+    "8.0": {
+      "minimum_mm": 8.0,
+      "witness": [
+        "AUX_GND",
+        0,
+        "CAN3_ISO_5V",
+        2,
+        0.0,
+        8.0
+      ]
+    },
+    "8.5": {
+      "minimum_mm": 8.5,
+      "witness": [
+        "AUX_GND",
+        0,
+        "CAN3_ISO_5V",
+        2,
+        0.0,
+        8.5
+      ]
+    }
+  },
+  "limits": "PCB copper only. Final cable and assembly isolation need bench review.",
+  "candidate_gap_mm": 8.5
+}

@@ -1,28 +1,34 @@
 # Mechanical CAD
 
-| Assembly | Fusion 360 archive | STEP |
+| Assembly | Fusion 360 | STEP |
 | --- | --- | --- |
-| R06 standalone, including the J1962 plug and fasteners | [Fusion](Modular-OBD-R06-Standalone.f3d) | [STEP](M0-R06-Standalone.step) |
-| R06 mated to the official Arduino UNO Q | [Fusion](Modular-OBD-R06-UNO-Q.f3d) | [STEP](M0-R06-UNO-Q-Mate.step) |
-| R06 and UNO Q exploded along the stack axis | [Fusion](Modular-OBD-R06-UNO-Q-Exploded.f3d) | [STEP](Modular-OBD-R06-UNO-Q-Exploded.step) |
+| R06 standalone | [Fusion](Modular-OBD-R06-Standalone-Detail.f3d) | [STEP](Modular-OBD-R06-Standalone-Detail.step) |
+| R06 mated to the Arduino UNO Q | [Fusion](Modular-OBD-R06-UNO-Q-Mated-Detail.f3d) | [STEP](Modular-OBD-R06-UNO-Q-Mated-Detail.step) |
+| R06 and UNO Q exploded | [Fusion](Modular-OBD-R06-UNO-Q-Exploded-Detail.f3d) | [STEP](Modular-OBD-R06-UNO-Q-Exploded-Detail.step) |
 
-The nominal envelope including the J1962 plug is 99.25 × 53.34 × 25.61 mm standalone and 99.25 × 53.34 × 32.71 mm with the UNO Q. The 3.60 mm R06 board-face gap and connector seating were checked in CAD. The exploded view separates the boards and fasteners for inspection. Populated fit and retention still need a physical check. [Dimension and fit evidence](../docs/verification.md)
+[Dimensioned PDF](Modular-OBD-R06-Fit-Drawings.pdf) · [Standalone 1:1 DXF](M0-R06-Standalone-Orthographic.dxf) · [Mated 1:1 DXF](M0-R06-UNO-Q-Mate-Orthographic.dxf) · [Component model sources](Component-Model-Sources.md)
+
+The detailed assemblies add silkscreen from the R06 KiCad layouts and from Arduino’s official 20261103 UNO Q Allegro layout. Arduino’s STEP controls the physical UNO Q dimensions and mate. The standalone assembly preserves 255 mechanical solids. The mated and exploded assemblies each preserve 387 mechanical solids. [Detail source counts and hashes](../docs/evidence/R06-Detailed-CAD-Audit.json)
+
+The plug-inclusive envelope is **99.25 × 53.34 × 25.61 mm** standalone and **99.25 × 53.34 × 32.71 mm** with the UNO Q. The 3.60 mm R06 board-face gap and connector seating were checked in CAD. Populated fit and retention still need a physical check. [Mechanical verification data](../docs/verification.md)
 
 ## Open the current version in Fusion
 
-1. Download or clone this repository and keep the script and manifest together in [OpenLatestModularOBD](../tools/fusion/OpenLatestModularOBD).
+1. Download or clone the repository and keep the script and manifest together in [OpenLatestModularOBD](../tools/fusion/OpenLatestModularOBD).
 2. In Fusion, open **Utilities → Scripts and Add-Ins** and add that folder as a script.
-3. Run **Open Latest Modular OBD** and choose `mated`, `standalone`, or `exploded`.
+3. Run **Open Latest Modular OBD**. Choose `mated`, `standalone`, `exploded`, or `expansion`.
 
-The script resolves GitHub `main` to a specific commit, checks the chosen STEP against that commit’s SHA-256 manifest, and opens it as a new Fusion design. The design records the source URL, hash, and commit. Run the script again to refresh. Edit board placement and outlines in their native KiCad project before updating the exported assemblies.
+The script resolves GitHub `main` to a commit, checks the selected STEP against that commit’s SHA-256 manifest, and opens a new Fusion design. It records the source URL, hash, and commit. Run the script again to refresh.
 
-## Individual boards
+## Expansion stack and individual boards
+
+The nominal [R06 + UNO Q + AUX5-R01 + CAN34-R02 fit model](Modular-OBD-R06-Expansion-Fit.step) measures **99.25 × 53.34 × 49.14 mm** including the vehicle plug. The add-ons use four common mounting axes and 9.00 mm and 8.50 mm PCB face gaps. The latter leaves at least 8.50 mm from AUX5 board copper to CAN34 isolated board copper. Check fitted connectors, cables, and fastener engagement on a populated stack. [Mechanical fit](../docs/evidence/R06-Expansion-Fit.json) · [Interboard copper check](../docs/evidence/R06-Expansion-Copper-Fit.json)
 
 | Board | Models |
 | --- | --- |
-| R06A carrier | [KiCad model](R06A-Native-Geometry.step) · [Substrate](R06A-substrate.step) |
-| R06B companion | [KiCad model](R06B-Native-Geometry.step) · [Substrate](R06B-substrate.step) |
+| R06A carrier | [PCB STEP](R06A-Native-Geometry.step) · [Substrate](R06A-substrate.step) |
+| R06B companion | [PCB STEP](R06B-Native-Geometry.step) · [Substrate](R06B-substrate.step) |
 | AUX5-R01 | [Populated STEP](AUX5-R01-Populated.step) · [Substrate](AUX5-R01-substrate.step) |
 | CAN34-R02 | [Populated STEP](CAN34-R02-Populated.step) · [Substrate](CAN34-R02-Substrate.step) |
 
-The UNO Q models and adapted views credit Arduino SA under CC BY-SA 4.0. The native board STEP files use KiCad library models where available. The CAN 3/4 STEP includes datasheet part envelopes for the Abracon ASE oscillator and the field connector. [Arduino STEP source](https://docs.arduino.cc/resources/models/ABX00162-step.zip) · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) · [KiCad library terms](https://www.kicad.org/libraries/license/) · [Abracon ASE dimensions](https://abracon.com/parametric/oscillators/ASE-40.000MHZ-L-C-T)
+The UNO Q mechanical geometry and artwork credit Arduino SA under CC BY-SA 4.0. Their colors and assembly positions were adapted for these views. [Arduino STEP and PCB source](https://docs.arduino.cc/hardware/uno-q/) · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)

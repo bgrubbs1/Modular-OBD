@@ -13,9 +13,10 @@ from urllib.request import Request, urlopen
 
 REPOSITORY = "bgrubbs1/Modular-OBD"
 MODELS = {
-    "mated": "mechanical/M0-R06-UNO-Q-Mate.step",
-    "standalone": "mechanical/M0-R06-Standalone.step",
-    "exploded": "mechanical/Modular-OBD-R06-UNO-Q-Exploded.step",
+    "mated": "mechanical/Modular-OBD-R06-UNO-Q-Mated-Detail.step",
+    "standalone": "mechanical/Modular-OBD-R06-Standalone-Detail.step",
+    "exploded": "mechanical/Modular-OBD-R06-UNO-Q-Exploded-Detail.step",
+    "expansion": "mechanical/Modular-OBD-R06-Expansion-Fit.step",
 }
 
 
@@ -60,13 +61,13 @@ def run(_context):
 
     app = adsk.core.Application.get()
     ui = app.userInterface
-    view, canceled = ui.inputBox("Choose mated, standalone, or exploded.",
+    view, canceled = ui.inputBox("Choose mated, standalone, exploded, or expansion.",
                                 "Open Latest Modular OBD", "mated")
     if canceled:
         return
     view = view.strip().casefold()
     if view not in MODELS:
-        ui.messageBox("Enter mated, standalone, or exploded.")
+        ui.messageBox("Enter mated, standalone, exploded, or expansion.")
         return
 
     with tempfile.TemporaryDirectory(prefix="modular-obd-") as work:

@@ -4,7 +4,7 @@ Modular OBD is a compact, two-board USB vehicle-data acquisition prototype. The 
 
 ![Standalone Modular OBD R06 prototype, showing the current boards and the J1962 plug](media/modular-obd-r06-standalone.png)
 
-*CAD render of the R06 prototype submitted for quote.*
+*CAD render of the quoted R06 design with its KiCad silkscreen.*
 
 | Board | Purpose | PCB size | Copper layers |
 | --- | --- | --- | --- |
@@ -19,9 +19,9 @@ Both boards passed KiCad electrical, routing, and schematic parity checks. Stand
 | --- | --- |
 | ![R06A and R06B mated to the official Arduino UNO Q model](media/modular-obd-r06-mated.png) | ![Exploded view showing R06A, R06B, retaining hardware, and the optional Arduino UNO Q](media/modular-obd-r06-exploded.png) |
 
-The modeled PCB face gap between R06A and R06B is **3.60 mm**. Including the J1962 plug, the stack measures **99.25 × 53.34 × 25.61 mm** standalone and **99.25 × 53.34 × 32.71 mm** with the UNO Q. Four aligned fasteners retain the boards and carry the spacer sleeves. The renders use the official Arduino UNO Q ABX00162 CAD geometry. [Fit measurements](docs/verification.md)
+The modeled PCB face gap between R06A and R06B is **3.60 mm**. Including the J1962 plug, the stack measures **99.25 × 53.34 × 25.61 mm** standalone and **99.25 × 53.34 × 32.71 mm** with the UNO Q. Four aligned fasteners retain the boards and carry the spacer sleeves. The models use the official Arduino ABX00162 STEP for mating geometry and Arduino’s Allegro layout for additional board detail. [Fit measurements](docs/verification.md)
 
-[Download Fusion and STEP assemblies](mechanical/README.md) · [Open the current GitHub CAD in Fusion](mechanical/README.md#open-the-current-version-in-fusion)
+[Fusion and STEP assemblies](mechanical/README.md) · [Dimensioned drawings](mechanical/Modular-OBD-R06-Fit-Drawings.pdf) · [Component model sources](mechanical/Component-Model-Sources.md) · [Open current CAD in Fusion](mechanical/README.md#open-the-current-version-in-fusion)
 
 ## Design and manufacturing
 
@@ -36,10 +36,10 @@ The modeled PCB face gap between R06A and R06B is **3.60 mm**. Including the J19
 
 R06A reserves upper female header positions. R06B mates to the UNO Q beneath the base and carries an isolated, one-way UART log link. The UNO Q uses its own supply. Additional CAN channels use the optional J8 host connection and separate power. J8 is unpopulated in the R06 quote.
 
-The expansion files track the regulated 5 V AUX board, isolated CAN channels 3 and 4, a heavy-duty J1939 harness, and light-truck and UTV interface requirements. [Expansion CAD, BOMs, and verification status](hardware/expansion/README.md)
+The engineering add-ons include the regulated 5 V AUX5-R01 board, the two additional isolated receivers on CAN34-R02, and a passive J1939 Type II harness. The R06 + UNO Q + AUX5 + CAN34 nominal CAD envelope is **49.14 mm high**, including the plug. [Expansion CAD, BOMs, and checks](hardware/expansion/README.md) · [Expansion fit model](mechanical/Modular-OBD-R06-Expansion-Fit.step)
 
 ## Credits
 
 Modular OBD draws on the open-hardware Macchina M2 project by Macchina LLC. The R06 USB carrier, UNO Q stack, and expansion designs are specific to Modular OBD. [Macchina M2 source](https://github.com/macchina/m2-hardware) · [Macchina open hardware and licensing](https://docs.macchina.cc/product-documentation/m2-docs/detailed-reference/open-source/)
 
-The assembly views use the official Arduino UNO Q STEP by Arduino SA. The UNO Q was repositioned and recolored for the assembled and exploded views. The adapted Arduino geometry and the views containing it are offered under CC BY-SA 4.0. [Arduino source](https://docs.arduino.cc/resources/models/ABX00162-step.zip) · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)
+The assembly views use the official Arduino UNO Q STEP and Allegro layout by Arduino SA. The UNO Q artwork, placement, and colors were adapted for these views under CC BY-SA 4.0. [Arduino hardware source](https://docs.arduino.cc/hardware/uno-q/) · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)

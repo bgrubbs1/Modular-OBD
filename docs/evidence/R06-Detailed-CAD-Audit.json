@@ -1,0 +1,41 @@
+{
+  "models": {
+    "standalone": {
+      "source_sha256": "185d4e7b25a776b6cda02c4dc51662954d740e60b32e736189e72ff2338ab543",
+      "step_sha256": "490acf058d1ab4d94f4c6c9c3a0764db454371167a6691a6df3986ceb7de41e1",
+      "mechanical_solids": 255,
+      "silkscreen_faces": 269,
+      "render_meshes": 253
+    },
+    "mated": {
+      "source_sha256": "bc6639c7cbb32aece6e6303d99ad74960d5f939b221c653b1234dfccf816cdeb",
+      "step_sha256": "479dab5c6a4c9c554bed415ce5b2deaaaa5e94387c502a961b624befd12587f7",
+      "mechanical_solids": 387,
+      "silkscreen_faces": 633,
+      "render_meshes": 386
+    },
+    "exploded": {
+      "source_sha256": "bc6639c7cbb32aece6e6303d99ad74960d5f939b221c653b1234dfccf816cdeb",
+      "step_sha256": "f53947a7be6800c6765f0c2c526ce9ad286ca48fbd5742d098c891f9cddc9c32",
+      "mechanical_solids": 387,
+      "silkscreen_faces": 633,
+      "render_meshes": 386
+    }
+  },
+  "silkscreen_sources": {
+    "R06A upper": "1e57bc9dc2baf232c0be9b5461a24962e812e423d1254974b304acef07e6e3c9",
+    "R06B lower": "bd94eef63e7ae19686c67bc52a1b3aaebfb55c2b2d1bf9d39058d413a0d336c0",
+    "Official Arduino UNO Q": "8923fa57e90d06839a08b1e8358a3a6b591b0648e49f5a736407fdf49c183066"
+  },
+  "arduino_official_allegro_sha256": "b8c29ada6337f4c985ed6a2f8ce945f57544fb47547b24b1238d01eeff07c794",
+  "arduino_artwork_registration": {
+    "rotation_degrees": 90,
+    "translation_xy_mm": [
+      69.33,
+      0.003
+    ],
+    "reference": "Three matching mounting axes and the 68.58 x 53.34 mm outline",
+    "fourth_axis_delta_mm": 0.25,
+    "physical_holes_and_connectors": "Official Arduino STEP preserved."
+  }
+}

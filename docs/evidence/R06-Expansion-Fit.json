@@ -1,0 +1,62 @@
+{
+  "method": "Static nominal B-rep distance and matching mount-hole center checks.",
+  "verified_current_base": "R06A/R06B with official Arduino UNO Q STEP",
+  "add_ons": [
+    "AUX5-R01",
+    "CAN34-R02"
+  ],
+  "nominal_axes_mm": [
+    [
+      14.72,
+      2.543
+    ],
+    [
+      15.74,
+      50.803
+    ],
+    [
+      66.79,
+      7.623
+    ],
+    [
+      66.79,
+      35.563
+    ]
+  ],
+  "pcb_finished_thickness_mm": 1.6,
+  "r06a_to_aux5_face_gap_mm": 9.0,
+  "aux5_to_can34_face_gap_mm": 8.5,
+  "minimum_gaps_mm": {
+    "r06a_to_aux5": 0.755,
+    "lower_boards_to_can34": 4.26
+  },
+  "closest_checks": [
+    [
+      "M0-R06-UNO-Q-Mate/R06A upper/Upper socket 1",
+      "AUX5-R01 item 09"
+    ],
+    [
+      "AUX5-R01 item 03",
+      "CAN34-R02 item 93"
+    ]
+  ],
+  "nominal_model_dimensions_mm": [
+    99.25,
+    53.343,
+    49.14
+  ],
+  "solids_reimported": 493,
+  "pending": [
+    "Plug and harness sweep",
+    "Cable strain relief",
+    "Physical fit and retention",
+    "Longer fastener length and engagement",
+    "Retained hardware material and placement",
+    "Connector terminal and cable isolation"
+  ],
+  "nominal_dims_method": "Precise unmeshed bounds of the exported STEP on independent reimport.",
+  "minimum_aux5_to_can34_pcb_copper_mm": 8.5,
+  "above_j1962_axis_mm": 32.24,
+  "below_j1962_axis_mm": 16.9,
+  "step_sha256": "e2a012b281c4a298080cdf1fc7f91b3cc4a6ee209c93b9d97935a0b26768bf71"
+}
