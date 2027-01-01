@@ -1,0 +1,43 @@
+Designators,Quantity,Manufacturer,Manufacturer Part Number,Description,Footprint,Mount,Side
+J1,1,ATTEND Technology,226A-1202,J1962 Type A male,M0-Local:J1962_ATTEND_226A_1202_Bottom,Through-hole,Bottom
+Y1,1,Abracon,ABM8-12.000MHZ-B2-T,12 MHz crystal 18 pF,Crystal:Crystal_SMD_3225-4Pin_3.2x2.5mm,SMT,Top
+"U4, U6",2,Analog Devices,ADM3055EBRIZ,Isolated CAN FD,M0-Local:ADM3055E_RI20_Review,SMT,Top
+Q1,1,Alpha & Omega Semiconductor,AO3400A,Higher current limit select,Package_TO_SOT_SMD:SOT-23,SMT,Top
+D1,1,Diodes Incorporated,BAT54WS-7-F,Schottky enable discharge,Diode_SMD:D_SOD-323,SMT,Top
+"FB1, FB2, FB6, FB7",4,Murata,BLM18AG102SN1D,1k at 100MHz,Inductor_SMD:L_0603_1608Metric,SMT,Top
+"FB3, FB4, FB5",3,Murata,BLM18AG601SN1D,600 ohm at 100 MHz,Inductor_SMD:L_0603_1608Metric,SMT,Top
+J9,1,Hirose Electric,DF40HC(3.5)-20DS-0.4V(51),Keyed one-way host link,Connector_Hirose_DF40:Hirose_DF40HC(3.5)-20DS-0.4V_2x10_P0.4mm,SMT,Bottom
+"C11, C20",2,Murata,GRM1885C1H300JA01D,30pF C0G,Capacitor_SMD:C_0603_1608Metric,SMT,Top
+"C34, C36, C37, C5, C6, C7, C8, C10, C30, C32, C28, C12, C14, C18, C38, C40, C44",17,Murata,GRM188R71C104KA01D,100nF raw VBUS bypass,Capacitor_SMD:C_0603_1608Metric,SMT,Top
+"C35, C9, C21, C22, C31, C33",6,Murata,GRM188R71C105KA12D,1uF current detector bypass,Capacitor_SMD:C_0603_1608Metric,SMT,Top
+"C29, C16, C42",3,Murata,GRM188R71C224KA01D,220nF delayed enable,Capacitor_SMD:C_0603_1608Metric,SMT,Top
+"C3, C15, C19, C46, C41, C45",6,Murata,GRM188R71H103KA01D,10nF switch slew control,Capacitor_SMD:C_0603_1608Metric,SMT,Top
+"C13, C17, C39, C43",4,Murata,GRM21BR71A106KE51L,10uF X7R,Capacitor_SMD:C_0805_2012Metric,SMT,Top
+C2,1,Murata,GRM21BR71A475KA73L,4.7uF 10V X7R,Capacitor_SMD:C_0805_2012Metric,SMT,Top
+C1,1,Murata,GRM21BR71C225KA12L,2.2uF 16V X7R,Capacitor_SMD:C_0805_2012Metric,SMT,Top
+"C23, C24, C25, C26, C27",5,Murata,GRM31CR71A226KE15L,22uF 10V X7R input,Capacitor_SMD:C_1206_3216Metric,SMT,Top
+SW1,1,C&K / Littelfuse,PCM12SMTR,TX arm switch,Button_Switch_SMD:SW_SPDT_PCM12,SMT,Top
+"TVS1, TVS3",2,Nexperia,PESD2CANFD36VT-QR,CAN line ESD,Package_TO_SOT_SMD:SOT-23,SMT,Top
+"R8, R9, R5",3,Yageo,RC0603FR-07100KL,100k high current default off,Resistor_SMD:R_0603_1608Metric,SMT,Top
+"R2, R6, R16, R17, R20",5,Yageo,RC0603FR-0710KL,10k current detector pull-up,Resistor_SMD:R_0603_1608Metric,SMT,Top
+R7,1,Yageo,RC0603FR-07200RL,200R 1% USB PHY trim,Resistor_SMD:R_0603_1608Metric,SMT,Top
+R4,1,Yageo,RC0603FR-0739K2L,39.2k 1% high limit branch,Resistor_SMD:R_0603_1608Metric,SMT,Top
+R19,1,Yageo,RC0603FR-07470KL,470k delayed enable,Resistor_SMD:R_0603_1608Metric,SMT,Top
+"R21, R18",2,Yageo,RC0603FR-0747KL,47k power-good divider upper,Resistor_SMD:R_0603_1608Metric,SMT,Top
+R3,1,Yageo,RC0603FR-0760K4L,60.4k 1% default limit,Resistor_SMD:R_0603_1608Metric,SMT,Top
+R22,1,Yageo,RC0603FR-0768KL,68k power-good divider lower,Resistor_SMD:R_0603_1608Metric,SMT,Top
+R1,1,Yageo,RC0603FR-07909KL,909k 1% VBUS sense,Resistor_SMD:R_0603_1608Metric,SMT,Top
+J7,1,JST,SM03B-GHS-TB(LF)(SN),CAN2 keyed field port,Connector_JST:JST_GH_SM03B-GHS-TB_1x03-1MP_P1.25mm_Horizontal,SMT,Top
+U8,1,Texas Instruments,SN74LVC1G04DBVR,SN74LVC1G04DBVR,Package_TO_SOT_SMD:SOT-23-5,SMT,Top
+U9,1,Texas Instruments,SN74LVC1G08DBVR,SN74LVC1G08DBVR,Package_TO_SOT_SMD:SOT-23-5,SMT,Top
+J6,1,Samtec,SSW-106-01-G-S,Top expansion socket 6 ways,Connector_PinSocket_2.54mm:PinSocket_1x06_P2.54mm_Vertical,Through-hole,Top
+"J4, J5",2,Samtec,SSW-108-01-G-S,Top expansion socket 8 ways,Connector_PinSocket_2.54mm:PinSocket_1x08_P2.54mm_Vertical,Through-hole,Top
+J3,1,Samtec,SSW-110-01-G-S,Top expansion socket 10 ways,Connector_PinSocket_2.54mm:PinSocket_1x10_P2.54mm_Vertical,Through-hole,Top
+U2,1,Texas Instruments,TLV75533PDBVR,3.3V LDO,Package_TO_SOT_SMD:SOT-23-5,SMT,Top
+"U3, U10",2,Texas Instruments,TPS22918DBVR,USB-configured converter load switch,Package_TO_SOT_SMD:SOT-23-6,SMT,Top
+U11,1,Texas Instruments,TPS2553DBVR-1,TPS2553DBVR-1,Package_TO_SOT_SMD:SOT-23-6,SMT,Top
+U5,1,Texas Instruments,TPS63061DSCR,5V fixed buck-boost,Package_SON:Texas_S-PWSON-N10,SMT,Top
+U7,1,Texas Instruments,TUSB320LAIRWBR,USB-C sink current detector,Package_DFN_QFN:Texas_X2QFN-12_1.6x1.6mm_P0.4mm,SMT,Top
+J2,1,GCT,USB4085-GF-A,USB-C High-Speed device,M0-Local:USB_C_Receptacle_GCT_USB4085_EdgeSilk,Through-hole,Top
+TVS2,1,STMicroelectronics,USBLC6-2SC6,USB line ESD,Package_TO_SOT_SMD:SOT-23-6,SMT,Top
+L1,1,Coilcraft,XAL4020-102MEC,1uH shielded buck-boost inductor,Inductor_SMD:L_Coilcraft_XAL4020-XXX,SMT,Top

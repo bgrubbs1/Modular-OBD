@@ -1,0 +1,9 @@
+# Keep released artifact bytes stable across checkouts.
+hardware/** -text
+manufacturing/** -text
+mechanical/** -text
+docs/evidence/** -text
+*.md text eol=lf
+SHA256SUMS.txt text eol=lf
+.gitattributes text eol=lf
+.gitignore text eol=lf

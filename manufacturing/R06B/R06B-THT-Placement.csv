@@ -1,0 +1,5 @@
+Ref,Val,Package,PosX,PosY,Rot,Side
+J3,UNO Q mating plug 10 ways,PinHeader_1x10_P2.54mm_Vertical,29.550000,-12.540000,-90.000000,bottom
+J4,UNO Q mating plug 8 ways,PinHeader_1x08_P2.54mm_Vertical,56.470000,-12.540000,-90.000000,bottom
+J5,UNO Q mating plug 8 ways,PinHeader_1x08_P2.54mm_Vertical,38.690000,-60.800000,-90.000000,bottom
+J6,UNO Q mating plug 6 ways,PinHeader_1x06_P2.54mm_Vertical,61.550000,-60.800000,-90.000000,bottom

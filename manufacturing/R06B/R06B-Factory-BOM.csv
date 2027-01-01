@@ -1,0 +1,8 @@
+Designators,Quantity,Manufacturer,Manufacturer Part Number,Description,Footprint,Mount,Side
+J1,1,Hirose Electric,DF40C-20DP-0.4V(51),Keyed one-way host link,Connector_Hirose_DF40:Hirose_DF40C-20DP-0.4V_2x10-1MP_P0.4mm,SMT,Top
+"C1, C2",2,Murata,GRM188R71C104KA01D,100nF M0 link decoupling,Capacitor_SMD:C_0603_1608Metric,SMT,Top
+U1,1,Texas Instruments,ISO7710DR,ISO7710 default-high isolated data,Package_SO:SOIC-8_3.9x4.9mm_P1.27mm,SMT,Top
+R1,1,Yageo,RC0603FR-072K2L,2.2k UNO RX series protection,Resistor_SMD:R_0603_1608Metric,SMT,Top
+J6,1,Samtec,TSW-106-07-G-S,UNO Q mating plug 6 ways,Connector_PinHeader_2.54mm:PinHeader_1x06_P2.54mm_Vertical,Through-hole,Bottom
+"J4, J5",2,Samtec,TSW-108-07-G-S,UNO Q mating plug 8 ways,Connector_PinHeader_2.54mm:PinHeader_1x08_P2.54mm_Vertical,Through-hole,Bottom
+J3,1,Samtec,TSW-110-07-G-S,UNO Q mating plug 10 ways,Connector_PinHeader_2.54mm:PinHeader_1x10_P2.54mm_Vertical,Through-hole,Bottom

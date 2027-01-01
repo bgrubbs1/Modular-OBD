@@ -1,0 +1,10 @@
+Ref,Value,Manufacturer Part Number,Footprint,Population,Source
+J1,Keyed one-way host link,DF40C-20DP-0.4V(51),Connector_Hirose_DF40:Hirose_DF40C-20DP-0.4V_2x10-1MP_P0.4mm,Fit,https://www.hirose.com/en/product/p/CL0684-4010-9-51
+U1,ISO7710 default-high isolated data,ISO7710DR,Package_SO:SOIC-8_3.9x4.9mm_P1.27mm,Fit,https://www.ti.com/lit/ds/symlink/iso7710.pdf
+J3,UNO Q mating plug 10 ways,TSW-110-07-G-S,Connector_PinHeader_2.54mm:PinHeader_1x10_P2.54mm_Vertical,Fit,https://docs.arduino.cc/resources/datasheets/ABX00162-datasheet.pdf
+J4,UNO Q mating plug 8 ways,TSW-108-07-G-S,Connector_PinHeader_2.54mm:PinHeader_1x08_P2.54mm_Vertical,Fit,https://docs.arduino.cc/resources/datasheets/ABX00162-datasheet.pdf
+J5,UNO Q mating plug 8 ways,TSW-108-07-G-S,Connector_PinHeader_2.54mm:PinHeader_1x08_P2.54mm_Vertical,Fit,https://docs.arduino.cc/resources/datasheets/ABX00162-datasheet.pdf
+J6,UNO Q mating plug 6 ways,TSW-106-07-G-S,Connector_PinHeader_2.54mm:PinHeader_1x06_P2.54mm_Vertical,Fit,https://docs.arduino.cc/resources/datasheets/ABX00162-datasheet.pdf
+C1,100nF M0 link decoupling,GRM188R71C104KA01D,Capacitor_SMD:C_0603_1608Metric,Fit,
+C2,100nF UNO link decoupling,GRM188R71C104KA01D,Capacitor_SMD:C_0603_1608Metric,Fit,
+R1,2.2k UNO RX series protection,RC0603FR-072K2L,Resistor_SMD:R_0603_1608Metric,Fit,

@@ -1,0 +1,6 @@
+Ref,Val,Package,PosX,PosY,Rot,Side
+C1,100nF M0 link decoupling,C_0603_1608Metric,53.700000,-32.400000,0.000000,top
+C2,100nF UNO link decoupling,C_0603_1608Metric,64.250000,-32.600000,0.000000,top
+J1,Keyed one-way host link,Hirose_DF40C-20DP-0.4V_2x10-1MP_P0.4mm,50.000000,-37.170000,0.000000,top
+R1,2.2k UNO RX series protection,R_0603_1608Metric,64.599999,-37.500000,0.000000,top
+U1,ISO7710 default-high isolated data,SOIC-8_3.9x4.9mm_P1.27mm,58.200000,-36.800000,0.000000,top

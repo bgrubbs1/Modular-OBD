@@ -1,0 +1,152 @@
+{
+  "native_check_counts": {
+    "R06A": {
+      "ERC": 0,
+      "DRC": 0,
+      "opens": 0,
+      "parity": 0
+    },
+    "R06B": {
+      "ERC": 0,
+      "DRC": 0,
+      "opens": 0,
+      "parity": 0
+    }
+  },
+  "original_R05_copper_items_preserved": 1020,
+  "A_native_sha256": "f1e60b9be710f5f6eea1bdfe45b2b6ad3d4c8e63b343942da22e1e8f0b1a32b2",
+  "B_native_sha256": "333b96b1ec471a7fd00895a90cd290cb9f8e5df4bd19ed35c0270c98a799ca27",
+  "USB_and_mated_interface": {
+    "verified_USB_native_nets": 11,
+    "new_mated_nets": {
+      "1": [
+        "M0_LOG_TX",
+        "M0_LOG_TX"
+      ],
+      "2": [
+        "HOST_GND",
+        "HOST_GND"
+      ],
+      "3": [
+        "+3V3_HOST",
+        "+3V3_HOST"
+      ],
+      "4": [
+        "HOST_GND",
+        "HOST_GND"
+      ]
+    },
+    "pair_copper_total_mm_including_branches": {
+      "USB_DP": 17.4618,
+      "USB_DM": 17.4369
+    },
+    "UNO_Q_connected_mating_pins": {
+      "J3": [],
+      "J4": [
+        "8"
+      ],
+      "J5": [
+        "4",
+        "6",
+        "7"
+      ],
+      "J6": []
+    },
+    "USB_VBUS_on_stack": false,
+    "raw_J1962_pin_16_on_stack": false,
+    "CAN3_CAN4_fitted": false,
+    "max_added_M0_3V3_current_budget_mA": 3.0,
+    "two_channel_USB_current_screen_mA_with_companion": 841.1,
+    "minimum_high_current_limit_mA": 999,
+    "measured_USB_enumeration_or_capture": false,
+    "bench_pending": [
+      "USB enumeration and suspend without the UNO Q",
+      "Type-C power transitions",
+      "simultaneous synthetic two-channel receive capture",
+      "populated mechanical trial and cable seating"
+    ]
+  },
+  "A_host_to_isolated_clearance": {
+    "1": {
+      "minimum_mm": 8.441,
+      "nearest_features": [
+        "In1.Cu",
+        [
+          "J4.8",
+          "unconnected-(J4-Contact_8-Pad8)",
+          [
+            74.25,
+            12.54
+          ]
+        ],
+        [
+          "CAN_ISO_GND In1 return",
+          "CAN_ISO_GND",
+          [
+            74.3,
+            21.83
+          ]
+        ]
+      ]
+    },
+    "2": {
+      "minimum_mm": 8.39,
+      "nearest_features": [
+        "In1.Cu",
+        [
+          "J3.1",
+          "unconnected-(J3-Contact_1-Pad1)",
+          [
+            29.55,
+            12.54
+          ]
+        ],
+        [
+          "CAN2_ISO_GND In1 return",
+          "CAN2_ISO_GND",
+          [
+            10.5,
+            10.5
+          ]
+        ]
+      ]
+    }
+  },
+  "conservative_interboard_XY_projection_clearance": {
+    "1": {
+      "minimum_mm": 8.425,
+      "nearest": [
+        "U4.15",
+        "CAN_ISO_GND",
+        [
+          75.1,
+          37.305
+        ],
+        "R1.2",
+        "UNO_D0_RX",
+        [
+          65.425,
+          37.5
+        ]
+      ]
+    },
+    "2": {
+      "minimum_mm": 8.39,
+      "nearest": [
+        "CAN2_ISO_GND In1 return",
+        "CAN2_ISO_GND",
+        [
+          10.5,
+          10.5
+        ],
+        "J3.1",
+        "unconnected-(J3-D21-Pad1)",
+        [
+          29.55,
+          12.54
+        ]
+      ]
+    }
+  },
+  "via_drills_in_SMT_lands": []
+}

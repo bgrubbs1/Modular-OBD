@@ -1,0 +1,121 @@
+{
+  "revision": "R06A + R06B",
+  "kind": "full nominal CAD and cable approach; physical prototype pending",
+  "standalone": {
+    "extent_with_plug_mm": [
+      99.25,
+      53.34,
+      25.61
+    ],
+    "above_j1962_axis_mm": 15.81,
+    "below_j1962_axis_mm": 9.8
+  },
+  "with_UNO_Q": {
+    "extent_with_plug_mm": [
+      99.25,
+      53.3433,
+      32.71
+    ],
+    "above_j1962_axis_mm": 15.81,
+    "below_j1962_axis_mm": 16.9
+  },
+  "substrates_mm": [
+    [
+      80.0,
+      53.34,
+      1.6
+    ],
+    [
+      61.5,
+      53.34,
+      1.6
+    ]
+  ],
+  "same_screw_axes_xy_mm": [
+    [
+      14.72,
+      2.543
+    ],
+    [
+      15.74,
+      50.803
+    ],
+    [
+      66.79,
+      35.563
+    ],
+    [
+      66.79,
+      7.623
+    ]
+  ],
+  "gap_mm": 3.6,
+  "Hirose_fit_window_mm": [
+    3.5,
+    3.75
+  ],
+  "sleeve_target_mm": [
+    3.55,
+    3.65
+  ],
+  "connector_body_overlap_mm3": 0.04922,
+  "connector_axial_overlap_mm": 0.94,
+  "min_aligned_header_tail_gap_mm": 1.62,
+  "UNO_Q_contact_insertion": [
+    {
+      "pins": 10,
+      "first_pin_xy_mm": [
+        19.55,
+        50.8
+      ],
+      "insertion_mm": 5.48,
+      "housing_to_socket_mm": 0.36
+    },
+    {
+      "pins": 8,
+      "first_pin_xy_mm": [
+        46.47,
+        50.8
+      ],
+      "insertion_mm": 5.48,
+      "housing_to_socket_mm": 0.36
+    },
+    {
+      "pins": 8,
+      "first_pin_xy_mm": [
+        28.69,
+        2.54
+      ],
+      "insertion_mm": 5.48,
+      "housing_to_socket_mm": 0.36
+    },
+    {
+      "pins": 6,
+      "first_pin_xy_mm": [
+        51.55,
+        2.54
+      ],
+      "insertion_mm": 5.48,
+      "housing_to_socket_mm": 0.36
+    }
+  ],
+  "closest_cross_board_pair": [
+    "Hirose receptacle",
+    "R06B FR4",
+    0.2
+  ],
+  "cross_board_interferences": [],
+  "UNO_Q_interferences": [],
+  "cable_gauge_13_by_8_mm_interferences": [],
+  "sleeve_interferences": [],
+  "screw_head_interferences": [],
+  "geometry_sha256": {
+    "R06A-Native-Geometry.step": "7164d7230e8900a7406147600759564c17be913b9ebd2b99d7d0b7ef7ef3635e",
+    "R06B-Native-Geometry.step": "8930f32038603e98bb6258a4427ed0eea6fcc66d2476b9480fbb1886b56c0ddf",
+    "ABX00162-UNO Q simplified.stp": "0be7caccc4b64064472271e015b6a8e43a23c6840685840ac9545501fd07f1d0",
+    "ATTEND-J1962-Carrier-Mating.step": "7b113c3c8f1cc1346181096b456387d5f6c74767461b542c861b475904688f4e",
+    "CL0684-4010-9-51.step": "07076d9ee90c9bbcbffa75bb62a44216c6ae50a4d8935e92f0e66ca41097f723",
+    "CL0684-4188-0-51.step": "53464e9ff5be790e1739d8aa9b4c9ba19ecb0085d79aefa1f3597d05f5e49f8c",
+    "USB_C_Receptacle_GCT_USB4085.step": "82235f7275d07f720e3c050f781397f4bef47fdc7e15dd507d68ccba861f1a35"
+  }
+}

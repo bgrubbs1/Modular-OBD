@@ -1,0 +1,7 @@
+Ref,Val,Package,PosX,PosY,Rot,Side
+J1,J1962 Type A male,J1962_ATTEND_226A_1202_Bottom,87.150000,-36.670000,0.000000,bottom
+J2,USB-C High-Speed device,USB_C_Receptacle_GCT_USB4085_EdgeSilk,18.310000,-41.365000,-90.000000,top
+J3,Top expansion socket 10 ways,PinSocket_1x10_P2.54mm_Vertical,29.550000,-12.540000,90.000000,top
+J4,Top expansion socket 8 ways,PinSocket_1x08_P2.54mm_Vertical,56.470000,-12.540000,90.000000,top
+J5,Top expansion socket 8 ways,PinSocket_1x08_P2.54mm_Vertical,38.690000,-60.800000,90.000000,top
+J6,Top expansion socket 6 ways,PinSocket_1x06_P2.54mm_Vertical,61.550000,-60.800000,90.000000,top

@@ -1,0 +1,10 @@
+(footprint "NPTH_0p70x1p50"
+      (version 20241229) (generator "m0_fit_coupon") (layer "F.Cu")
+      (descr "Nonplated hole for M0 mechanical qualification")
+      (attr board_only exclude_from_pos_files exclude_from_bom)
+      (fp_rect (start -0.850 -0.450) (end 0.850 0.450)
+        (stroke (width 0.05) (type default)) (fill none) (layer "F.CrtYd")
+        (uuid "af4714e8-7a4a-5051-b1d4-30f2e7bce7c0"))
+      (pad "" np_thru_hole oval (at 0 0) (size 1.5 0.7)
+        (drill oval 1.5 0.7) (layers "*.Cu" "*.Mask") (uuid "d98190d8-0b37-5dda-8fc3-804ce446f7d9"))
+    )

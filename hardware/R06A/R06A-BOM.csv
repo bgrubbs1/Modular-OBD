@@ -1,0 +1,97 @@
+Ref,Value,Manufacturer Part Number,Footprint,Population,Source
+J2,USB-C High-Speed device,USB4085-GF-A,M0-Local:USB_C_Receptacle_GCT_USB4085_EdgeSilk,Fit,https://gct.co/connector/usb4085
+TVS2,USB line ESD,USBLC6-2SC6,Package_TO_SOT_SMD:SOT-23-6,Fit,https://www.st.com/resource/en/datasheet/usblc6-2.pdf
+U7,USB-C sink current detector,TUSB320LAIRWBR,Package_DFN_QFN:Texas_X2QFN-12_1.6x1.6mm_P0.4mm,Fit,https://www.ti.com/lit/ds/symlink/tusb320lai.pdf
+U8,SN74LVC1G04DBVR,SN74LVC1G04DBVR,Package_TO_SOT_SMD:SOT-23-5,Fit,https://www.ti.com/product/SN74LVC1G04
+U9,SN74LVC1G08DBVR,SN74LVC1G08DBVR,Package_TO_SOT_SMD:SOT-23-5,Fit,https://www.ti.com/product/SN74LVC1G08
+U11,TPS2553DBVR-1,TPS2553DBVR-1,Package_TO_SOT_SMD:SOT-23-6,Fit,https://www.ti.com/lit/ds/symlink/tps2553.pdf
+Q1,Higher current limit select,AO3400A,Package_TO_SOT_SMD:SOT-23,Fit,https://www.aosmd.com/res/datasheets/AO3400A.pdf
+R1,909k 1% VBUS sense,RC0603FR-07909KL,Resistor_SMD:R_0603_1608Metric,Fit,
+R2,10k current detector pull-up,RC0603FR-0710KL,Resistor_SMD:R_0603_1608Metric,Fit,
+R3,60.4k 1% default limit,RC0603FR-0760K4L,Resistor_SMD:R_0603_1608Metric,Fit,
+R4,39.2k 1% high limit branch,RC0603FR-0739K2L,Resistor_SMD:R_0603_1608Metric,Fit,
+R8,100k high current default off,RC0603FR-07100KL,Resistor_SMD:R_0603_1608Metric,Fit,
+R9,100k CAN2 default off,RC0603FR-07100KL,Resistor_SMD:R_0603_1608Metric,Fit,
+C34,100nF raw VBUS bypass,GRM188R71C104KA01D,Capacitor_SMD:C_0603_1608Metric,Fit,
+C35,1uF current detector bypass,GRM188R71C105KA12D,Capacitor_SMD:C_0603_1608Metric,Fit,
+C36,100nF inverter bypass,GRM188R71C104KA01D,Capacitor_SMD:C_0603_1608Metric,Fit,
+C37,100nF interlock bypass,GRM188R71C104KA01D,Capacitor_SMD:C_0603_1608Metric,Fit,
+C1,2.2uF 16V X7R,GRM21BR71C225KA12L,Capacitor_SMD:C_0805_2012Metric,Fit,
+U2,3.3V LDO,TLV75533PDBVR,Package_TO_SOT_SMD:SOT-23-5,Fit,https://www.ti.com/lit/ds/symlink/tlv755p.pdf
+C2,4.7uF 10V X7R,GRM21BR71A475KA73L,Capacitor_SMD:C_0805_2012Metric,Fit,
+U3,USB-configured converter load switch,TPS22918DBVR,Package_TO_SOT_SMD:SOT-23-6,Fit,https://www.ti.com/lit/ds/symlink/tps22918.pdf
+R5,100k,RC0603FR-07100KL,Resistor_SMD:R_0603_1608Metric,Fit,
+C3,10nF switch slew control,GRM188R71H103KA01D,Capacitor_SMD:C_0603_1608Metric,Fit,
+U1,M463SGCAE,M463SGCAE,Package_QFP:LQFP-64_7x7mm_P0.4mm,Fit,https://www.nuvoton.com/export/resource-files/en-us--DS_M463_M467_Series_EN_Rev1.03.pdf
+C5,100nF X7R,GRM188R71C104KA01D,Capacitor_SMD:C_0603_1608Metric,Fit,
+C6,100nF X7R,GRM188R71C104KA01D,Capacitor_SMD:C_0603_1608Metric,Fit,
+C7,100nF X7R,GRM188R71C104KA01D,Capacitor_SMD:C_0603_1608Metric,Fit,
+C8,100nF X7R,GRM188R71C104KA01D,Capacitor_SMD:C_0603_1608Metric,Fit,
+C9,1uF X7R,GRM188R71C105KA12D,Capacitor_SMD:C_0603_1608Metric,Fit,
+C10,100nF,GRM188R71C104KA01D,Capacitor_SMD:C_0603_1608Metric,Fit,
+R6,10k,RC0603FR-0710KL,Resistor_SMD:R_0603_1608Metric,Fit,
+C11,30pF C0G,GRM1885C1H300JA01D,Capacitor_SMD:C_0603_1608Metric,Fit,
+C20,30pF C0G,GRM1885C1H300JA01D,Capacitor_SMD:C_0603_1608Metric,Fit,
+Y1,12 MHz crystal 18 pF,ABM8-12.000MHZ-B2-T,Crystal:Crystal_SMD_3225-4Pin_3.2x2.5mm,Fit,https://abracon.com/Resonators/abm8.pdf
+C21,1uF core LDO 1,GRM188R71C105KA12D,Capacitor_SMD:C_0603_1608Metric,Fit,
+C22,1uF core LDO 2,GRM188R71C105KA12D,Capacitor_SMD:C_0603_1608Metric,Fit,
+C30,100nF USB PHY supply,GRM188R71C104KA01D,Capacitor_SMD:C_0603_1608Metric,Fit,
+C31,1uF USB PHY regulator,GRM188R71C105KA12D,Capacitor_SMD:C_0603_1608Metric,Fit,
+R7,200R 1% USB PHY trim,RC0603FR-07200RL,Resistor_SMD:R_0603_1608Metric,Fit,
+FB3,600 ohm at 100 MHz,BLM18AG601SN1D,Inductor_SMD:L_0603_1608Metric,Fit,
+FB4,600 ohm at 100 MHz,BLM18AG601SN1D,Inductor_SMD:L_0603_1608Metric,Fit,
+FB5,600 ohm at 100 MHz,BLM18AG601SN1D,Inductor_SMD:L_0603_1608Metric,Fit,
+C32,100nF analog supply,GRM188R71C104KA01D,Capacitor_SMD:C_0603_1608Metric,Fit,
+C33,1uF reference,GRM188R71C105KA12D,Capacitor_SMD:C_0603_1608Metric,Fit,
+U5,5V fixed buck-boost,TPS63061DSCR,Package_SON:Texas_S-PWSON-N10,Fit,https://www.ti.com/lit/ds/symlink/tps63061.pdf
+L1,1uH shielded buck-boost inductor,XAL4020-102MEC,Inductor_SMD:L_Coilcraft_XAL4020-XXX,Fit,
+C23,22uF 10V X7R input,GRM31CR71A226KE15L,Capacitor_SMD:C_1206_3216Metric,Fit,
+C24,22uF 10V X7R input,GRM31CR71A226KE15L,Capacitor_SMD:C_1206_3216Metric,Fit,
+C25,22uF 10V X7R output,GRM31CR71A226KE15L,Capacitor_SMD:C_1206_3216Metric,Fit,
+C26,22uF 10V X7R output,GRM31CR71A226KE15L,Capacitor_SMD:C_1206_3216Metric,Fit,
+C27,22uF 10V X7R output,GRM31CR71A226KE15L,Capacitor_SMD:C_1206_3216Metric,Fit,
+C28,100nF auxiliary regulator bias,GRM188R71C104KA01D,Capacitor_SMD:C_0603_1608Metric,Fit,
+C29,220nF delayed enable,GRM188R71C224KA01D,Capacitor_SMD:C_0603_1608Metric,Fit,
+R19,470k delayed enable,RC0603FR-07470KL,Resistor_SMD:R_0603_1608Metric,Fit,
+D1,Schottky enable discharge,BAT54WS-7-F,Diode_SMD:D_SOD-323,Fit,
+R21,47k power-good divider upper,RC0603FR-0747KL,Resistor_SMD:R_0603_1608Metric,Fit,
+R22,68k power-good divider lower,RC0603FR-0768KL,Resistor_SMD:R_0603_1608Metric,Fit,
+U4,Isolated CAN FD,ADM3055EBRIZ,M0-Local:ADM3055E_RI20_Review,Fit,https://www.analog.com/media/en/technical-documentation/data-sheets/adm3055e-adm3057e.pdf
+R16,10k silent default,RC0603FR-0710KL,Resistor_SMD:R_0603_1608Metric,Fit,
+R17,10k TX recessive default,RC0603FR-0710KL,Resistor_SMD:R_0603_1608Metric,Fit,
+R18,47k arm sense isolation,RC0603FR-0747KL,Resistor_SMD:R_0603_1608Metric,Fit,
+SW1,TX arm switch,PCM12SMTR,Button_Switch_SMD:SW_SPDT_PCM12,Fit,https://www.littelfuse.com/assetdocs/littelfuse-ck-slide-pcm-series-datasheet?assetguid=d2f6a96c-7a9a-4c4e-a5aa-4fe3075dffe5
+J1,J1962 Type A male,226A-1202,M0-Local:J1962_ATTEND_226A_1202_Bottom,Fit,https://www.attend.com.tw/en/product.php?act=view&id=11
+TVS1,CAN line ESD,PESD2CANFD36VT-QR,Package_TO_SOT_SMD:SOT-23,Fit,https://www.nexperia.com/product/PESD2CANFD36VT-Q
+C12,100nF,GRM188R71C104KA01D,Capacitor_SMD:C_0603_1608Metric,Fit,
+C13,10uF X7R,GRM21BR71A106KE51L,Capacitor_SMD:C_0805_2012Metric,Fit,
+C14,100nF,GRM188R71C104KA01D,Capacitor_SMD:C_0603_1608Metric,Fit,
+C15,10nF,GRM188R71H103KA01D,Capacitor_SMD:C_0603_1608Metric,Fit,
+C16,220nF,GRM188R71C224KA01D,Capacitor_SMD:C_0603_1608Metric,Fit,
+C17,10uF X7R,GRM21BR71A106KE51L,Capacitor_SMD:C_0805_2012Metric,Fit,
+C18,100nF,GRM188R71C104KA01D,Capacitor_SMD:C_0603_1608Metric,Fit,
+C19,10nF,GRM188R71H103KA01D,Capacitor_SMD:C_0603_1608Metric,Fit,
+FB1,1k at 100MHz,BLM18AG102SN1D,Inductor_SMD:L_0603_1608Metric,Fit,
+FB2,1k at 100MHz,BLM18AG102SN1D,Inductor_SMD:L_0603_1608Metric,Fit,
+J7,CAN2 keyed field port,SM03B-GHS-TB(LF)(SN),Connector_JST:JST_GH_SM03B-GHS-TB_1x03-1MP_P1.25mm_Horizontal,Fit,https://www.jst-mfg.com/product/detail_e.php?series=105
+U10,TPS22918DBVR,TPS22918DBVR,Package_TO_SOT_SMD:SOT-23-6,Fit,https://www.ti.com/lit/ds/symlink/tps22918.pdf
+C46,10nF CAN2 switch slew,GRM188R71H103KA01D,Capacitor_SMD:C_0603_1608Metric,Fit,
+U6,Isolated CAN FD,ADM3055EBRIZ,M0-Local:ADM3055E_RI20_Review,Fit,https://www.analog.com/media/en/technical-documentation/data-sheets/adm3055e-adm3057e.pdf
+TVS3,CAN line ESD,PESD2CANFD36VT-QR,Package_TO_SOT_SMD:SOT-23,Fit,https://www.nexperia.com/product/PESD2CANFD36VT-Q
+R20,10k TX recessive default,RC0603FR-0710KL,Resistor_SMD:R_0603_1608Metric,Fit,
+C38,100nF,GRM188R71C104KA01D,Capacitor_SMD:C_0603_1608Metric,Fit,
+C39,10uF X7R,GRM21BR71A106KE51L,Capacitor_SMD:C_0805_2012Metric,Fit,
+C40,100nF,GRM188R71C104KA01D,Capacitor_SMD:C_0603_1608Metric,Fit,
+C41,10nF,GRM188R71H103KA01D,Capacitor_SMD:C_0603_1608Metric,Fit,
+C42,220nF,GRM188R71C224KA01D,Capacitor_SMD:C_0603_1608Metric,Fit,
+C43,10uF X7R,GRM21BR71A106KE51L,Capacitor_SMD:C_0805_2012Metric,Fit,
+C44,100nF,GRM188R71C104KA01D,Capacitor_SMD:C_0603_1608Metric,Fit,
+C45,10nF,GRM188R71H103KA01D,Capacitor_SMD:C_0603_1608Metric,Fit,
+FB6,1k at 100MHz,BLM18AG102SN1D,Inductor_SMD:L_0603_1608Metric,Fit,
+FB7,1k at 100MHz,BLM18AG102SN1D,Inductor_SMD:L_0603_1608Metric,Fit,
+J3,Top expansion socket 10 ways,SSW-110-01-G-S,Connector_PinSocket_2.54mm:PinSocket_1x10_P2.54mm_Vertical,Fit,
+J4,Top expansion socket 8 ways,SSW-108-01-G-S,Connector_PinSocket_2.54mm:PinSocket_1x08_P2.54mm_Vertical,Fit,
+J5,Top expansion socket 8 ways,SSW-108-01-G-S,Connector_PinSocket_2.54mm:PinSocket_1x08_P2.54mm_Vertical,Fit,
+J6,Top expansion socket 6 ways,SSW-106-01-G-S,Connector_PinSocket_2.54mm:PinSocket_1x06_P2.54mm_Vertical,Fit,
+J8,Optional host-side CAN3/4 link,SM08B-GHS-TB(LF)(SN),Connector_JST:JST_GH_SM08B-GHS-TB_1x08-1MP_P1.25mm_Horizontal,DNP,https://www.jst-mfg.com/product/detail_e.php?series=105
+J9,Keyed one-way host link,DF40HC(3.5)-20DS-0.4V(51),Connector_Hirose_DF40:Hirose_DF40HC(3.5)-20DS-0.4V_2x10_P0.4mm,Fit,https://www.hirose.com/en/product/p/CL0684-4188-0-51
