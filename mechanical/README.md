@@ -23,6 +23,6 @@ The script resolves GitHub `main` to a specific commit, checks the chosen STEP a
 | R06A carrier | [KiCad model](R06A-Native-Geometry.step) · [Substrate](R06A-substrate.step) |
 | R06B companion | [KiCad model](R06B-Native-Geometry.step) · [Substrate](R06B-substrate.step) |
 | AUX5-R01 | [Populated STEP](AUX5-R01-Populated.step) · [Substrate](AUX5-R01-substrate.step) |
-| CAN34-R01 | [Engineering review STEP](CAN34-R01-Populated-Review.step) |
+| CAN34-R02 | [Populated STEP](CAN34-R02-Populated.step) · [Substrate](CAN34-R02-Substrate.step) |
 
 The UNO Q models and adapted views credit Arduino SA under CC BY-SA 4.0. The native board STEP files use KiCad library models where available. The CAN 3/4 STEP includes datasheet part envelopes for the Abracon ASE oscillator and the field connector. [Arduino STEP source](https://docs.arduino.cc/resources/models/ABX00162-step.zip) · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) · [KiCad library terms](https://www.kicad.org/libraries/license/) · [Abracon ASE dimensions](https://abracon.com/parametric/oscillators/ASE-40.000MHZ-L-C-T)

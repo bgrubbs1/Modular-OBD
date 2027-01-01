@@ -1,0 +1,10 @@
+DeutschCavity,GHPosition,Function,Disposition
+A,3,Isolated field return,Verify the target OEM assigns diagnostic ground to A
+B,,Vehicle power,Empty cavity
+C,1,CAN high,Twisted pair with D
+D,2,CAN low,Twisted pair with C
+E,,Shield,Empty cavity
+F,,Vehicle-specific interface,Empty cavity
+G,,Vehicle-specific interface,Empty cavity
+H,,Vehicle-specific interface,Empty cavity
+J,,Vehicle-specific interface,Empty cavity

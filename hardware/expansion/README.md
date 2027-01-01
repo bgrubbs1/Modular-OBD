@@ -1,10 +1,13 @@
 # Expansion engineering files
 
-| Module | Native CAD and BOM | Current status |
+| Module | Native design and BOM | CAD and prototype manufacturing |
 | --- | --- | --- |
-| AUX5-R01 | [KiCad project](AUX5-R01/AUX5-R01.kicad_pro) · [BOM](AUX5-R01/AUX5-R01-BOM.csv) · [STEP](../../mechanical/AUX5-R01-Populated.step) | Regulated 5 V input and current-limited distribution. KiCad 10.0.5 reports zero ERC errors, board rule violations, opens, and schematic parity mismatches. Power and fit bench checks are pending. |
-| CAN34-R01 | [KiCad project](CAN34-R01/CAN34-R01.kicad_pro) · [BOM](CAN34-R01/CAN34-R01-BOM.csv) · [STEP](../../mechanical/CAN34-R01-Populated-Review.step) | Two isolated, hardware-silent CAN FD receive channels. KiCad 10.0.5 reports zero ERC errors, board rule violations, or parity mismatches and two unconnected items. |
+| AUX5-R01, regulated 5 V distribution | [KiCad](AUX5-R01/AUX5-R01.kicad_pro) · [BOM](AUX5-R01/AUX5-R01-BOM.csv) · [Circuit and pinout](AUX5-R01/README.md) | [Populated STEP](../../mechanical/AUX5-R01-Populated.step) · [Gerbers and drill](../../manufacturing/AUX5-R01/AUX5-R01-Prototype-Gerbers.zip) · [Placement](../../manufacturing/AUX5-R01/AUX5-R01-Placement.csv) |
+| CAN34-R02, two additional isolated CAN FD receive channels | [KiCad](CAN34-R02/CAN34-R02.kicad_pro) · [BOM](CAN34-R02/CAN34-R02-BOM.csv) · [Circuit and integration](CAN34-R02/README.md) | [Populated STEP](../../mechanical/CAN34-R02-Populated.step) · [Gerbers and drill](../../manufacturing/CAN34-R02/CAN34-R02-Prototype-Gerbers.zip) · [Placement](../../manufacturing/CAN34-R02/CAN34-R02-Placement.csv) |
+| J1939 Type II primary CAN harness | [Harness BOM](Truck-Type2-R01/Truck-Type2-R01-BOM.csv) · [Wire list](Truck-Type2-R01/Truck-Type2-R01-Wires.csv) | [Assembly and continuity checks](Truck-Type2-R01/README.md) |
 
-CAN34-R01 still needs the CAN 4 converter-supply connection from U6.19 to C416.1 and the CAN 3 isolated return connection at U5.15. It uses the R06A J8 SPI and interrupt harness plus separate regulated 5 V and R06A-powered 3.3 V reference connections. The VIO pickup, assembled fit, and synchronized four-channel capture remain to be verified.
+AUX5-R01 and CAN34-R02 pass KiCad ERC, DRC, connectivity, and schematic parity. The AUX5 input is already-regulated 5 V. The CAN34 integration also needs the separate host VIO feed and J8 connector. Test USB capture, the power budget, the harnesses, and the fitted stack on a bench before relying on these add-ons.
 
-The R06 base quote contains only the R06A and R06B manufacturing files. [PCBWay quote package](../../manufacturing/README.md)
+The light-truck legacy receiver and UTV harness remain engineering targets. The Polaris model, year, and connector are still unknown. [Vehicle interfaces](Vehicle-Interfaces.md) · [CANExplorer capability coverage](CANExplorer-Coverage.md) · [R06A J8 signal map](R06A-J8.csv)
+
+PCBWay quote files for the base are in the R06A and R06B folders. [R06 quote package](../../manufacturing/README.md)

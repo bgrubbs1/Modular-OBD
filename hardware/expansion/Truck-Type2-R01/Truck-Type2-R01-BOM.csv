@@ -1,0 +1,9 @@
+Item,Quantity,Manufacturer,MPN or specification,Description,Source
+P1,1,TE Connectivity,HD16-9-1939S-P080,Green Type II diagnostic plug with receptacle for socket terminals,https://www.te.com/en/product-HD16-9-1939S-P080.html
+P1-Crimp,3,TE Connectivity,0462-201-1631,Size 16 solid sockets for cavities A C D,https://www.te.com/en/product-0462-201-1631.html
+P2,1,JST,GHR-03V-S,Three-position GH receptacle housing,https://www.jst-mfg.com/product/pdf/eng/eGH.pdf
+P2-Crimp,3,JST,SSHL-002T-P0.2,GH crimp contacts for the field port,https://www.jst-mfg.com/product/pdf/eng/eGH.pdf
+Wire-CAN,1,,120 ohm twisted CAN pair,Select DEUTSCH-end wire matching the socket and rear seal and splice to compatible JST tails,
+Wire-REF,1,,Field reference lead,Use the same approved wire transitions as the CAN pair,
+Seals,6,,TE HD10 size 16 compatible cavity seal,Select for the exact housing rear seal style before field use,https://www.te.com/en/product-HD16-9-1939S-P080.html
+Strain relief,1,,Mechanically retained heat-shrink or backshell,Retain the cable and insulate the wire transitions,

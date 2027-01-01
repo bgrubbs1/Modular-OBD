@@ -1,0 +1,53 @@
+Ref,Value,MPN,Footprint,Source
+J1,R06A J8 SPI-only harness,SM08B-GHS-TB(LF)(SN),Connector_JST:JST_GH_SM08B-GHS-TB_1x08-1MP_P1.25mm_Horizontal,https://www.jst-mfg.com/product/detail_e.php?series=105
+J2,Host 3.3 V VIO reference only,SM02B-GHS-TB(LF)(SN),Connector_JST:JST_GH_SM02B-GHS-TB_1x02-1MP_P1.25mm_Horizontal,https://www.jst-mfg.com/product/detail_e.php?series=105
+J3,AUX5 protected 5 V input,SM05B-GHS-TB(LF)(SN),Connector_JST:JST_GH_SM05B-GHS-TB_1x05-1MP_P1.25mm_Horizontal,https://www.jst-mfg.com/product/detail_e.php?series=105
+U7,TXU0304 partial-power-down translator,TXU0304PWR,Package_SO:TSSOP-14_4.4x5mm_P0.65mm,https://www.ti.com/lit/ds/symlink/txu0304.pdf
+U8,TXU0204 partial-power-down translator,TXU0204PWR,Package_SO:TSSOP-14_4.4x5mm_P0.65mm,https://www.ti.com/lit/ds/symlink/txu0204.pdf
+R1,10 k host CS3 inactive at reset,RC0603FR-0710KL,Resistor_SMD:R_0603_1608Metric,
+R2,10 k host CS4 inactive at reset,RC0603FR-0710KL,Resistor_SMD:R_0603_1608Metric,
+R3,10 k CAN3 CS inactive,RC0603FR-0710KL,Resistor_SMD:R_0603_1608Metric,
+R4,10 k CAN4 CS inactive,RC0603FR-0710KL,Resistor_SMD:R_0603_1608Metric,
+C1,100 nF bypass,GRM188R71C104KA01D,Capacitor_SMD:C_0603_1608Metric,
+C2,100 nF bypass,GRM188R71C104KA01D,Capacitor_SMD:C_0603_1608Metric,
+C3,100 nF bypass,GRM188R71C104KA01D,Capacitor_SMD:C_0603_1608Metric,
+C4,100 nF bypass,GRM188R71C104KA01D,Capacitor_SMD:C_0603_1608Metric,
+U9,3.3 V logic LDO,TLV75533PDBVR,Package_TO_SOT_SMD:SOT-23-5,https://www.ti.com/lit/ds/symlink/tlv755p.pdf
+C5,1 uF bypass,GRM188R71C105KA12D,Capacitor_SMD:C_0603_1608Metric,
+C6,1 uF bypass,GRM188R71C105KA12D,Capacitor_SMD:C_0603_1608Metric,
+Y1,40 MHz CMOS clock,ASE-40.000MHZ-LC-T,Oscillator:Oscillator_SMD_Abracon_ASE-4Pin_3.2x2.5mm,https://abracon.com/Oscillators/ASE.pdf
+C7,100 nF bypass,GRM188R71C104KA01D,Capacitor_SMD:C_0603_1608Metric,
+U3,MCP2518FD receive controller,MCP2518FD-E/SL,Package_SO:SOIC-14_3.9x8.7mm_P1.27mm,https://ww1.microchip.com/downloads/en/DeviceDoc/External-CAN-FD-Controller-with-SPI-Interface-DS20006027B.pdf
+R30,330 ohm SDO series,RC0603FR-07330RL,Resistor_SMD:R_0603_1608Metric,
+C30,100 nF bypass,GRM188R71C104KA01D,Capacitor_SMD:C_0603_1608Metric,
+C31,1 uF bypass,GRM188R71C105KA12D,Capacitor_SMD:C_0603_1608Metric,
+U5,Isolated CAN FD,ADM3055EBRIZ,M0-Local:ADM3055E_RI20_Review,https://www.analog.com/media/en/technical-documentation/data-sheets/adm3055e-adm3057e.pdf
+FB31,1k at 100MHz,BLM18AG102SN1D,Inductor_SMD:L_0603_1608Metric,
+FB32,1k at 100MHz,BLM18AG102SN1D,Inductor_SMD:L_0603_1608Metric,
+TVS3,CAN line ESD,PESD2CANFD36VT-QR,Package_TO_SOT_SMD:SOT-23,https://www.nexperia.com/product/PESD2CANFD36VT-Q
+C312,100nF,GRM188R71C104KA01D,Capacitor_SMD:C_0603_1608Metric,
+C313,10uF X7R,GRM21BR71A106KE51L,Capacitor_SMD:C_0805_2012Metric,
+C314,100nF,GRM188R71C104KA01D,Capacitor_SMD:C_0603_1608Metric,
+C315,10nF,GRM188R71H103KA01D,Capacitor_SMD:C_0603_1608Metric,
+C316,220nF,GRM188R71C224KA01D,Capacitor_SMD:C_0603_1608Metric,
+C317,10uF X7R,GRM21BR71A106KE51L,Capacitor_SMD:C_0805_2012Metric,
+C318,100nF,GRM188R71C104KA01D,Capacitor_SMD:C_0603_1608Metric,
+C319,10nF,GRM188R71H103KA01D,Capacitor_SMD:C_0603_1608Metric,
+J4,Channel 3 isolated field port,SM03B-GHS-TB(LF)(SN),Connector_JST:JST_GH_SM03B-GHS-TB_1x03-1MP_P1.25mm_Horizontal,https://www.jst-mfg.com/product/detail_e.php?series=105
+U4,MCP2518FD receive controller,MCP2518FD-E/SL,Package_SO:SOIC-14_3.9x8.7mm_P1.27mm,https://ww1.microchip.com/downloads/en/DeviceDoc/External-CAN-FD-Controller-with-SPI-Interface-DS20006027B.pdf
+R40,330 ohm SDO series,RC0603FR-07330RL,Resistor_SMD:R_0603_1608Metric,
+C40,100 nF bypass,GRM188R71C104KA01D,Capacitor_SMD:C_0603_1608Metric,
+C41,1 uF bypass,GRM188R71C105KA12D,Capacitor_SMD:C_0603_1608Metric,
+U6,Isolated CAN FD,ADM3055EBRIZ,M0-Local:ADM3055E_RI20_Review,https://www.analog.com/media/en/technical-documentation/data-sheets/adm3055e-adm3057e.pdf
+FB41,1k at 100MHz,BLM18AG102SN1D,Inductor_SMD:L_0603_1608Metric,
+FB42,1k at 100MHz,BLM18AG102SN1D,Inductor_SMD:L_0603_1608Metric,
+TVS4,CAN line ESD,PESD2CANFD36VT-QR,Package_TO_SOT_SMD:SOT-23,https://www.nexperia.com/product/PESD2CANFD36VT-Q
+C412,100nF,GRM188R71C104KA01D,Capacitor_SMD:C_0603_1608Metric,
+C413,10uF X7R,GRM21BR71A106KE51L,Capacitor_SMD:C_0805_2012Metric,
+C414,100nF,GRM188R71C104KA01D,Capacitor_SMD:C_0603_1608Metric,
+C415,10nF,GRM188R71H103KA01D,Capacitor_SMD:C_0603_1608Metric,
+C416,220nF,GRM188R71C224KA01D,Capacitor_SMD:C_0603_1608Metric,
+C417,10uF X7R,GRM21BR71A106KE51L,Capacitor_SMD:C_0805_2012Metric,
+C418,100nF,GRM188R71C104KA01D,Capacitor_SMD:C_0603_1608Metric,
+C419,10nF,GRM188R71H103KA01D,Capacitor_SMD:C_0603_1608Metric,
+J5,Channel 4 isolated field port,SM03B-GHS-TB(LF)(SN),Connector_JST:JST_GH_SM03B-GHS-TB_1x03-1MP_P1.25mm_Horizontal,https://www.jst-mfg.com/product/detail_e.php?series=105

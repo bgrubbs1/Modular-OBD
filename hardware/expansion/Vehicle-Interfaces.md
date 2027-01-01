@@ -1,0 +1,16 @@
+# Truck and Polaris field interfaces
+
+Each CAN field port exposes three contacts. Pin 1 is CAN_H, pin 2 is CAN_L, and pin 3 is the corresponding channel's isolated return. No vehicle-battery conductor belongs on that three-contact cable. Do not add a permanent termination resistor to a tap into an already terminated bus. The CAN34 circuit holds both transceivers in hardware silent mode.
+
+## Trucks
+
+- For heavy-duty J1939, use the isolated CAN layer and a harness matched to the documented vehicle diagnostic connector. The Type 2 wire schedule uses documented contacts C and D for primary CAN. Keep the shield distinct from the signal reference and verify the return on the exact vehicle drawing. [Type 2 harness and wire schedule](Truck-Type2-R01/README.md) · [Connector assignment reference](https://www.peak-system.com/products/accessories/cables/pcan-cable-j1939/) A CAN cable alone does not cover J1708/J1587.
+- The 2006 Ford Ranger 2.3L manual remains the first light-truck target. J1850 PWM/SCP is the interface to verify for that vehicle. It needs its own receive front end and decoder. CANExplorer documents a VPW path for GM Class 2, so that guide is not evidence of Ford PWM support. [J1850 VPW guide](https://akj7.github.io/CANExplorer/user-guide/j1850/)
+
+## Polaris UTV and cabin A/C
+
+The reported vehicle was a fast Polaris with a cabin A/C system. Polaris documents factory HVAC on more than one NorthStar line, including the 114 hp XPEDITION XP/ADV NorthStar and the RANGER XD 1500 and RANGER XP 1000. The description does not identify the model, year, diagnostic connector or HVAC module. The UTV harness remains unpinned until the exact machine is identified and its connector is verified. [XPEDITION NorthStar specifications](https://cdn1.polaris.com/globalassets/orv/2026/pga/catalog-homepage/02-catalog-pdf/update/my26-xpedition-catalog-web.pdf?v=dce86a5d#page=38) · [RANGER XD 1500 NorthStar HVAC](https://www.polaris.com/en-us/off-road/ranger/models/ranger-xd-1500-northstar/) · [RANGER XP 1000 NorthStar A/C reference](https://www.polaris.com/en-us/off-road/owner-resources/help-center/article/KA-01497/)
+
+An isolated receiver can record existing network traffic if the diagnostic connector exposes it. A blower, clutch or blend-door actuator test is a separate OEM diagnostic capability. The XPEDITION owner manual describes operating the fan and A/C controls in the cab. OEM diagnostic active-output coverage needs a separate model-specific check. [Polaris XPEDITION owner manual](https://publications.polaris.com/owner/owners-manuals/0000774903.xml?onepage=true)
+
+For the 2025 XPEDITION XP/XP5 NorthStar, Polaris lists a 25 A HVAC fuse, a separate 5 A HVAC control fuse and a 10 A clutch fuse. Those assignments identify separate circuits but do not establish a CAN address or an actuator command. Polaris documents component output tests in Digital Wrench II generally. The exact vehicle's service information must confirm an HVAC-specific test. The model badge and year determine the mating cable. [NorthStar fuse assignments](https://publications.polaris.com/owner/owners-manuals/9941876_R02/0000964779.xml/%24/0000807261) · [Polaris Digital Wrench II service bulletin](https://static.nhtsa.gov/odi/tsbs/2026/MC-11037095-0001.pdf#page=1)

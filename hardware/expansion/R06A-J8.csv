@@ -1,0 +1,10 @@
+R06A pin,Native net,Direction as routed,CAN34 connection
+1,EXP_SPI_SCK,From base,CAN34 J1.1
+2,EXP_SPI_MISO,To base,CAN34 J1.2
+3,EXP_SPI_MOSI,From base,CAN34 J1.3
+4,EXP_CAN3_CS_N,From base,CAN34 J1.4
+5,EXP_CAN4_CS_N,From base,CAN34 J1.5
+6,EXP_CAN3_IRQ_N,To base,CAN34 J1.6
+7,EXP_CAN4_IRQ_N,To base,CAN34 J1.7
+8,HOST_GND,Reference,CAN34 J1.8
+MP,HOST_GND,Mounting pad,No cable contact
