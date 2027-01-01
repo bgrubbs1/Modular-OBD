@@ -129,6 +129,11 @@ static void vendor_request(void)
         stall_control();
         return;
     }
+    if (gUsbCmd.bRequest == M0_GS_CAPTURE_METADATA &&
+        (gUsbCmd.bmRequestType != 0xc1 || gUsbCmd.wValue != 0 || gUsbCmd.wLength != 16)) {
+        stall_control();
+        return;
+    }
     if (gUsbCmd.bmRequestType == 0xc1) {
         size_t count = m0_gs_control_in(gUsbCmd.bRequest, gUsbCmd.wValue, ctrl_data);
         if (count) {

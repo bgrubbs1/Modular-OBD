@@ -1,4 +1,5 @@
 #include "gs_usb.h"
+#include "board.h"
 
 #include <string.h>
 
@@ -29,9 +30,13 @@ struct mode_request {
 
 struct m0_channel m0_channels[M0_CHANNELS];
 
-static struct m0_gs_frame queue[QUEUE_CAPACITY];
+struct queued_frame {
+    struct m0_gs_frame frame;
+    uint32_t tick_ms, sequence;
+};
+static struct queued_frame queue[QUEUE_CAPACITY];
 static unsigned count, first, next_channel;
-static bool little_endian_host;
+static bool little_endian_host, metadata_negotiated;
 
 static const struct {
     uint32_t features, clock_hz;
@@ -42,7 +47,7 @@ static const struct {
     {1, 32, 1, 16, 16, 1, 32, 1},
 };
 
-_Static_assert(sizeof(struct m0_gs_frame) == M0_GS_FD_SIZE, "gs_usb frame ABI");
+_Static_assert(sizeof(struct m0_gs_frame) == M0_GS_FD_SIZE + M0_GS_METADATA_SIZE, "gs_usb frame storage");
 _Static_assert(offsetof(struct m0_gs_frame, data) == 12, "gs_usb header ABI");
 _Static_assert(sizeof(struct configuration) == 12, "gs_usb configuration ABI");
 _Static_assert(sizeof(caps) == 72, "gs_usb timing constants ABI");
@@ -69,9 +74,9 @@ static void flush_channel(unsigned channel)
 {
     unsigned kept = 0;
     for (unsigned i = 0; i < count; ++i) {
-        struct m0_gs_frame *frame = &queue[(first + i) % QUEUE_CAPACITY];
-        if (frame->channel != channel) {
-            queue[(first + kept++) % QUEUE_CAPACITY] = *frame;
+        struct queued_frame *item = &queue[(first + i) % QUEUE_CAPACITY];
+        if (item->frame.channel != channel) {
+            queue[(first + kept++) % QUEUE_CAPACITY] = *item;
         }
     }
     count = kept;
@@ -84,6 +89,7 @@ static void stop_channel(unsigned ch)
     }
     m0_channels[ch].running = false;
     m0_channels[ch].fd = false;
+    m0_channels[ch].metadata = false;
     m0_channels[ch].overflow_pending = false;
     flush_channel(ch);
 }
@@ -99,12 +105,14 @@ void m0_gs_reset_all(void)
     }
     count = first = next_channel = 0;
     little_endian_host = false;
+    metadata_negotiated = false;
 }
 
 bool m0_gs_control_out(uint8_t request, uint16_t ch, const void *buffer, size_t size)
 {
     if (request == M0_GS_HOST_FORMAT) {
         uint32_t byte_order;
+        metadata_negotiated = false;
         if (size != sizeof(byte_order)) {
             return false;
         }
@@ -147,7 +155,8 @@ bool m0_gs_control_out(uint8_t request, uint16_t ch, const void *buffer, size_t 
             return true;
         }
         if (mode.mode != 1 || !(mode.flags & MODE_LISTEN) ||
-            (mode.flags & ~(MODE_LISTEN | MODE_FD))) {
+            (mode.flags & ~(MODE_LISTEN | MODE_FD | M0_GS_MODE_METADATA)) ||
+            ((mode.flags & M0_GS_MODE_METADATA) && !metadata_negotiated)) {
             return false;
         }
         stop_channel(ch);
@@ -156,6 +165,7 @@ bool m0_gs_control_out(uint8_t request, uint16_t ch, const void *buffer, size_t 
             return false;
         }
         channel->fd = fd;
+        channel->metadata = (mode.flags & M0_GS_MODE_METADATA) != 0;
         channel->running = true;
         return true;
     }
@@ -166,6 +176,18 @@ bool m0_gs_control_out(uint8_t request, uint16_t ch, const void *buffer, size_t 
 
 size_t m0_gs_control_in(uint8_t request, uint16_t ch, void *reply)
 {
+    if (request == M0_GS_CAPTURE_METADATA) {
+        if (!little_endian_host || ch != 0) {
+            return 0;
+        }
+        const uint8_t metadata_caps[16] = {
+            0x4d, 0x30, 0x52, 0x58, 1, 0, 0, 0,
+            0xe8, 0x03, 0, 0, 0xc0, 0, 0, 0,
+        };
+        memcpy(reply, metadata_caps, sizeof(metadata_caps));
+        metadata_negotiated = true;
+        return sizeof(metadata_caps);
+    }
     if (request == M0_GS_DEVICE_CONFIG) {
         const struct configuration config = {{0}, M0_CHANNELS - 1, 2, 6};
         memcpy(reply, &config, sizeof(config));
@@ -213,6 +235,7 @@ static void take_hardware(unsigned ch)
     if (!state->fd && (frame.flags & M0_GS_FDF)) {
         return;
     }
+    uint32_t tick_ms = m0_millis();
     ++state->received;
     if (count == QUEUE_CAPACITY) {
         ++state->queue_drops;
@@ -225,7 +248,16 @@ static void take_hardware(unsigned ch)
         frame.flags |= M0_GS_OVERFLOW;
         state->overflow_pending = false;
     }
-    queue[(first + count++) % QUEUE_CAPACITY] = frame;
+    queue[(first + count++) % QUEUE_CAPACITY] = (struct queued_frame){
+        .frame = frame, .tick_ms = tick_ms, .sequence = state->received,
+    };
+}
+
+static void put_le32(uint8_t *p, uint32_t value)
+{
+    for (unsigned i = 0; i < 4; ++i) {
+        p[i] = (uint8_t)(value >> (8u * i));
+    }
 }
 
 size_t m0_gs_receive(struct m0_gs_frame *out)
@@ -237,8 +269,16 @@ size_t m0_gs_receive(struct m0_gs_frame *out)
     if (!out || !count) {
         return 0;
     }
-    *out = queue[first];
+    struct queued_frame item = queue[first];
+    *out = item.frame;
     first = (first + 1) % QUEUE_CAPACITY;
     --count;
-    return m0_channels[out->channel].fd ? M0_GS_FD_SIZE : M0_GS_CLASSIC_SIZE;
+    size_t length = m0_channels[out->channel].fd ? M0_GS_FD_SIZE : M0_GS_CLASSIC_SIZE;
+    if (m0_channels[out->channel].metadata) {
+        uint8_t *bytes = (uint8_t *)out;
+        put_le32(bytes + length, item.tick_ms);
+        put_le32(bytes + length + 4, item.sequence);
+        length += M0_GS_METADATA_SIZE;
+    }
+    return length;
 }

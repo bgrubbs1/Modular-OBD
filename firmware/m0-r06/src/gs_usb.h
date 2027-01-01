@@ -12,6 +12,8 @@
 #define M0_CAN_CLOCK_HZ 40000000u
 #define M0_GS_CLASSIC_SIZE 20u
 #define M0_GS_FD_SIZE 76u
+#define M0_GS_METADATA_SIZE 8u
+#define M0_GS_MODE_METADATA (1u << 16)
 
 #define M0_GS_EFF 0x80000000u
 #define M0_GS_RTR 0x40000000u
@@ -26,6 +28,7 @@ enum {
     M0_GS_DATA_BITTIMING = 10,
     M0_GS_BT_CONST_EXT = 11,
     M0_GS_CAPTURE_COUNTERS = 0xa0,
+    M0_GS_CAPTURE_METADATA = 0xa1,
 };
 
 enum {
@@ -51,6 +54,7 @@ struct m0_gs_frame {
     uint8_t flags;
     uint8_t reserved;
     uint8_t data[64];
+    uint8_t metadata_storage[M0_GS_METADATA_SIZE];
 };
 
 struct m0_channel {
@@ -58,6 +62,7 @@ struct m0_channel {
     struct m0_bittiming data;
     bool running;
     bool fd;
+    bool metadata;
     bool overflow_pending;
     uint32_t received;
     uint32_t queue_drops;

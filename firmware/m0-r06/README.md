@@ -7,7 +7,7 @@ R06A carries the M463SGCAE, USB-C connection and two isolated CAN receivers. The
 | `m0-r06-listen-2ch` | `can0`, `can1` | R06A isolated CAN 1 and 2 |
 | `m0-r06-listen-4ch` | `can0` through `can3` | R06A plus CAN34-R02 isolated CAN 3 and 4 |
 
-Both profiles require controller listen-only mode. The M463 keeps its CAN transmit pins at their input defaults. The expansion uses two MCP2518FD controllers in listen-only mode. USB and Socketcand transmit requests have no forwarding path to a CAN controller.
+Both profiles require controller listen-only mode. The companion can negotiate a private receive-record trailer with MCU FIFO-service milliseconds and a per-channel accepted-frame sequence. Legacy records remain 20 bytes in Classical CAN mode and 76 bytes in FD mode. Opted-in records are 28 and 84 bytes. [Protocol and source credits](https://github.com/bgrubbs1/Modular-OBD-Software/blob/main/docs/receive-metadata.md) The M463 keeps its CAN transmit pins at their input defaults. The expansion uses two MCP2518FD controllers in listen-only mode. USB and Socketcand transmit requests have no forwarding path to a CAN controller.
 
 ## Build
 
