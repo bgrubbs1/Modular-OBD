@@ -1,0 +1,32 @@
+{
+  "https://www.sae.org/standards/content/j1708_201609/": {
+    "status": "cached product page",
+    "content_type": "text/html",
+    "kind": "html",
+    "source": "https://www.sae.org/standards/content/j1708_201609/",
+    "bytes": 15948,
+    "sha256": "36b5aa14e79590117844cab7dd7a93de8219471cca60b425d8f46c7aab1efe07",
+    "file": "cache/sae-j1708.html"
+  },
+  "https://www.ti.com/lit/ds/symlink/sn65hvd37.pdf": {
+    "status": "cached document",
+    "content_type": "application/pdf",
+    "kind": "pdf",
+    "source": "https://www.ti.com/lit/ds/symlink/sn65hvd37.pdf",
+    "bytes": 683565,
+    "sha256": "a3429080066326f1ad7778b816ee981b391d468c6e3cc88d1176067157260e39",
+    "file": "cache/sn65hvd37.pdf"
+  },
+  "https://www.macktrucks.com/media/files/body-builder/2026/mack-section-3-vecu-5-1.pdf": {
+    "status": "Supplier link retained · unrecognized manufacturer response (application/pdf)"
+  },
+  "https://www.jst-mfg.com/product/pdf/eng/eGH.pdf": {
+    "status": "cached document",
+    "content_type": "application/pdf",
+    "kind": "pdf",
+    "source": "https://www.jst-mfg.com/product/pdf/eng/eGH.pdf",
+    "bytes": 146619,
+    "sha256": "b1dcb317b6b9a4fbbedd2dbf42c64c95306a252d23de8933b85fcf161240b722",
+    "file": "cache/jst-gh-drawing.pdf"
+  }
+}

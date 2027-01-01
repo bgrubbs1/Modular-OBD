@@ -1,0 +1,12 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "modular-obd-legacy-can",
+  "version": "0.1.0",
+  "description": "Offline documentation and evidence tools for SWCAN and fault-tolerant CAN receivers.",
+  "repository": "https://github.com/bgrubbs1/Modular-OBD",
+  "extensions": {
+    "com.openai": {
+      "requires_local_executor": true
+    }
+  }
+}

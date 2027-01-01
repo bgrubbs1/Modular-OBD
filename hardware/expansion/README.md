@@ -8,6 +8,6 @@
 
 AUX5-R01 and CAN34-R02 pass KiCad ERC, DRC, connectivity, and schematic parity. The AUX5 input is already-regulated 5 V. The CAN34 integration also needs the separate host VIO feed and J8 connector. Test USB capture, the power budget, the harnesses, and the fitted stack on a bench before relying on these add-ons.
 
-The light-truck legacy receiver and UTV harness remain engineering targets. The Polaris model, year, and connector are still unknown. [Vehicle interfaces](Vehicle-Interfaces.md) · [CANExplorer capability coverage](CANExplorer-Coverage.md) · [R06A J8 signal map](R06A-J8.csv)
+The J1850 PWM/VPW and J1708 receive fixtures have [routed native CAD, parts lists, and Fusion files](../../modules/README.md). Both passed KiCad ERC, DRC, open and parity checks. The Polaris model, year, and connector are still unknown. [Vehicle interfaces](Vehicle-Interfaces.md) · [CANExplorer capability coverage](CANExplorer-Coverage.md) · [R06A J8 signal map](R06A-J8.csv)
 
 PCBWay quote files for the base are in the R06A and R06B folders. [R06 quote package](../../manufacturing/README.md)

@@ -1,0 +1,14 @@
+{
+  "https://www.microchip.com/en-us/solutions/automotive-and-transportation/automotive-infotainment/most-technology": {
+    "status": "HTTP 403 · supplier link retained"
+  },
+  "https://ww1.microchip.com/downloads/aemDocuments/documents/OTH/ProductDocuments/Brochures/00001935B.pdf": {
+    "status": "cached document",
+    "content_type": "application/pdf",
+    "kind": "pdf",
+    "source": "https://ww1.microchip.com/downloads/aemDocuments/documents/OTH/ProductDocuments/Brochures/00001935B.pdf",
+    "bytes": 541521,
+    "sha256": "3c53b3a830947649912501dc963166d86afb6d067a34a0b66be9a05263156f8a",
+    "file": "cache/os81118-brochure.pdf"
+  }
+}

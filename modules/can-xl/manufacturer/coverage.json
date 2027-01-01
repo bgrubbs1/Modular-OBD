@@ -1,0 +1,20 @@
+{
+  "https://www.can-cia.org/can-knowledge/can-xl": {
+    "status": "cached product page",
+    "content_type": "text/html",
+    "kind": "html",
+    "source": "https://www.can-cia.org/can-knowledge/can-xl",
+    "bytes": 74581,
+    "sha256": "b807ba8f60cd87da7eae25ca7aa3c0567b5bcacb287fb796342251643ea66c2c",
+    "file": "cache/cia-can-xl.html"
+  },
+  "https://www.bosch-semiconductors.com/ip-modules/can-ip-modules/xs-can/": {
+    "status": "cached product page",
+    "content_type": "text/html",
+    "kind": "html",
+    "source": "https://www.bosch-semiconductors.com/products/ip-modules/can-ip-modules/xs-can/",
+    "bytes": 79121,
+    "sha256": "d12172cc5c273423f44046dd004c5bea6a2deb5b10b5036cac8f7ea55d5a3313",
+    "file": "cache/bosch-xs-can.html"
+  }
+}

@@ -1,0 +1,21 @@
+Ref,Value,MPN,Footprint,Source
+J1,Fixture pulses 0 to 8 V,SM04B-GHS-TB(LF)(SN),Connector_JST:JST_GH_SM04B-GHS-TB_1x04-1MP_P1.25mm_Horizontal,https://www.jst-mfg.com/product/pdf/eng/eGH.pdf
+J2,Recorder and power,SM06B-GHS-TB(LF)(SN),Connector_JST:JST_GH_SM06B-GHS-TB_1x06-1MP_P1.25mm_Horizontal,https://www.jst-mfg.com/product/pdf/eng/eGH.pdf
+U1,TLV1704AQPWRQ1 receive comparator,TLV1704AQPWRQ1,Package_SO:TSSOP-14_4.4x5mm_P0.65mm,https://www.ti.com/lit/ds/symlink/tlv1704-q1.pdf
+R1,47 k,RC0805FR-0747KL,Resistor_SMD:R_0805_2012Metric,
+R2,22 k,RC0805FR-0722KL,Resistor_SMD:R_0805_2012Metric,
+R3,47 k,RC0805FR-0747KL,Resistor_SMD:R_0805_2012Metric,
+R4,22 k,RC0805FR-0722KL,Resistor_SMD:R_0805_2012Metric,
+R5,47 k,RC0805FR-0747KL,Resistor_SMD:R_0805_2012Metric,
+R6,22 k,RC0805FR-0722KL,Resistor_SMD:R_0805_2012Metric,
+R7,53.6 k,RC0805FR-0753K6L,Resistor_SMD:R_0805_2012Metric,
+R8,10 k,RC0805FR-0710KL,Resistor_SMD:R_0805_2012Metric,
+R9,31.6 k,RC0805FR-0731K6L,Resistor_SMD:R_0805_2012Metric,
+R10,10 k,RC0805FR-0710KL,Resistor_SMD:R_0805_2012Metric,
+R11,4.7 k,RC0805FR-074K7L,Resistor_SMD:R_0805_2012Metric,
+R12,4.7 k,RC0805FR-074K7L,Resistor_SMD:R_0805_2012Metric,
+R13,4.7 k,RC0805FR-074K7L,Resistor_SMD:R_0805_2012Metric,
+C1,100 nF supply decoupling,GRM21BR71C104KA01L,Capacitor_SMD:C_0805_2012Metric,
+C2,1 uF bulk,GRM21BR71E105KA99L,Capacitor_SMD:C_0805_2012Metric,
+C3,10 nF PWM reference filter,GRM21BR71H103KA01L,Capacitor_SMD:C_0805_2012Metric,
+C4,10 nF VPW reference filter,GRM21BR71H103KA01L,Capacitor_SMD:C_0805_2012Metric,

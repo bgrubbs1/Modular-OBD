@@ -1,0 +1,29 @@
+{
+  "https://publications.polaris.com/owner/owners-manuals/0000774903.xml?onepage=true": {
+    "status": "cached product page",
+    "content_type": "text/html",
+    "kind": "html",
+    "source": "https://publications.polaris.com/owner/owners-manuals/0000774903.xml?onepage=true",
+    "bytes": 1387577,
+    "sha256": "11b132570c58293d5b30a288cba32a048feb172c717fc0f327a422db193d73a5",
+    "file": "cache/polaris-xpedition.html"
+  },
+  "https://cdn1.polaris.com/globalassets/orv/2026/pga/catalog-homepage/02-catalog-pdf/update/my26-xpedition-catalog-web.pdf?v=dce86a5d": {
+    "status": "cached document",
+    "content_type": "application/pdf",
+    "kind": "pdf",
+    "source": "https://cdn1.polaris.com/globalassets/orv/2026/pga/catalog-homepage/02-catalog-pdf/update/my26-xpedition-catalog-web.pdf?v=dce86a5d",
+    "bytes": 15157868,
+    "sha256": "040bfbf4969e558a4f3dafc9b65cb8b1bf81fe171e18efd5bcfccfaa7ddb7008",
+    "file": "cache/polaris-northstar.pdf"
+  },
+  "https://static.nhtsa.gov/odi/tsbs/2026/MC-11037095-0001.pdf": {
+    "status": "cached document",
+    "content_type": "application/pdf",
+    "kind": "pdf",
+    "source": "https://static.nhtsa.gov/odi/tsbs/2026/MC-11037095-0001.pdf",
+    "bytes": 117904,
+    "sha256": "9d249c113615ef075cf5bd4da39730e2598cee73d037a88faa8a735165f72711",
+    "file": "cache/polaris-oem-service.pdf"
+  }
+}

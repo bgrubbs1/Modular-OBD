@@ -1,0 +1,12 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "modular-obd-r06b",
+  "version": "0.1.0",
+  "description": "Offline documentation and evidence tools for UNO Q stack companion.",
+  "repository": "https://github.com/bgrubbs1/Modular-OBD",
+  "extensions": {
+    "com.openai": {
+      "requires_local_executor": true
+    }
+  }
+}

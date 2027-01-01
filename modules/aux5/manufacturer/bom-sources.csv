@@ -1,0 +1,9 @@
+ref,part_number_or_specification,exact_source_url,status
+J1,SM04B-GHS-TB(LF)(SN),https://www.jst-mfg.com/product/detail_e.php?series=105,cached product page
+J2,SM05B-GHS-TB(LF)(SN),https://www.jst-mfg.com/product/detail_e.php?series=105,cached product page
+U1,LM66100DCKR,https://www.ti.com/lit/ds/symlink/lm66100.pdf,cached document
+U2,TPS2553DBVR-1,https://www.ti.com/lit/ds/symlink/tps2553-1.pdf,cached document
+C1,GRM21BR71E105KA99L,,No exact URL in this BOM
+C2,GRM21BR71E105KA99L,,No exact URL in this BOM
+C3,GRM21BR71E106KA73L,,No exact URL in this BOM
+R1,RC0603FR-0727K4L,,No exact URL in this BOM

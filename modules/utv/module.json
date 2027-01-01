@@ -1,0 +1,29 @@
+{
+  "id": "utv",
+  "title": "Polaris UTV field harness",
+  "revision": "Interface",
+  "kind": "Proposed harness",
+  "status": "Interface drawing · exact vehicle identification pending",
+  "purpose": "Reuses an isolated CAN port where a known Polaris diagnostic connector exposes the target bus.",
+  "capabilities": [
+    "harness-reference"
+  ],
+  "ports": [
+    {
+      "name": "Polaris OEM service connector",
+      "role": "Unassigned until exact model and year",
+      "pins": {}
+    },
+    {
+      "name": "Isolated receiver",
+      "role": "Select the verified field channel after OEM pin mapping",
+      "pins": {}
+    }
+  ],
+  "artifacts": {
+    "Polaris evidence and source links": "hardware/expansion/Vehicle-Interfaces.md"
+  },
+  "limitations": [
+    "Exact trim, year, connector manufacturer, mating drawing, compatible bus, which messages can be observed and enclosure strain relief remain open."
+  ]
+}

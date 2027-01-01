@@ -1,0 +1,44 @@
+{
+  "https://docs.arduino.cc/hardware/uno-q/": {
+    "status": "cached product page",
+    "content_type": "text/html",
+    "kind": "html",
+    "source": "https://docs.arduino.cc/hardware/uno-q/",
+    "bytes": 467850,
+    "sha256": "e4098af5593766954f2c606b2a2a46ef0ae3104b2cb561c9e616d537d347b232",
+    "file": "cache/uno-q.html"
+  },
+  "https://docs.arduino.cc/resources/datasheets/ABX00162-datasheet.pdf": {
+    "status": "cached document",
+    "content_type": "application/pdf",
+    "kind": "pdf",
+    "source": "https://docs.arduino.cc/resources/datasheets/ABX00162-ABX00173-datasheet.pdf",
+    "bytes": 7577330,
+    "sha256": "1fdfbc2dc7d2940af4da79635d75f92608fa98b032916d5ae14e043c40e75dfb",
+    "file": "cache/uno-q-datasheet.pdf"
+  },
+  "https://docs.arduino.cc/resources/models/ABX00162-step.zip": {
+    "status": "cached document",
+    "content_type": "application/zip",
+    "kind": "zip",
+    "source": "https://docs.arduino.cc/resources/models/ABX00162-step.zip",
+    "bytes": 149949,
+    "sha256": "d8f8e950500d1d718ddaf7af3e86266c93747af66e2aeba69b7a4bd0a53ff10e",
+    "file": "cache/uno-q-step.zip"
+  },
+  "https://www.samtec.com/products/tsw-110-07-g-s": {
+    "status": "HTTP 429 · supplier link retained"
+  },
+  "https://www.hirose.com/en/product/p/CL0684-4010-9-51": {
+    "status": "HTTP 403 · supplier link retained"
+  },
+  "https://www.ti.com/lit/ds/symlink/iso7710.pdf": {
+    "status": "cached document",
+    "content_type": "application/pdf",
+    "kind": "pdf",
+    "source": "https://www.ti.com/lit/ds/symlink/iso7710.pdf",
+    "bytes": 1457891,
+    "sha256": "42fc3c704c9ca0c451282373b4a7ffb22d4691d56029b2b485ab111f3cc431c5",
+    "file": "cache/bom-a34158ed1fb2.pdf"
+  }
+}

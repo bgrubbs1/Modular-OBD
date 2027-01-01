@@ -1,0 +1,42 @@
+{
+  "id": "truck-j1939",
+  "title": "Heavy-truck J1939 Type II cable",
+  "revision": "R01",
+  "kind": "Harness",
+  "status": "Drawing and wire list · OEM validation pending",
+  "purpose": "Uses an existing isolated CAN receiver with the OEM-documented Deutsch diagnostic connector and primary J1939 pair.",
+  "capabilities": [
+    "harness-reference",
+    "can-capture"
+  ],
+  "ports": [
+    {
+      "name": "Type II J1939-13 connector",
+      "role": "Verify against the exact chassis drawing",
+      "pins": {
+        "C": "Primary CAN_H",
+        "D": "Primary CAN_L",
+        "A": "Field return after OEM confirmation",
+        "B": "Unwired · battery feed",
+        "E": "Shield kept separate"
+      }
+    },
+    {
+      "name": "Isolated CAN three-contact field port",
+      "role": "Use one channel only",
+      "pins": {
+        "1": "CAN_H",
+        "2": "CAN_L",
+        "3": "Isolated channel return"
+      }
+    }
+  ],
+  "artifacts": {
+    "Harness BOM": "hardware/expansion/Truck-Type2-R01/Truck-Type2-R01-BOM.csv",
+    "Wire schedule": "hardware/expansion/Truck-Type2-R01/Truck-Type2-R01-Wires.csv",
+    "Assembly and pin evidence": "hardware/expansion/Truck-Type2-R01/README.md"
+  },
+  "limitations": [
+    "Confirm year/model and chassis wiring. Check cavity keying, end-to-end continuity, unused positions, shield disposition and no extra termination on a powered fixture."
+  ]
+}

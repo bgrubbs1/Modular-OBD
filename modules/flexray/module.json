@@ -1,0 +1,27 @@
+{
+  "id": "flexray",
+  "title": "FlexRay capture",
+  "revision": "Interface",
+  "kind": "Proposed PCB",
+  "status": "Interface drawing · no routed PCB",
+  "purpose": "Reserves a dedicated isolated receive layer for a documented FlexRay segment.",
+  "capabilities": [
+    "flexray-capture"
+  ],
+  "ports": [
+    {
+      "name": "FlexRay A or B",
+      "role": "Independent target-specific field port",
+      "pins": {}
+    },
+    {
+      "name": "Capture host",
+      "role": "Timing and data link to be qualified",
+      "pins": {}
+    }
+  ],
+  "artifacts": {},
+  "limitations": [
+    "Target topology, qualified parts, timing acceptance and software capture remain pending."
+  ]
+}

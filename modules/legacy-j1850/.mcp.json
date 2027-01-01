@@ -1,0 +1,14 @@
+{
+  "mcpServers": {
+    "modular-obd-legacy-j1850": {
+      "type": "stdio",
+      "command": "python",
+      "args": [
+        "-B",
+        "-u",
+        "server/module_mcp.py"
+      ],
+      "cwd": "."
+    }
+  }
+}

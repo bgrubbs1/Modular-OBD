@@ -32,11 +32,17 @@ The modeled PCB face gap between R06A and R06B is **3.60 mm**. Including the J19
 
 [PCBWay options, exact Gerbers, and placement files](manufacturing/README.md) · [Assembly notes](docs/assembly.md) · [SHA-256 manifest](SHA256SUMS.txt)
 
-## Expansion
+## How the modules stack
 
-R06A reserves upper female header positions. R06B mates to the UNO Q beneath the base and carries an isolated, one-way UART log link. The UNO Q uses its own supply. Additional CAN channels use the optional J8 host connection and separate power. J8 is unpopulated in the R06 quote.
+- **M0 by itself** · R06A and R06B make up the base assembly. R06A's USB-C is the computer connection for capture. The UNO Q is optional.
+- **UNO Q below the base** · R06B mates to the official UNO Q connector geometry and carries an isolated, one-way log link. The UNO Q uses its own power for local logging, decoding and analysis.
+- **Application layers above the base** · Keep the four shared screw axes and put spacers on those screws. A layer may share the mechanical stack while using its own keyed cable or power feed. The reserved upper headers do not establish a universal electrical pass-through.
+- **Four independent CAN channels** · R06A provides CAN 1/2. [CAN34-R02](modules/can34/README.md) adds CAN 3/4. It uses the optional J8 SPI connection, a separate 3.3 V host reference, and regulated 5 V from [AUX5](modules/aux5/README.md). J8 is unpopulated in the current PCBWay base quote. [Four-channel bench plan](docs/four-channel-bench.md)
+- **Truck and UTV profiles** · [J1939 Type II](modules/truck-j1939/README.md) reuses an isolated CAN channel. [24 V power](modules/truck-power/README.md), [J1708](modules/j1708/README.md), [Ranger J1850 PWM](modules/legacy-j1850/README.md), and the [Polaris harness](modules/utv/README.md) have separate engineering evidence and acceptance checks.
 
-The engineering add-ons include the regulated 5 V AUX5-R01 board, the two additional isolated receivers on CAN34-R02, and a passive J1939 Type II harness. The R06 + UNO Q + AUX5 + CAN34 nominal CAD envelope is **49.14 mm high**, including the plug. [Expansion CAD, BOMs, and checks](hardware/expansion/README.md) · [Expansion fit model](mechanical/Modular-OBD-R06-Expansion-Fit.step)
+The checked R06 + UNO Q + AUX5 + CAN34 nominal CAD configuration is **49.14 mm high**, including the plug. The per-module records distinguish routed designs, harness drawings, and planned interfaces. [Fusion fit assembly](mechanical/Modular-OBD-R06-Expansion-Fit.f3d) · [STEP fit assembly](mechanical/Modular-OBD-R06-Expansion-Fit.step)
+
+[Choose a configuration and view the flowchart](docs/choose-a-module.md) · [All 16 modules, drawings, and Git branches](modules/README.md) · [Local plugins and skills](docs/module-development.md) · [Engineering references](docs/implementation-references.md)
 
 ## Credits
 

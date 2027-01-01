@@ -1,0 +1,12 @@
+{
+  "name": "modular-obd-truck-j1939",
+  "version": "0.1.0",
+  "description": "Offline documentation and evidence tools for Heavy-truck J1939 Type II cable.",
+  "skills": "./skills",
+  "mcpServers": "./.mcp.json",
+  "repository": "https://github.com/bgrubbs1/Modular-OBD",
+  "interface": {
+    "displayName": "Modular OBD · Heavy-truck J1939 Type II cable",
+    "category": "Developer Tools"
+  }
+}

@@ -1,0 +1,59 @@
+{
+  "id": "can34",
+  "title": "Multi-CAN expansion · channels 3 and 4",
+  "revision": "R02",
+  "kind": "PCB",
+  "status": "CAD verified · bench pending",
+  "purpose": "Adds two separate isolated CAN FD receive paths to the two on the base.",
+  "capabilities": [
+    "can-capture",
+    "four-channel-stack"
+  ],
+  "ports": [
+    {
+      "name": "J1",
+      "role": "Optional R06A J8 SPI host connection",
+      "pins": {
+        "1": "SCK",
+        "2": "MISO",
+        "3": "MOSI",
+        "4": "CAN3 CS_N",
+        "5": "CAN4 CS_N",
+        "6": "CAN3 IRQ_N",
+        "7": "CAN4 IRQ_N",
+        "8": "HOST_GND"
+      }
+    },
+    {
+      "name": "J2",
+      "role": "Separate 3.3 V VIO from a qualified host source",
+      "pins": {}
+    },
+    {
+      "name": "J3",
+      "role": "Separate regulated 5 V from AUX5",
+      "pins": {}
+    },
+    {
+      "name": "J4/J5",
+      "role": "Individually isolated CAN3/CAN4 field ports",
+      "pins": {
+        "1": "CAN_H",
+        "2": "CAN_L",
+        "3": "Isolated channel return"
+      }
+    }
+  ],
+  "artifacts": {
+    "KiCad and circuit": "hardware/expansion/CAN34-R02",
+    "Board file": "hardware/expansion/CAN34-R02/CAN34-R02.kicad_pcb",
+    "Full BOM": "hardware/expansion/CAN34-R02/CAN34-R02-BOM.csv",
+    "Prototype fabrication and placement": "manufacturing/CAN34-R02",
+    "Populated STEP": "mechanical/CAN34-R02-Populated.step",
+    "J8 mapping": "hardware/expansion/R06A-J8.csv",
+    "Bench plan": "docs/four-channel-bench.md"
+  },
+  "limitations": [
+    "R02 DRC/ERC/parity and CAD connectivity passed. The nominal adjacent AUX5-to-CAN34 copper spacing in the checked stack is 8.50 mm. Independent capture, hardware silence, boot backfeed and the cable bend are bench acceptance gates."
+  ]
+}

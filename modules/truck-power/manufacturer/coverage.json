@@ -1,0 +1,20 @@
+{
+  "https://www.ti.com/lit/ds/symlink/lm7480-q1.pdf": {
+    "status": "cached document",
+    "content_type": "application/pdf",
+    "kind": "pdf",
+    "source": "https://www.ti.com/lit/ds/symlink/lm7480-q1.pdf",
+    "bytes": 9773286,
+    "sha256": "38ea1e89cc677020c8a10096649fa7933d2aeff8c0cd97ca9a78c1f8f5b9b500",
+    "file": "cache/lm7480-q1.pdf"
+  },
+  "https://www.tracopower.com/sites/default/files/products/datasheets/thn15wi_datasheet.pdf": {
+    "status": "cached document",
+    "content_type": "application/pdf",
+    "kind": "pdf",
+    "source": "https://www.tracopower.com/sites/default/files/products/datasheets/thn15wi_datasheet.pdf",
+    "bytes": 923122,
+    "sha256": "8cf3bf61b3a98ffd69166c1381e0754dccc3607dc4673efe3e5109cf21a72a31",
+    "file": "cache/traco-thn15wi.pdf"
+  }
+}

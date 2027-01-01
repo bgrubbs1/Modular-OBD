@@ -1,0 +1,17 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/mcp.schema.json",
+  "mcpServers": {
+    "modular-obd-can34": {
+      "type": "stdio",
+      "command": "python",
+      "args": [
+        "-B",
+        "-u",
+        "${PLUGIN_ROOT}/server/module_mcp.py",
+        "--module",
+        "${PLUGIN_ROOT}/module.json"
+      ],
+      "cwd": "${PLUGIN_ROOT}"
+    }
+  }
+}

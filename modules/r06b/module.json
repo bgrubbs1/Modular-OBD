@@ -1,0 +1,45 @@
+{
+  "id": "r06b",
+  "title": "UNO Q stack companion",
+  "revision": "R06B",
+  "kind": "PCB",
+  "status": "CAD verified · bench pending",
+  "purpose": "Carries M0 log data in one direction to the optional UNO Q and locates its physical mating features.",
+  "capabilities": [
+    "stack-mate",
+    "receive-log"
+  ],
+  "ports": [
+    {
+      "name": "J1 DF40",
+      "role": "R06A mate",
+      "pins": {
+        "1": "M0_LOG_TX",
+        "2": "HOST_GND",
+        "3": "+3V3_HOST",
+        "4": "HOST_GND"
+      }
+    },
+    {
+      "name": "Arduino-side headers",
+      "role": "Mechanically matched to official UNO Q design",
+      "pins": {}
+    },
+    {
+      "name": "UART",
+      "role": "One-way isolated log path to the optional UNO Q",
+      "pins": {}
+    }
+  ],
+  "artifacts": {
+    "KiCad and net design": "hardware/R06B",
+    "Board file": "hardware/R06B/M0-R06B-STACK.kicad_pcb",
+    "Full BOM": "hardware/R06B/R06B-BOM.csv",
+    "PCBWay quote files": "manufacturing/R06B",
+    "Official-model assembly": "mechanical/Modular-OBD-R06-UNO-Q-Mated-Detail.f3d",
+    "Dimensioned assembly": "mechanical/Modular-OBD-R06-Fit-Drawings.pdf"
+  },
+  "limitations": [
+    "PCB size 61.50 × 53.34 × 1.60 mm, two copper layers. CAD and track continuity verified. Verify connector engagement, electrical isolation, and receipt of logs with a populated UNO Q stack."
+  ]
+}

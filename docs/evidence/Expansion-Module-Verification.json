@@ -1,0 +1,93 @@
+{
+  "date": "2027-01-01",
+  "Module_cad": {
+    "KiCad": "10.0.5",
+    "Existing": {
+      "R06A": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "R06B": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "AUX5-R01": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "CAN34-R02": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "Columns": [
+      "ERC findings",
+      "DRC findings",
+      "unconnected items",
+      "schematic parity mismatches"
+    ],
+    "Fixtures": [
+      {
+        "ID": "J1850-RX-R01",
+        "Initial_opens": 47,
+        "Checked": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "NativePCB_sha256": "c933a4b1b918f20c837209d458cf6eb848f91d1ef5df641e243dcf9dfc1c1fd1",
+        "STEP_nominal_dimensions_mm": [
+          61.5,
+          53.34,
+          5.84
+        ],
+        "Reopened_Fusion_solid_bodies": 21,
+        "Physical_bench_tested": false
+      },
+      {
+        "ID": "J1708-RX-R01",
+        "Initial_opens": 20,
+        "Checked": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "NativePCB_sha256": "4d62a118ddacd062c46e15fc4fd6cd0699396830b48c152648d31abd44505b64",
+        "STEP_nominal_dimensions_mm": [
+          61.5,
+          53.34,
+          5.84
+        ],
+        "Reopened_Fusion_solid_bodies": 6,
+        "Physical_bench_tested": false
+      }
+    ]
+  },
+  "MCP_direct": {
+    "module_count": 16,
+    "stdio_launches_passed": 32,
+    "synthetic_can_log_calls_passed": 10,
+    "schemas": {
+      "plugin.json": "0a4aad95ce337878ad38802ebf0daa3fde76abe3f65400c86bcbb1ec0b3ab883",
+      "mcp.json": "6539175bfcdf43085855183e86da40ea94b166547a72b47ae9a0a390516d3acb"
+    },
+    "mcp_engine_sha256": "a411212c30b6ba6ffe7ee8ec9d691ca81f6bba55a97f79c059b5683e9dc610f0"
+  },
+  "MCP_native": {
+    "catalog_entries": 16,
+    "tested_plugin": "modular-obd-can34",
+    "synthetic_frames_counted": 1,
+    "native_client": "Codex CLI 0.130.0-alpha.5",
+    "model_turns": 0
+  }
+}

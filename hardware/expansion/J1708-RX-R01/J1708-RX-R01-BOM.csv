@@ -1,0 +1,6 @@
+Ref,Value,MPN,Footprint,Source
+J1,Differential fixture input,SM03B-GHS-TB(LF)(SN),Connector_JST:JST_GH_SM03B-GHS-TB_1x03-1MP_P1.25mm_Horizontal,https://www.jst-mfg.com/product/pdf/eng/eGH.pdf
+J2,Isolated supply and recorder,SM04B-GHS-TB(LF)(SN),Connector_JST:JST_GH_SM04B-GHS-TB_1x04-1MP_P1.25mm_Horizontal,https://www.jst-mfg.com/product/pdf/eng/eGH.pdf
+U1,SN65HVD37D receive-only fixture,SN65HVD37D,Package_SO:SOIC-14_3.9x8.7mm_P1.27mm,https://www.ti.com/lit/ds/symlink/sn65hvd37.pdf
+C1,100 nF local decoupling,GRM21BR71C104KA01L,Capacitor_SMD:C_0805_2012Metric,
+C2,1 uF local bulk,GRM21BR71E105KA99L,Capacitor_SMD:C_0805_2012Metric,

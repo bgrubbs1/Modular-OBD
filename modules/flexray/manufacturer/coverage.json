@@ -1,0 +1,11 @@
+{
+  "https://www.nxp.com/docs/en/data-sheet/TJA1081B.pdf": {
+    "status": "HTTP 404 · supplier link retained"
+  },
+  "https://www.mouser.com/datasheet/2/302/TJA1081B-1391767.pdf": {
+    "status": "Supplier link retained · supplier served a page instead of the document"
+  },
+  "https://www.nxp.com/assets/block-diagram/en/TJA1081B.pdf": {
+    "status": "HTTP 404 · supplier link retained"
+  }
+}

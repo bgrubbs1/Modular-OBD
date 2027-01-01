@@ -5,3 +5,7 @@
 *.lck
 *-backups/
 fp-info-cache
+
+# Cached copies are retrieved directly from the manufacturers.
+modules/*/manufacturer/cache/
+tools/__pycache__/

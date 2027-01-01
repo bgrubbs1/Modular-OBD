@@ -1,0 +1,29 @@
+{
+  "https://www.ti.com/lit/ds/symlink/lm66100.pdf": {
+    "status": "cached document",
+    "content_type": "application/pdf",
+    "kind": "pdf",
+    "source": "https://www.ti.com/lit/ds/symlink/lm66100.pdf",
+    "bytes": 2105351,
+    "sha256": "a2900bf8275613ce2f1962c611d3750a9a97aa8568f6677b1c72152d34cfe188",
+    "file": "cache/lm66100.pdf"
+  },
+  "https://www.ti.com/lit/ds/symlink/tps2553-1.pdf": {
+    "status": "cached document",
+    "content_type": "application/pdf",
+    "kind": "pdf",
+    "source": "https://www.ti.com/lit/ds/symlink/tps2553-1.pdf",
+    "bytes": 2470936,
+    "sha256": "b6a2d18ce02fb21eafcc7e1f1d8c4d69074cac38fad44d496682f3393f26445e",
+    "file": "cache/tps2553.pdf"
+  },
+  "https://www.jst-mfg.com/product/detail_e.php?series=105": {
+    "status": "cached product page",
+    "content_type": "text/html",
+    "kind": "html",
+    "source": "https://www.jst-mfg.com/product/index.php?series=105&lang=2",
+    "bytes": 54524,
+    "sha256": "d305f5d476d0439edb8095cd341a84323a0b06009094ece6b3f56698b38314b8",
+    "file": "cache/jst-gh.html"
+  }
+}

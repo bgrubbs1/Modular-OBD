@@ -1,0 +1,27 @@
+{
+  "id": "legacy-single-wire",
+  "title": "LIN and K-line receivers",
+  "revision": "Interface",
+  "kind": "Proposed PCB",
+  "status": "Interface drawing · no routed PCB",
+  "purpose": "Provides independent receive-only channels for LIN and ISO 9141/KWP2000 where the vehicle exposes them.",
+  "capabilities": [
+    "serial-capture"
+  ],
+  "ports": [
+    {
+      "name": "LIN",
+      "role": "Dedicated OEM-documented LIN line and field return",
+      "pins": {}
+    },
+    {
+      "name": "K-line",
+      "role": "Separate ISO 9141/14230 line and field return",
+      "pins": {}
+    }
+  ],
+  "artifacts": {},
+  "limitations": [
+    "Resolve explicit power-off load, default mode behavior, actual line thresholds, fault survival, timestamping and receiver isolation before routing release."
+  ]
+}

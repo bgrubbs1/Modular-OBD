@@ -1,0 +1,27 @@
+{
+  "id": "legacy-can",
+  "title": "SWCAN and fault-tolerant CAN receivers",
+  "revision": "Interface",
+  "kind": "Proposed PCB",
+  "status": "Interface drawing · no routed PCB",
+  "purpose": "Accommodates two legacy CAN physical layers where a high-speed differential CAN channel is unsuitable.",
+  "capabilities": [
+    "can-capture"
+  ],
+  "ports": [
+    {
+      "name": "SWCAN",
+      "role": "OEM-identified single-wire line",
+      "pins": {}
+    },
+    {
+      "name": "FT CAN",
+      "role": "OEM-identified fault-tolerant differential pair",
+      "pins": {}
+    }
+  ],
+  "artifacts": {},
+  "limitations": [
+    "Load, silent mode, physical-layer error modes and wake-state behavior are pending."
+  ]
+}

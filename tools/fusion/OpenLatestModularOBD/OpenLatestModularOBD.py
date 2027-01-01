@@ -13,7 +13,7 @@ from urllib.parse import quote
 from urllib.request import Request, urlopen
 
 REPOSITORY = "bgrubbs1/Modular-OBD"
-VIEWS = ("mated", "standalone", "exploded", "expansion")
+VIEWS = ("mated", "standalone", "exploded", "expansion", "j1850", "j1708")
 CATALOG = "mechanical/fusion-models.json"
 
 
@@ -73,13 +73,14 @@ def run(_context):
 
     app = adsk.core.Application.get()
     ui = app.userInterface
-    view, canceled = ui.inputBox("Choose mated, standalone, exploded, or expansion.",
+    choices = ", ".join(VIEWS)
+    view, canceled = ui.inputBox(f"Choose one of: {choices}.",
                                 "Open Latest Modular OBD", "mated")
     if canceled:
         return
     view = view.strip().casefold()
     if view not in VIEWS:
-        ui.messageBox("Enter mated, standalone, exploded, or expansion.")
+        ui.messageBox(f"Enter one of: {choices}.")
         return
 
     with tempfile.TemporaryDirectory(prefix="modular-obd-") as work:

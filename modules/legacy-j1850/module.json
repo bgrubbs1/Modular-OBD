@@ -1,0 +1,50 @@
+{
+  "id": "legacy-j1850",
+  "title": "Light-truck J1850 PWM / VPW receiver",
+  "revision": "J1850-RX-R01",
+  "kind": "Bench PCB",
+  "status": "Routed · CAD checks pass · fixture testing pending",
+  "purpose": "Separates the Ford two-wire PWM receive path from GM Class 2 single-wire VPW.",
+  "capabilities": [
+    "pulse-capture"
+  ],
+  "ports": [
+    {
+      "name": "J1",
+      "role": "Three synthetic receive waveforms, 0–8 V relative to fixture ground",
+      "pins": {
+        "1": "PWM_PLUS_SENSE",
+        "2": "PWM_MINUS_SENSE",
+        "3": "VPW_SENSE",
+        "4": "FIXTURE_GND"
+      }
+    },
+    {
+      "name": "J2",
+      "role": "Bench supply and timestamp recorder",
+      "pins": {
+        "1": "BENCH_5V",
+        "2": "RECORDER_3V3",
+        "3": "FIXTURE_GND",
+        "4": "PWM_PLUS_RX",
+        "5": "PWM_MINUS_RX",
+        "6": "VPW_RX"
+      }
+    }
+  ],
+  "artifacts": {
+    "Native KiCad and fixture notes": "hardware/expansion/J1850-RX-R01",
+    "Board file": "hardware/expansion/J1850-RX-R01/J1850-RX-R01.kicad_pcb",
+    "Full BOM": "hardware/expansion/J1850-RX-R01/J1850-RX-R01-BOM.csv",
+    "Populated STEP": "mechanical/J1850-RX-R01-Populated.step",
+    "KiCad ERC": "docs/evidence/J1850-RX-R01-ERC.json",
+    "KiCad DRC, opens and parity": "docs/evidence/J1850-RX-R01-DRC.json",
+    "First Ranger and Polaris references": "hardware/expansion/Vehicle-Interfaces.md",
+    "Native Fusion archive": "mechanical/J1850-RX-R01-Fixture.f3d"
+  },
+  "limitations": [
+    "KiCad 10.0.5 ERC, DRC, opens and schematic parity are all zero. The schematic and PCB are in the design folder.",
+    "The populated CAD measures 61.50 × 53.34 × 5.84 mm and contains 21 solids including the PCB. Stacked mating and cable tolerances remain unmeasured.",
+    "Use defined 0–8 V synthetic signals. Measure thresholds, false edges with slow or noisy transitions, pulse distortion, and input loading powered and unpowered. A compliant protected vehicle tap, external isolation, and dual protocol decoding remain open."
+  ]
+}

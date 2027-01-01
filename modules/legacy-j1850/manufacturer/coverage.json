@@ -1,0 +1,32 @@
+{
+  "https://www.ti.com/lit/ds/symlink/tlv1704-q1.pdf": {
+    "status": "cached document",
+    "content_type": "application/pdf",
+    "kind": "pdf",
+    "source": "https://www.ti.com/lit/ds/symlink/tlv1704-q1.pdf",
+    "bytes": 1714692,
+    "sha256": "07bcfbdf59a5469855a44c78f816511b546b51464f9e61e5c55e42be08547914",
+    "file": "cache/tlv1704-q1.pdf"
+  },
+  "https://www.nxp.com/docs/en/data-sheet/MC33390.pdf": {
+    "status": "HTTP 404 · supplier link retained"
+  },
+  "https://charm.li/Ford/2006/Ranger%202WD%20L4-2.3L%20VIN%20D/Repair%20and%20Diagnosis/Powertrain%20Management/Computers%20and%20Control%20Systems/Information%20Bus/Description%20and%20Operation/": {
+    "status": "cached product page",
+    "content_type": "text/html",
+    "kind": "html",
+    "source": "https://charm.li/Ford/2006/Ranger%202WD%20L4-2.3L%20VIN%20D/Repair%20and%20Diagnosis/Powertrain%20Management/Computers%20and%20Control%20Systems/Information%20Bus/Description%20and%20Operation/",
+    "bytes": 8702,
+    "sha256": "91fce83ae749ea4952c1eb381241035e6a8fe935d14692c9d74962d9f2831d47",
+    "file": "cache/ford-ranger.html"
+  },
+  "https://www.jst-mfg.com/product/pdf/eng/eGH.pdf": {
+    "status": "cached document",
+    "content_type": "application/pdf",
+    "kind": "pdf",
+    "source": "https://www.jst-mfg.com/product/pdf/eng/eGH.pdf",
+    "bytes": 146619,
+    "sha256": "b1dcb317b6b9a4fbbedd2dbf42c64c95306a252d23de8933b85fcf161240b722",
+    "file": "cache/jst-gh-drawing.pdf"
+  }
+}

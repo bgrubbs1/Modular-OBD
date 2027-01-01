@@ -1,0 +1,44 @@
+{
+  "id": "aux5",
+  "title": "AUX5 regulated 5 V distribution",
+  "revision": "R01",
+  "kind": "PCB",
+  "status": "CAD verified · bench pending",
+  "purpose": "Distributes an existing regulated 5 V supply to compatible boards with reverse-current blocking and current limiting.",
+  "capabilities": [
+    "power-distribution"
+  ],
+  "ports": [
+    {
+      "name": "J1",
+      "role": "Regulated 5 V input",
+      "pins": {
+        "1": "+5V",
+        "2": "+5V",
+        "3": "GND",
+        "4": "GND"
+      }
+    },
+    {
+      "name": "J2",
+      "role": "Current-limited output",
+      "pins": {
+        "1": "+5V_OUT",
+        "2": "+5V_OUT",
+        "3": "Key / NC",
+        "4": "GND",
+        "5": "GND"
+      }
+    }
+  ],
+  "artifacts": {
+    "KiCad and circuit": "hardware/expansion/AUX5-R01",
+    "Board file": "hardware/expansion/AUX5-R01/AUX5-R01.kicad_pcb",
+    "Full BOM": "hardware/expansion/AUX5-R01/AUX5-R01-BOM.csv",
+    "Prototype fabrication and placement": "manufacturing/AUX5-R01",
+    "Populated STEP": "mechanical/AUX5-R01-Populated.step"
+  },
+  "limitations": [
+    "ERC/DRC/connectivity/parity passed. Current limit, recovery after a fault, two-channel load, thermal margin and shutdown backfeed remain physical checks."
+  ]
+}

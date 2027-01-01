@@ -1,0 +1,14 @@
+{
+  "https://www.ti.com/lit/ds/symlink/tlin1021a-q1.pdf": {
+    "status": "cached document",
+    "content_type": "application/pdf",
+    "kind": "pdf",
+    "source": "https://www.ti.com/lit/ds/symlink/tlin1021a-q1.pdf",
+    "bytes": 2264424,
+    "sha256": "c3f2a7b113ec1bb1d3e0ead580c036ec658a3bc9eb112217775c99eaff5c268c",
+    "file": "cache/tlIN.pdf"
+  },
+  "https://www.st.com/en/automotive-analog-and-power/l9637.html": {
+    "status": "Supplier link retained · The read operation timed out"
+  }
+}

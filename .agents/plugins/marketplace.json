@@ -1,0 +1,200 @@
+{
+  "name": "modular-obd",
+  "interface": {
+    "displayName": "Modular OBD"
+  },
+  "plugins": [
+    {
+      "name": "modular-obd-r06a",
+      "source": {
+        "source": "local",
+        "path": "./modules/r06a"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Developer Tools"
+    },
+    {
+      "name": "modular-obd-r06b",
+      "source": {
+        "source": "local",
+        "path": "./modules/r06b"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Developer Tools"
+    },
+    {
+      "name": "modular-obd-can34",
+      "source": {
+        "source": "local",
+        "path": "./modules/can34"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Developer Tools"
+    },
+    {
+      "name": "modular-obd-aux5",
+      "source": {
+        "source": "local",
+        "path": "./modules/aux5"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Developer Tools"
+    },
+    {
+      "name": "modular-obd-truck-j1939",
+      "source": {
+        "source": "local",
+        "path": "./modules/truck-j1939"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Developer Tools"
+    },
+    {
+      "name": "modular-obd-truck-power",
+      "source": {
+        "source": "local",
+        "path": "./modules/truck-power"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Developer Tools"
+    },
+    {
+      "name": "modular-obd-j1708",
+      "source": {
+        "source": "local",
+        "path": "./modules/j1708"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Developer Tools"
+    },
+    {
+      "name": "modular-obd-legacy-j1850",
+      "source": {
+        "source": "local",
+        "path": "./modules/legacy-j1850"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Developer Tools"
+    },
+    {
+      "name": "modular-obd-legacy-single-wire",
+      "source": {
+        "source": "local",
+        "path": "./modules/legacy-single-wire"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Developer Tools"
+    },
+    {
+      "name": "modular-obd-legacy-can",
+      "source": {
+        "source": "local",
+        "path": "./modules/legacy-can"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Developer Tools"
+    },
+    {
+      "name": "modular-obd-utv",
+      "source": {
+        "source": "local",
+        "path": "./modules/utv"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Developer Tools"
+    },
+    {
+      "name": "modular-obd-automotive-ethernet",
+      "source": {
+        "source": "local",
+        "path": "./modules/automotive-ethernet"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Developer Tools"
+    },
+    {
+      "name": "modular-obd-can-xl",
+      "source": {
+        "source": "local",
+        "path": "./modules/can-xl"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Developer Tools"
+    },
+    {
+      "name": "modular-obd-flexray",
+      "source": {
+        "source": "local",
+        "path": "./modules/flexray"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Developer Tools"
+    },
+    {
+      "name": "modular-obd-most",
+      "source": {
+        "source": "local",
+        "path": "./modules/most"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Developer Tools"
+    },
+    {
+      "name": "modular-obd-sensors",
+      "source": {
+        "source": "local",
+        "path": "./modules/sensors"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Developer Tools"
+    }
+  ]
+}

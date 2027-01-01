@@ -1,0 +1,152 @@
+{
+  "https://www.nuvoton.com/products/microcontrollers/arm-cortex-m4-mcus/m463-can-fd-usb-hs-series/m463sgcae/?tab=1": {
+    "status": "cached product page",
+    "content_type": "text/html",
+    "kind": "html",
+    "source": "https://www.nuvoton.com/products/microcontrollers/arm-cortex-m4-mcus/m463-can-fd-usb-hs-series/m463sgcae/?tab=1",
+    "bytes": 97026,
+    "sha256": "f6b79f8c5f6a1a80726a36df0fd6055529612c18305590fa0a5f9460faa01894",
+    "file": "cache/m463.html"
+  },
+  "https://www.analog.com/media/en/technical-documentation/data-sheets/adm3055e-adm3057e.pdf": {
+    "status": "Supplier link retained · The read operation timed out"
+  },
+  "https://gct.co/connector/usb4085": {
+    "status": "HTTP 403 · supplier link retained"
+  },
+  "https://www.attend.com.tw/en/product.php?act=view&id=11": {
+    "status": "cached product page",
+    "content_type": "text/html",
+    "kind": "html",
+    "source": "https://www.attend.com.tw/en/product.php?act=view&id=11",
+    "bytes": 58619,
+    "sha256": "209744dcd001317bff93765b9963c9fff865893d841ef91f5d7b835f554faa44",
+    "file": "cache/attend-226a-1202.html"
+  },
+  "https://www.hirose.com/en/product/p/CL0684-4188-0-51": {
+    "status": "HTTP 403 · supplier link retained"
+  },
+  "https://www.attend.com.tw/en/data/download/file/226A-1202.pdf": {
+    "status": "cached document",
+    "content_type": "application/pdf",
+    "kind": "pdf",
+    "source": "https://www.attend.com.tw/en/data/download/file/226A-1202.pdf",
+    "bytes": 165252,
+    "sha256": "63004e3c6fcaf083bf7e1216316b0a9d46a1d55fedf1bfbf1a3e25744fe1c7d9",
+    "file": "cache/attend-drawing.pdf"
+  },
+  "https://www.st.com/resource/en/datasheet/usblc6-2.pdf": {
+    "status": "cached document",
+    "content_type": "application/pdf",
+    "kind": "pdf",
+    "source": "https://www.st.com/resource/en/datasheet/usblc6-2.pdf",
+    "bytes": 575521,
+    "sha256": "bc30154f310cd631043214ed52571daefe04270587ec55072d49a23bd18b9068",
+    "file": "cache/bom-966a06481637.pdf"
+  },
+  "https://www.ti.com/lit/ds/symlink/tusb320lai.pdf": {
+    "status": "cached document",
+    "content_type": "application/pdf",
+    "kind": "pdf",
+    "source": "https://www.ti.com/lit/ds/symlink/tusb320lai.pdf",
+    "bytes": 1313743,
+    "sha256": "62f7b3f65338e25ebd6fd46ef04474ba806b06b1cc04bc0b3d7b8191b01ca87d",
+    "file": "cache/bom-3b78bec1ba7f.pdf"
+  },
+  "https://www.ti.com/product/SN74LVC1G04": {
+    "status": "cached product page",
+    "content_type": "text/html",
+    "kind": "html",
+    "source": "https://www.ti.com/product/SN74LVC1G04",
+    "bytes": 372142,
+    "sha256": "2aa2883223d219ae117a33b1703bb6d5100877a1de160fce59fdcb8761465fab",
+    "file": "cache/bom-70eac78d4a5a.html"
+  },
+  "https://www.ti.com/product/SN74LVC1G08": {
+    "status": "cached product page",
+    "content_type": "text/html",
+    "kind": "html",
+    "source": "https://www.ti.com/product/SN74LVC1G08",
+    "bytes": 423320,
+    "sha256": "455cd454a43393653eb62794776f46e96641da02add8b7eeec7e4bc12e0c939e",
+    "file": "cache/bom-694799ee85b4.html"
+  },
+  "https://www.ti.com/lit/ds/symlink/tps2553.pdf": {
+    "status": "cached document",
+    "content_type": "application/pdf",
+    "kind": "pdf",
+    "source": "https://www.ti.com/lit/ds/symlink/tps2553.pdf",
+    "bytes": 2470936,
+    "sha256": "b6a2d18ce02fb21eafcc7e1f1d8c4d69074cac38fad44d496682f3393f26445e",
+    "file": "cache/bom-7438702fe3f7.pdf"
+  },
+  "https://www.aosmd.com/res/datasheets/AO3400A.pdf": {
+    "status": "cached document",
+    "content_type": "application/pdf",
+    "kind": "pdf",
+    "source": "https://www.aosmd.com/res/datasheets/AO3400A.pdf",
+    "bytes": 317848,
+    "sha256": "9c60d0b6c1ddc7609a4b788a91181468d8ffe6c3e9ba425c3d8ffc5ba88c5033",
+    "file": "cache/bom-4da815d56be5.pdf"
+  },
+  "https://www.ti.com/lit/ds/symlink/tlv755p.pdf": {
+    "status": "cached document",
+    "content_type": "application/pdf",
+    "kind": "pdf",
+    "source": "https://www.ti.com/lit/ds/symlink/tlv755p.pdf",
+    "bytes": 3073249,
+    "sha256": "6fe3311b94fb2e23fe2f3c149766e81322b81cf5b1ae9acfcc6fa103ba4fe6f7",
+    "file": "cache/bom-d71dbd1c98c1.pdf"
+  },
+  "https://www.ti.com/lit/ds/symlink/tps22918.pdf": {
+    "status": "cached document",
+    "content_type": "application/pdf",
+    "kind": "pdf",
+    "source": "https://www.ti.com/lit/ds/symlink/tps22918.pdf",
+    "bytes": 1072916,
+    "sha256": "766d8364c068a616f89506ab8bc777162d8716edc8a6a5d939ebdf4ed2aeb046",
+    "file": "cache/bom-02a138befb3e.pdf"
+  },
+  "https://www.nuvoton.com/export/resource-files/en-us--DS_M463_M467_Series_EN_Rev1.03.pdf": {
+    "status": "cached document",
+    "content_type": "application/pdf",
+    "kind": "pdf",
+    "source": "https://www.nuvoton.com/export/resource-files/en-us--DS_M463_M467_Series_EN_Rev1.03.pdf",
+    "bytes": 5370821,
+    "sha256": "b6e29013a07163fefce4437691ac96984fde49c68c50236ab3a244863c485141",
+    "file": "cache/bom-f21da9ded5ed.pdf"
+  },
+  "https://abracon.com/Resonators/abm8.pdf": {
+    "status": "cached document",
+    "content_type": "application/pdf",
+    "kind": "pdf",
+    "source": "https://abracon.com/Resonators/abm8.pdf",
+    "bytes": 1535935,
+    "sha256": "564ac331d8bf38b4ae1222444b0d9cfea3a6ba29148a8be906b2e0ffe40471d8",
+    "file": "cache/bom-8f79a0c4b246.pdf"
+  },
+  "https://www.ti.com/lit/ds/symlink/tps63061.pdf": {
+    "status": "cached document",
+    "content_type": "application/pdf",
+    "kind": "pdf",
+    "source": "https://www.ti.com/lit/ds/symlink/tps63061.pdf",
+    "bytes": 3203281,
+    "sha256": "d2818015ba4b0d7c384e8a0b8a9ad04ebbabe9092aee89643715bcb88cd5af20",
+    "file": "cache/bom-be73aa4c7901.pdf"
+  },
+  "https://www.littelfuse.com/assetdocs/littelfuse-ck-slide-pcm-series-datasheet?assetguid=d2f6a96c-7a9a-4c4e-a5aa-4fe3075dffe5": {
+    "status": "HTTP 403 · supplier link retained"
+  },
+  "https://www.nexperia.com/product/PESD2CANFD36VT-Q": {
+    "status": "HTTP 403 · supplier link retained"
+  },
+  "https://www.jst-mfg.com/product/detail_e.php?series=105": {
+    "status": "cached product page",
+    "content_type": "text/html",
+    "kind": "html",
+    "source": "https://www.jst-mfg.com/product/index.php?series=105&lang=2",
+    "bytes": 54524,
+    "sha256": "d305f5d476d0439edb8095cd341a84323a0b06009094ece6b3f56698b38314b8",
+    "file": "cache/bom-4eddd76055bd.html"
+  }
+}

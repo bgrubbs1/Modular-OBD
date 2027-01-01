@@ -1,0 +1,12 @@
+{
+  "name": "modular-obd-sensors",
+  "version": "0.1.0",
+  "description": "Offline documentation and evidence tools for Auxiliary sensors and RF reception.",
+  "skills": "./skills",
+  "mcpServers": "./.mcp.json",
+  "repository": "https://github.com/bgrubbs1/Modular-OBD",
+  "interface": {
+    "displayName": "Modular OBD · Auxiliary sensors and RF reception",
+    "category": "Developer Tools"
+  }
+}

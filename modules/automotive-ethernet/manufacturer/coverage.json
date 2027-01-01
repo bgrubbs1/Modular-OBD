@@ -1,0 +1,32 @@
+{
+  "https://www.microchip.com/en-us/product/LAN8650": {
+    "status": "HTTP 403 · supplier link retained"
+  },
+  "https://docs.nxp.com/bundle/TJA1103/page/topics/general_description.html": {
+    "status": "cached product page",
+    "content_type": "text/html",
+    "kind": "html",
+    "source": "https://docs.nxp.com/bundle/TJA1103/page/topics/general_description.html",
+    "bytes": 168745,
+    "sha256": "abae3c0697474f03d98b67b1a25867798917f22c372c8862ea50e725c5db1b39",
+    "file": "cache/tja1103.html"
+  },
+  "https://www.marvell.com/content/dam/marvell/en/public-collateral/automotive/marvell-automotive-ethernet-phys-88q2112-product-brief-2019-11.pdf": {
+    "status": "Supplier link retained · <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1010)>"
+  },
+  "https://www.analog.com/en/products/AD3300.html": {
+    "status": "Supplier link retained · The read operation timed out"
+  },
+  "https://ww1.microchip.com/downloads/aemDocuments/documents/AIS/ProductDocuments/DataSheets/LAN8650-1-Data-Sheet-60001734.pdf": {
+    "status": "cached document",
+    "content_type": "application/pdf",
+    "kind": "pdf",
+    "source": "https://ww1.microchip.com/downloads/aemDocuments/documents/AIS/ProductDocuments/DataSheets/LAN8650-1-Data-Sheet-60001734.pdf",
+    "bytes": 3469852,
+    "sha256": "c1d2e1473f919795d08585d24b1be616f880d77a07c4aa0c45c322785e2ec43e",
+    "file": "cache/lan8650-datasheet.pdf"
+  },
+  "https://www.nxp.com/docs/en/data-sheet/TJA1103.pdf": {
+    "status": "HTTP 404 · supplier link retained"
+  }
+}

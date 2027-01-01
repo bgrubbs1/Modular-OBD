@@ -1,0 +1,27 @@
+{
+  "id": "most",
+  "title": "MOST media bus capture",
+  "revision": "Interface",
+  "kind": "Proposed PCB or external interface",
+  "status": "Interface drawing · target medium pending",
+  "purpose": "Reserves a separate automotive media capture option if a concrete optical or electrical MOST variant is identified.",
+  "capabilities": [
+    "media-capture"
+  ],
+  "ports": [
+    {
+      "name": "Target MOST port",
+      "role": "Optical or electrical variant identified first",
+      "pins": {}
+    },
+    {
+      "name": "Capture host",
+      "role": "Qualified dedicated interface",
+      "pins": {}
+    }
+  ],
+  "artifacts": {},
+  "limitations": [
+    "Manufacturer drawings, ring tap, component availability, keepout and decoder support remain unresolved."
+  ]
+}

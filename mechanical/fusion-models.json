@@ -4,6 +4,8 @@
     "mated": "mechanical/Modular-OBD-R06-UNO-Q-Mated-Detail.step",
     "standalone": "mechanical/Modular-OBD-R06-Standalone-Detail.step",
     "exploded": "mechanical/Modular-OBD-R06-UNO-Q-Exploded-Detail.step",
-    "expansion": "mechanical/Modular-OBD-R06-Expansion-Fit.step"
+    "expansion": "mechanical/Modular-OBD-R06-Expansion-Fit.step",
+    "j1850": "mechanical/J1850-RX-R01-Populated.step",
+    "j1708": "mechanical/J1708-RX-R01-Populated.step"
   }
 }

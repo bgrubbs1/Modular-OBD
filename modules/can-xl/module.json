@@ -1,0 +1,27 @@
+{
+  "id": "can-xl",
+  "title": "CAN XL capture",
+  "revision": "Interface",
+  "kind": "Proposed PCB",
+  "status": "Interface drawing · no routed PCB",
+  "purpose": "Reserves a physical layer and host path for CAN XL capture when an exact controller and PHY can be qualified.",
+  "capabilities": [
+    "can-capture"
+  ],
+  "ports": [
+    {
+      "name": "CAN XL target port",
+      "role": "Independent qualified physical link",
+      "pins": {}
+    },
+    {
+      "name": "Capture uplink",
+      "role": "Controller and driver dependency",
+      "pins": {}
+    }
+  ],
+  "artifacts": {},
+  "limitations": [
+    "Exact controller, RX sample logging, PHY interoperability, thermal support, capture throughput and software support are unresolved."
+  ]
+}

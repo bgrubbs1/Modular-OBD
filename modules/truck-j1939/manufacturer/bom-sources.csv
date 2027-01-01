@@ -1,0 +1,9 @@
+ref,part_number_or_specification,exact_source_url,status
+P1,HD16-9-1939S-P080,https://www.te.com/en/product-HD16-9-1939S-P080.html,HTTP 403 · supplier link retained
+P1-Crimp,0462-201-1631,https://www.te.com/en/product-0462-201-1631.html,HTTP 403 · supplier link retained
+P2,GHR-03V-S,https://www.jst-mfg.com/product/pdf/eng/eGH.pdf,cached document
+P2-Crimp,SSHL-002T-P0.2,https://www.jst-mfg.com/product/pdf/eng/eGH.pdf,cached document
+Wire-CAN,120 ohm twisted CAN pair,,No exact URL in this BOM
+Wire-REF,Field reference lead,,No exact URL in this BOM
+Seals,TE HD10 size 16 compatible cavity seal,https://www.te.com/en/product-HD16-9-1939S-P080.html,HTTP 403 · supplier link retained
+Strain relief,Mechanically retained heat-shrink or backshell,,No exact URL in this BOM

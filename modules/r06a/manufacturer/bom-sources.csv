@@ -1,0 +1,97 @@
+ref,part_number_or_specification,exact_source_url,status
+J2,USB4085-GF-A,https://gct.co/connector/usb4085,HTTP 403 · supplier link retained
+TVS2,USBLC6-2SC6,https://www.st.com/resource/en/datasheet/usblc6-2.pdf,cached document
+U7,TUSB320LAIRWBR,https://www.ti.com/lit/ds/symlink/tusb320lai.pdf,cached document
+U8,SN74LVC1G04DBVR,https://www.ti.com/product/SN74LVC1G04,cached product page
+U9,SN74LVC1G08DBVR,https://www.ti.com/product/SN74LVC1G08,cached product page
+U11,TPS2553DBVR-1,https://www.ti.com/lit/ds/symlink/tps2553.pdf,cached document
+Q1,AO3400A,https://www.aosmd.com/res/datasheets/AO3400A.pdf,cached document
+R1,RC0603FR-07909KL,,No exact URL in this BOM
+R2,RC0603FR-0710KL,,No exact URL in this BOM
+R3,RC0603FR-0760K4L,,No exact URL in this BOM
+R4,RC0603FR-0739K2L,,No exact URL in this BOM
+R8,RC0603FR-07100KL,,No exact URL in this BOM
+R9,RC0603FR-07100KL,,No exact URL in this BOM
+C34,GRM188R71C104KA01D,,No exact URL in this BOM
+C35,GRM188R71C105KA12D,,No exact URL in this BOM
+C36,GRM188R71C104KA01D,,No exact URL in this BOM
+C37,GRM188R71C104KA01D,,No exact URL in this BOM
+C1,GRM21BR71C225KA12L,,No exact URL in this BOM
+U2,TLV75533PDBVR,https://www.ti.com/lit/ds/symlink/tlv755p.pdf,cached document
+C2,GRM21BR71A475KA73L,,No exact URL in this BOM
+U3,TPS22918DBVR,https://www.ti.com/lit/ds/symlink/tps22918.pdf,cached document
+R5,RC0603FR-07100KL,,No exact URL in this BOM
+C3,GRM188R71H103KA01D,,No exact URL in this BOM
+U1,M463SGCAE,https://www.nuvoton.com/export/resource-files/en-us--DS_M463_M467_Series_EN_Rev1.03.pdf,cached document
+C5,GRM188R71C104KA01D,,No exact URL in this BOM
+C6,GRM188R71C104KA01D,,No exact URL in this BOM
+C7,GRM188R71C104KA01D,,No exact URL in this BOM
+C8,GRM188R71C104KA01D,,No exact URL in this BOM
+C9,GRM188R71C105KA12D,,No exact URL in this BOM
+C10,GRM188R71C104KA01D,,No exact URL in this BOM
+R6,RC0603FR-0710KL,,No exact URL in this BOM
+C11,GRM1885C1H300JA01D,,No exact URL in this BOM
+C20,GRM1885C1H300JA01D,,No exact URL in this BOM
+Y1,ABM8-12.000MHZ-B2-T,https://abracon.com/Resonators/abm8.pdf,cached document
+C21,GRM188R71C105KA12D,,No exact URL in this BOM
+C22,GRM188R71C105KA12D,,No exact URL in this BOM
+C30,GRM188R71C104KA01D,,No exact URL in this BOM
+C31,GRM188R71C105KA12D,,No exact URL in this BOM
+R7,RC0603FR-07200RL,,No exact URL in this BOM
+FB3,BLM18AG601SN1D,,No exact URL in this BOM
+FB4,BLM18AG601SN1D,,No exact URL in this BOM
+FB5,BLM18AG601SN1D,,No exact URL in this BOM
+C32,GRM188R71C104KA01D,,No exact URL in this BOM
+C33,GRM188R71C105KA12D,,No exact URL in this BOM
+U5,TPS63061DSCR,https://www.ti.com/lit/ds/symlink/tps63061.pdf,cached document
+L1,XAL4020-102MEC,,No exact URL in this BOM
+C23,GRM31CR71A226KE15L,,No exact URL in this BOM
+C24,GRM31CR71A226KE15L,,No exact URL in this BOM
+C25,GRM31CR71A226KE15L,,No exact URL in this BOM
+C26,GRM31CR71A226KE15L,,No exact URL in this BOM
+C27,GRM31CR71A226KE15L,,No exact URL in this BOM
+C28,GRM188R71C104KA01D,,No exact URL in this BOM
+C29,GRM188R71C224KA01D,,No exact URL in this BOM
+R19,RC0603FR-07470KL,,No exact URL in this BOM
+D1,BAT54WS-7-F,,No exact URL in this BOM
+R21,RC0603FR-0747KL,,No exact URL in this BOM
+R22,RC0603FR-0768KL,,No exact URL in this BOM
+U4,ADM3055EBRIZ,https://www.analog.com/media/en/technical-documentation/data-sheets/adm3055e-adm3057e.pdf,Supplier link retained · The read operation timed out
+R16,RC0603FR-0710KL,,No exact URL in this BOM
+R17,RC0603FR-0710KL,,No exact URL in this BOM
+R18,RC0603FR-0747KL,,No exact URL in this BOM
+SW1,PCM12SMTR,https://www.littelfuse.com/assetdocs/littelfuse-ck-slide-pcm-series-datasheet?assetguid=d2f6a96c-7a9a-4c4e-a5aa-4fe3075dffe5,HTTP 403 · supplier link retained
+J1,226A-1202,https://www.attend.com.tw/en/product.php?act=view&id=11,cached product page
+TVS1,PESD2CANFD36VT-QR,https://www.nexperia.com/product/PESD2CANFD36VT-Q,HTTP 403 · supplier link retained
+C12,GRM188R71C104KA01D,,No exact URL in this BOM
+C13,GRM21BR71A106KE51L,,No exact URL in this BOM
+C14,GRM188R71C104KA01D,,No exact URL in this BOM
+C15,GRM188R71H103KA01D,,No exact URL in this BOM
+C16,GRM188R71C224KA01D,,No exact URL in this BOM
+C17,GRM21BR71A106KE51L,,No exact URL in this BOM
+C18,GRM188R71C104KA01D,,No exact URL in this BOM
+C19,GRM188R71H103KA01D,,No exact URL in this BOM
+FB1,BLM18AG102SN1D,,No exact URL in this BOM
+FB2,BLM18AG102SN1D,,No exact URL in this BOM
+J7,SM03B-GHS-TB(LF)(SN),https://www.jst-mfg.com/product/detail_e.php?series=105,cached product page
+U10,TPS22918DBVR,https://www.ti.com/lit/ds/symlink/tps22918.pdf,cached document
+C46,GRM188R71H103KA01D,,No exact URL in this BOM
+U6,ADM3055EBRIZ,https://www.analog.com/media/en/technical-documentation/data-sheets/adm3055e-adm3057e.pdf,Supplier link retained · The read operation timed out
+TVS3,PESD2CANFD36VT-QR,https://www.nexperia.com/product/PESD2CANFD36VT-Q,HTTP 403 · supplier link retained
+R20,RC0603FR-0710KL,,No exact URL in this BOM
+C38,GRM188R71C104KA01D,,No exact URL in this BOM
+C39,GRM21BR71A106KE51L,,No exact URL in this BOM
+C40,GRM188R71C104KA01D,,No exact URL in this BOM
+C41,GRM188R71H103KA01D,,No exact URL in this BOM
+C42,GRM188R71C224KA01D,,No exact URL in this BOM
+C43,GRM21BR71A106KE51L,,No exact URL in this BOM
+C44,GRM188R71C104KA01D,,No exact URL in this BOM
+C45,GRM188R71H103KA01D,,No exact URL in this BOM
+FB6,BLM18AG102SN1D,,No exact URL in this BOM
+FB7,BLM18AG102SN1D,,No exact URL in this BOM
+J3,SSW-110-01-G-S,,No exact URL in this BOM
+J4,SSW-108-01-G-S,,No exact URL in this BOM
+J5,SSW-108-01-G-S,,No exact URL in this BOM
+J6,SSW-106-01-G-S,,No exact URL in this BOM
+J8,SM08B-GHS-TB(LF)(SN),https://www.jst-mfg.com/product/detail_e.php?series=105,cached product page
+J9,DF40HC(3.5)-20DS-0.4V(51),https://www.hirose.com/en/product/p/CL0684-4188-0-51,HTTP 403 · supplier link retained

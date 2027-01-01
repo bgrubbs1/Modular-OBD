@@ -1,0 +1,14 @@
+{
+  "mcpServers": {
+    "modular-obd-truck-j1939": {
+      "type": "stdio",
+      "command": "python",
+      "args": [
+        "-B",
+        "-u",
+        "server/module_mcp.py"
+      ],
+      "cwd": "."
+    }
+  }
+}

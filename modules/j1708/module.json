@@ -1,0 +1,46 @@
+{
+  "id": "j1708",
+  "title": "J1708 / J1587 receiver",
+  "revision": "J1708-RX-R01",
+  "kind": "Bench PCB",
+  "status": "Routed · CAD checks pass · fixture testing pending",
+  "purpose": "Captures legacy heavy-truck J1708 serial traffic through a dedicated, low-loading receive-only path.",
+  "capabilities": [
+    "serial-capture"
+  ],
+  "ports": [
+    {
+      "name": "J1",
+      "role": "Differential signal generator bench input",
+      "pins": {
+        "1": "FIXTURE_A",
+        "2": "FIXTURE_B",
+        "3": "FIXTURE_GND"
+      }
+    },
+    {
+      "name": "J2",
+      "role": "3.3 V fixture supply and receive data to qualified recorder",
+      "pins": {
+        "1": "ISOLATED_BENCH_3V3",
+        "2": "RECEIVE_DATA",
+        "3": "FIXTURE_GND",
+        "4": "FIXTURE_GND"
+      }
+    }
+  ],
+  "artifacts": {
+    "Native KiCad and fixture notes": "hardware/expansion/J1708-RX-R01",
+    "Board file": "hardware/expansion/J1708-RX-R01/J1708-RX-R01.kicad_pcb",
+    "Full BOM": "hardware/expansion/J1708-RX-R01/J1708-RX-R01-BOM.csv",
+    "Populated STEP": "mechanical/J1708-RX-R01-Populated.step",
+    "KiCad ERC": "docs/evidence/J1708-RX-R01-ERC.json",
+    "KiCad DRC, opens and parity": "docs/evidence/J1708-RX-R01-DRC.json",
+    "Native Fusion archive": "mechanical/J1708-RX-R01-Fixture.f3d"
+  },
+  "limitations": [
+    "KiCad 10.0.5 ERC, DRC, opens and schematic parity are all zero.",
+    "The populated CAD measures 61.50 × 53.34 × 5.84 mm and contains six solids including the PCB. Verify the mating cables and populated clearances separately.",
+    "Measure input polarity, unpowered loading, common mode, and 9,600 bit/s timing on a synthetic fixture. J1587 decoding, vehicle transients, external isolation and OEM harness validation remain pending."
+  ]
+}

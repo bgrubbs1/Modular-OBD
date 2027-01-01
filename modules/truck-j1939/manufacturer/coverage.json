@@ -1,0 +1,38 @@
+{
+  "https://saemobilus.sae.org/standards/j193913_202611-off-board-diagnostic-connector": {
+    "status": "cached product page",
+    "content_type": "text/html",
+    "kind": "html",
+    "source": "https://saemobilus.sae.org/standards/j193913_202611-off-board-diagnostic-connector",
+    "bytes": 147089,
+    "sha256": "7eb221e3dc2eda0cb97ec449a1cf223a5b5cc4e212eae6eb6c7953170cf73bdb",
+    "file": "cache/sae-j1939-13.html"
+  },
+  "https://www.peak-system.com/products/accessories/cables/pcan-cable-j1939/": {
+    "status": "cached product page",
+    "content_type": "text/html",
+    "kind": "html",
+    "source": "https://www.peak-system.com/products/accessories/cables/pcan-cable-j1939/",
+    "bytes": 375072,
+    "sha256": "dd055421e4e687dfefcfb897894ebbc583063104f77fa97326c79fd9e3d4a60e",
+    "file": "cache/peak-j1939.html"
+  },
+  "https://www.macktrucks.com/media/files/body-builder/2026/mack-section-3-vecu-5-1.pdf": {
+    "status": "Supplier link retained · unrecognized manufacturer response (application/pdf)"
+  },
+  "https://www.te.com/en/product-HD16-9-1939S-P080.html": {
+    "status": "HTTP 403 · supplier link retained"
+  },
+  "https://www.te.com/en/product-0462-201-1631.html": {
+    "status": "HTTP 403 · supplier link retained"
+  },
+  "https://www.jst-mfg.com/product/pdf/eng/eGH.pdf": {
+    "status": "cached document",
+    "content_type": "application/pdf",
+    "kind": "pdf",
+    "source": "https://www.jst-mfg.com/product/pdf/eng/eGH.pdf",
+    "bytes": 146619,
+    "sha256": "b1dcb317b6b9a4fbbedd2dbf42c64c95306a252d23de8933b85fcf161240b722",
+    "file": "cache/bom-6063c7632738.pdf"
+  }
+}

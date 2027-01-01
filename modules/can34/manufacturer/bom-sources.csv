@@ -1,0 +1,53 @@
+ref,part_number_or_specification,exact_source_url,status
+J1,SM08B-GHS-TB(LF)(SN),https://www.jst-mfg.com/product/detail_e.php?series=105,cached product page
+J2,SM02B-GHS-TB(LF)(SN),https://www.jst-mfg.com/product/detail_e.php?series=105,cached product page
+J3,SM05B-GHS-TB(LF)(SN),https://www.jst-mfg.com/product/detail_e.php?series=105,cached product page
+U7,TXU0304PWR,https://www.ti.com/lit/ds/symlink/txu0304.pdf,cached document
+U8,TXU0204PWR,https://www.ti.com/lit/ds/symlink/txu0204.pdf,cached document
+R1,RC0603FR-0710KL,,No exact URL in this BOM
+R2,RC0603FR-0710KL,,No exact URL in this BOM
+R3,RC0603FR-0710KL,,No exact URL in this BOM
+R4,RC0603FR-0710KL,,No exact URL in this BOM
+C1,GRM188R71C104KA01D,,No exact URL in this BOM
+C2,GRM188R71C104KA01D,,No exact URL in this BOM
+C3,GRM188R71C104KA01D,,No exact URL in this BOM
+C4,GRM188R71C104KA01D,,No exact URL in this BOM
+U9,TLV75533PDBVR,https://www.ti.com/lit/ds/symlink/tlv755p.pdf,cached document
+C5,GRM188R71C105KA12D,,No exact URL in this BOM
+C6,GRM188R71C105KA12D,,No exact URL in this BOM
+Y1,ASE-40.000MHZ-LC-T,https://abracon.com/Oscillators/ASE.pdf,HTTP 404 · supplier link retained
+C7,GRM188R71C104KA01D,,No exact URL in this BOM
+U3,MCP2518FD-E/SL,https://ww1.microchip.com/downloads/en/DeviceDoc/External-CAN-FD-Controller-with-SPI-Interface-DS20006027B.pdf,cached document
+R30,RC0603FR-07330RL,,No exact URL in this BOM
+C30,GRM188R71C104KA01D,,No exact URL in this BOM
+C31,GRM188R71C105KA12D,,No exact URL in this BOM
+U5,ADM3055EBRIZ,https://www.analog.com/media/en/technical-documentation/data-sheets/adm3055e-adm3057e.pdf,Supplier link retained · The read operation timed out
+FB31,BLM18AG102SN1D,,No exact URL in this BOM
+FB32,BLM18AG102SN1D,,No exact URL in this BOM
+TVS3,PESD2CANFD36VT-QR,https://www.nexperia.com/product/PESD2CANFD36VT-Q,HTTP 403 · supplier link retained
+C312,GRM188R71C104KA01D,,No exact URL in this BOM
+C313,GRM21BR71A106KE51L,,No exact URL in this BOM
+C314,GRM188R71C104KA01D,,No exact URL in this BOM
+C315,GRM188R71H103KA01D,,No exact URL in this BOM
+C316,GRM188R71C224KA01D,,No exact URL in this BOM
+C317,GRM21BR71A106KE51L,,No exact URL in this BOM
+C318,GRM188R71C104KA01D,,No exact URL in this BOM
+C319,GRM188R71H103KA01D,,No exact URL in this BOM
+J4,SM03B-GHS-TB(LF)(SN),https://www.jst-mfg.com/product/detail_e.php?series=105,cached product page
+U4,MCP2518FD-E/SL,https://ww1.microchip.com/downloads/en/DeviceDoc/External-CAN-FD-Controller-with-SPI-Interface-DS20006027B.pdf,cached document
+R40,RC0603FR-07330RL,,No exact URL in this BOM
+C40,GRM188R71C104KA01D,,No exact URL in this BOM
+C41,GRM188R71C105KA12D,,No exact URL in this BOM
+U6,ADM3055EBRIZ,https://www.analog.com/media/en/technical-documentation/data-sheets/adm3055e-adm3057e.pdf,Supplier link retained · The read operation timed out
+FB41,BLM18AG102SN1D,,No exact URL in this BOM
+FB42,BLM18AG102SN1D,,No exact URL in this BOM
+TVS4,PESD2CANFD36VT-QR,https://www.nexperia.com/product/PESD2CANFD36VT-Q,HTTP 403 · supplier link retained
+C412,GRM188R71C104KA01D,,No exact URL in this BOM
+C413,GRM21BR71A106KE51L,,No exact URL in this BOM
+C414,GRM188R71C104KA01D,,No exact URL in this BOM
+C415,GRM188R71H103KA01D,,No exact URL in this BOM
+C416,GRM188R71C224KA01D,,No exact URL in this BOM
+C417,GRM21BR71A106KE51L,,No exact URL in this BOM
+C418,GRM188R71C104KA01D,,No exact URL in this BOM
+C419,GRM188R71H103KA01D,,No exact URL in this BOM
+J5,SM03B-GHS-TB(LF)(SN),https://www.jst-mfg.com/product/detail_e.php?series=105,cached product page

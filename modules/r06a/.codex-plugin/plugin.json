@@ -1,0 +1,12 @@
+{
+  "name": "modular-obd-r06a",
+  "version": "0.1.0",
+  "description": "Offline documentation and evidence tools for M0 USB CAN base.",
+  "skills": "./skills",
+  "mcpServers": "./.mcp.json",
+  "repository": "https://github.com/bgrubbs1/Modular-OBD",
+  "interface": {
+    "displayName": "Modular OBD · M0 USB CAN base",
+    "category": "Developer Tools"
+  }
+}

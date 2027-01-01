@@ -1,0 +1,14 @@
+{
+  "https://www.onsemi.com/pdf/datasheet/ncv7356-d.pdf": {
+    "status": "cached document",
+    "content_type": "application/pdf",
+    "kind": "pdf",
+    "source": "https://www.onsemi.com/pdf/datasheet/ncv7356-d.pdf",
+    "bytes": 670076,
+    "sha256": "61000c005c955360a99359e2a10d1d8ff36474a34f2c4cf5755f4f8d309a9964",
+    "file": "cache/ncv7356.pdf"
+  },
+  "https://www.nxp.com/docs/en/data-sheet/TJA1055.pdf": {
+    "status": "HTTP 404 · supplier link retained"
+  }
+}

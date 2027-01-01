@@ -1,0 +1,36 @@
+# Four-channel CAN bench acceptance
+
+This plan covers an R06A carrier, a CAN34-R02 expansion, and a direct USB connection to a computer on an isolated synthetic CAN fixture. All bench checks are pending. The published KiCad results establish CAD checks for the individual boards. The integrated hardware, standalone USB capture, sustained performance, and vehicle compatibility remain unverified. [R06 verification](verification.md) · [CAN34-R02 design and verification](../hardware/expansion/CAN34-R02/README.md)
+
+## Revision and channel identity
+
+| Log channel | Physical receive path |
+| --- | --- |
+| CH1 | R06A isolated CAN channel 1 |
+| CH2 | R06A isolated CAN channel 2 |
+| CH3 | CAN34-R02 isolated CAN channel 3 |
+| CH4 | CAN34-R02 isolated CAN channel 4 |
+
+J8 is reserved and unpopulated in the R06A assembly. The four-channel build depends on the optional host connection, a confirmed separate host 3.3 V VIO reference with qualified sequencing, and a separate regulated 5 V load supply through AUX5. AUX5-R01 distributes an already regulated supply. Before powering the integrated fixture, record the actual assembly and harness revisions and the approved rail limits and power budget. A capture run additionally requires an identified, validated M463 capture image and versioned host logger. The two-channel base remains a separate bench configuration while four-channel integration is pending. [R06 assembly](assembly.md) · [CAN34-R02 integration](../hardware/expansion/CAN34-R02/README.md) · [AUX5-R01 bench notes](../hardware/expansion/AUX5-R01/README.md)
+
+The CAN34-R02 design holds its transceivers in hardware silent mode and leaves the controller transmit connections open. R06A hardware-enforced silence remains unverified. A measured silent test run on R06A establishes behavior only for the configuration and transitions observed. Hardware-enforced receive-only operation across all four channels remains a separate qualification gate. [CAN34-R02 design](../hardware/expansion/CAN34-R02/README.md) · [Kvaser silent mode definition](https://kvaser.com/knowledge-base/what-is-silent-mode/)
+
+## Pass criteria
+
+Use four independently referenced, already end-terminated bench segments. Record the nominal and FD data bit rates, offered frames per second and bytes per second for each channel, test duration, negotiated USB speed, and timestamp tolerances before each run. Exercise short frames at the declared high frame rate, 64-byte FD frames at the declared high byte rate, and a sustained mixed profile with all four channels running concurrently. A 60-minute mixed run is an initial qualification target. Report the measured envelope.
+
+| Check | Pass criterion | Evidence to keep |
+| --- | --- | --- |
+| Assembly and electrical separation | Correct revisions and fully seated, retained connectors. Each field port maps to its own segment. The monitor adds no termination to those segments. Host-to-field and field-to-field separation and loading meet the approved bench limits. | As-built photos and serials, port map, isolation and loading measurements. |
+| Power transitions and backfeed | Cold start, shutdown, approved VIO/AUX5 sequencing and rail-off states, and USB absent, reconnect, suspend and resume stay within approved active-rail, inrush and off-state voltage and current limits. No unintended powering of an inactive rail or the USB host is observed. | Rail and current traces for each state, current-limit and recovery observations. |
+| Receive-only behavior | Independent instrumentation observes zero data frames, ACKs, active error flags, or other dominant drive attributable to the unit on each port, including during reset, power and USB transitions. Record the detection limit. Any attributable drive fails this check. | Per-channel fixture traces and hardware review evidence for enforcement. |
+| USB and channel identity | The standalone capture device enumerates and opens all four channels. Printed CH1–CH4 map consistently from device identity and fixed port index to the log, including after reboot and reconnect. Distinct fixture streams never appear on another channel. | Enumeration record and reference-to-log comparison for every port. |
+| Concurrent frame fidelity and throughput | All four channels capture Classical CAN and ISO CAN FD in each declared profile. Independent known sequences match the received log with zero missing, duplicate or mislabeled frames. The log preserves identifier width, frame format, FD flags, payload length and payload bytes. | Reference streams, raw logs, expected and received counts, per-channel and aggregate achieved rates. |
+| Timestamps | Logs identify the receive capture point, clock source, and resolution. Per-channel timestamps remain monotonic within each capture epoch. Inter-channel skew and drift stay within declared tolerances on a common reference. Reconnect or clock discontinuities mark a new epoch. | Synchronized reference log and measured skew, jitter and drift. |
+| Loss reporting and recovery | A controlled capture-path overload and a USB interruption produce visible drop or gap records. Account for device, driver, socket and writer loss where observable. Mark unavailable counters and gap sizes as unknown. Recovery preserves the port map and resumes with an explicit gap or new epoch. | Counter snapshots, event records, reference sequence gaps and recovery timestamps. |
+
+NI documents end-only termination for high-speed CAN. The Linux kernel reports adapter overflow independently of the socket overflow tracked by candump. The candleLight FD datasheet distinguishes device receive-interrupt timestamps from controller timestamps. A Reddit CANExplorer discussion records demand for four concurrent streams, and a logger discussion describes the limits of relying on drop counters alone. Use fixture traces and source-sequence reconciliation for acceptance. [NI termination guide](https://www.ni.com/en/support/documentation/supplemental/09/can-physical-layer-and-termination-guide.html) · [Linux gs_usb](https://github.com/torvalds/linux/blob/master/drivers/net/can/usb/gs_usb.c) · [can-utils candump](https://github.com/linux-can/can-utils/blob/master/candump.c) · [candleLight FD datasheet](https://linux-automation.com/media/pages/products/candlelightfd/datasheet_candlelightfd-R02.pdf) · [Four-channel discussion](https://www.reddit.com/r/CarHacking/comments/1x9g64e/introducing_canexplorer_a_canbus_monitoring_tool/) · [Loss-accounting discussion](https://www.reddit.com/r/embedded/comments/1t00arz/esp32based_can_logger_sustained_1027_fps_for_3/)
+
+## Capture and application scope
+
+Passing the matrix qualifies raw CAN link-layer capture for the tested hardware, firmware, host and rates. SAE J1939 defines a family with separate mappings for Classical CAN and CAN FD. A future app that interprets J1939 parameters or presents vehicle data requires its own offline decode fixtures, format checks and compatibility evidence. The UNO Q path, actual diagnostic-port traffic, and compatibility with the 2006 Ford Ranger remain separate unverified requirements. [SAE J1939-21](https://saemobilus.sae.org/standards/j193921_202205-data-link-layer) · [SAE J1939-22](https://saemobilus.sae.org/standards/j1939-22_202209-fd-data-link-layer) · [Project vehicle interfaces](../hardware/expansion/Vehicle-Interfaces.md)

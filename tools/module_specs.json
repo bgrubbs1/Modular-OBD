@@ -1,0 +1,1107 @@
+[
+  {
+    "id": "r06a",
+    "title": "M0 USB CAN base",
+    "revision": "R06A",
+    "kind": "PCB",
+    "status": "CAD verified · bench pending",
+    "purpose": "The base board captures two isolated CAN channels to a computer over its own USB-C port. The optional UNO Q is a second host for decoded or recorded data.",
+    "capabilities": [
+      "can-capture",
+      "usb-capture"
+    ],
+    "ports": [
+      {
+        "name": "J2 USB-C",
+        "role": "Computer USB data and base supply",
+        "pins": {}
+      },
+      {
+        "name": "J1 J1962",
+        "role": "CAN1 vehicle-side connector, host powered from USB",
+        "pins": {
+          "5": "CAN1 isolated return",
+          "6": "OBD_CAN_H",
+          "14": "OBD_CAN_L",
+          "16": "NC"
+        }
+      },
+      {
+        "name": "J7",
+        "role": "CAN2 isolated three-contact field connector",
+        "pins": {
+          "1": "CAN2_H",
+          "2": "CAN2_L",
+          "3": "CAN2 isolated return"
+        }
+      },
+      {
+        "name": "J8",
+        "role": "Optional expansion host port · DNP in PCBWay quote",
+        "pins": {
+          "1": "SCK",
+          "2": "MISO",
+          "3": "MOSI",
+          "4": "CAN3 CS_N",
+          "5": "CAN4 CS_N",
+          "6": "CAN3 IRQ_N",
+          "7": "CAN4 IRQ_N",
+          "8": "HOST_GND"
+        }
+      },
+      {
+        "name": "J9",
+        "role": "DF40 M0-to-R06B log and reference link",
+        "pins": {
+          "1": "M0_LOG_TX",
+          "2": "HOST_GND",
+          "3": "+3V3_HOST",
+          "4": "HOST_GND"
+        }
+      }
+    ],
+    "flow": [
+      "Two isolated CAN buses",
+      "ADM3055E devices",
+      "M463SGCAE controllers",
+      "R06A USB-C",
+      "Computer recording"
+    ],
+    "details": [
+      "R06A uses one ADM3055E per vehicle-side CAN domain and two CAN FD controllers in U1. The electrical domains stay separate through the integrated isolated power and signal barriers. Read the net inventory and four individual copper drawings alongside the schematic for channel and USB routes.",
+      "USB is the base's standalone host path. U1 is owner-installed under the quoted assembly configuration. J8 requires its own fitment and validation before it can carry CAN34 host signals. R06A base capture performance and hardware-enforced silence remain bench gates."
+    ],
+    "verification": [
+      "PCB size 80.00 × 53.34 × 1.60 mm, four copper layers. Electrical checks passed on the exact R06A artwork. USB enumeration, two-channel captures, silence across reset, and populated mating require a prototype."
+    ],
+    "artifacts": {
+      "KiCad and net design": "hardware/R06A",
+      "Board file": "hardware/R06A/M0-R06A-USB-CAN.kicad_pcb",
+      "Full BOM": "hardware/R06A/R06A-BOM.csv",
+      "PCBWay quote files": "manufacturing/R06A",
+      "Model": "mechanical/R06A-Native-Geometry.step",
+      "Verification": "docs/verification.md"
+    },
+    "sources": [
+      {
+        "id": "m463",
+        "title": "Nuvoton M463 series datasheet and CAD files",
+        "url": "https://www.nuvoton.com/products/microcontrollers/arm-cortex-m4-mcus/m463-can-fd-usb-hs-series/m463sgcae/?tab=1",
+        "appliesTo": "U1 M463SGCAE"
+      },
+      {
+        "id": "adm3055e",
+        "title": "Analog Devices ADM3055E/ADM3057E datasheet",
+        "url": "https://www.analog.com/media/en/technical-documentation/data-sheets/adm3055e-adm3057e.pdf",
+        "appliesTo": "CAN PHYs"
+      },
+      {
+        "id": "gct-usb4085",
+        "title": "GCT USB4085 datasheet and CAD",
+        "url": "https://gct.co/connector/usb4085",
+        "appliesTo": "USB Type-C connector"
+      },
+      {
+        "id": "attend-226a-1202",
+        "title": "ATTEND 226A-1202 drawing and 3D download",
+        "url": "https://www.attend.com.tw/en/product.php?act=view&id=11",
+        "appliesTo": "R06A J1"
+      },
+      {
+        "id": "hirose-df40",
+        "title": "Hirose DF40HC mating receptacle dimensions and CAD",
+        "url": "https://www.hirose.com/en/product/p/CL0684-4188-0-51",
+        "appliesTo": "R06A J9"
+      },
+      {
+        "id": "attend-drawing",
+        "title": "ATTEND 226A-1202 manufacturer drawing",
+        "url": "https://www.attend.com.tw/en/data/download/file/226A-1202.pdf",
+        "appliesTo": "J1 housing and footprint dimensions"
+      }
+    ]
+  },
+  {
+    "id": "r06b",
+    "title": "UNO Q stack companion",
+    "revision": "R06B",
+    "kind": "PCB",
+    "status": "CAD verified · bench pending",
+    "purpose": "Carries M0 log data in one direction to the optional UNO Q and locates its physical mating features.",
+    "capabilities": [
+      "stack-mate",
+      "receive-log"
+    ],
+    "ports": [
+      {
+        "name": "J1 DF40",
+        "role": "R06A mate",
+        "pins": {
+          "1": "M0_LOG_TX",
+          "2": "HOST_GND",
+          "3": "+3V3_HOST",
+          "4": "HOST_GND"
+        }
+      },
+      {
+        "name": "Arduino-side headers",
+        "role": "Mechanically matched to official UNO Q design",
+        "pins": {}
+      },
+      {
+        "name": "UART",
+        "role": "One-way isolated log path to the optional UNO Q",
+        "pins": {}
+      }
+    ],
+    "flow": [
+      "M0 UART log source",
+      "One-way isolation barrier",
+      "R06B mating headers",
+      "USB-independent UNO Q processing"
+    ],
+    "details": [
+      "The bottom companion follows the official UNO Q mating model. Four fasteners share the spacer and retention axes. The UNO Q uses its own supply.",
+      "Modeled R06A-to-R06B PCB face separation is 3.60 mm. Combined outer height with the UNO Q is 32.71 mm including the plug. Use the documented local Fusion updater and versioned STEP files for the exact native base geometry."
+    ],
+    "verification": [
+      "PCB size 61.50 × 53.34 × 1.60 mm, two copper layers. CAD and track continuity verified. Verify connector engagement, electrical isolation, and receipt of logs with a populated UNO Q stack."
+    ],
+    "artifacts": {
+      "KiCad and net design": "hardware/R06B",
+      "Board file": "hardware/R06B/M0-R06B-STACK.kicad_pcb",
+      "Full BOM": "hardware/R06B/R06B-BOM.csv",
+      "PCBWay quote files": "manufacturing/R06B",
+      "Official-model assembly": "mechanical/Modular-OBD-R06-UNO-Q-Mated-Detail.f3d",
+      "Dimensioned assembly": "mechanical/Modular-OBD-R06-Fit-Drawings.pdf"
+    },
+    "sources": [
+      {
+        "id": "uno-q",
+        "title": "Arduino official UNO Q mechanical and ECAD downloads",
+        "url": "https://docs.arduino.cc/hardware/uno-q/",
+        "appliesTo": "ABX00162 mating stack"
+      },
+      {
+        "id": "uno-q-datasheet",
+        "title": "Arduino UNO Q datasheet",
+        "url": "https://docs.arduino.cc/resources/datasheets/ABX00162-datasheet.pdf",
+        "appliesTo": "ABX00162 mating stack"
+      },
+      {
+        "id": "uno-q-step",
+        "title": "Official Arduino UNO Q STEP archive",
+        "url": "https://docs.arduino.cc/resources/models/ABX00162-step.zip",
+        "appliesTo": "ABX00162 assembly geometry"
+      },
+      {
+        "id": "samtec-tsw",
+        "title": "Samtec TSW-110-07-G-S drawing and CAD, representative installed family",
+        "url": "https://www.samtec.com/products/tsw-110-07-g-s",
+        "appliesTo": "J3–J6, use BOM for exact count variants"
+      }
+    ]
+  },
+  {
+    "id": "can34",
+    "title": "Multi-CAN expansion · channels 3 and 4",
+    "revision": "R02",
+    "kind": "PCB",
+    "status": "CAD verified · bench pending",
+    "purpose": "Adds two separate isolated CAN FD receive paths to the two on the base.",
+    "capabilities": [
+      "can-capture",
+      "four-channel-stack"
+    ],
+    "ports": [
+      {
+        "name": "J1",
+        "role": "Optional R06A J8 SPI host connection",
+        "pins": {
+          "1": "SCK",
+          "2": "MISO",
+          "3": "MOSI",
+          "4": "CAN3 CS_N",
+          "5": "CAN4 CS_N",
+          "6": "CAN3 IRQ_N",
+          "7": "CAN4 IRQ_N",
+          "8": "HOST_GND"
+        }
+      },
+      {
+        "name": "J2",
+        "role": "Separate 3.3 V VIO from a qualified host source",
+        "pins": {}
+      },
+      {
+        "name": "J3",
+        "role": "Separate regulated 5 V from AUX5",
+        "pins": {}
+      },
+      {
+        "name": "J4/J5",
+        "role": "Individually isolated CAN3/CAN4 field ports",
+        "pins": {
+          "1": "CAN_H",
+          "2": "CAN_L",
+          "3": "Isolated channel return"
+        }
+      }
+    ],
+    "flow": [
+      "Two separate CAN field taps",
+      "Hardware-silent ADM3055E devices",
+      "Two MCP2518FD controllers",
+      "J8 SPI and per-channel select/interrupt",
+      "Computer capture through R06A"
+    ],
+    "details": [
+      "Each channel has its own MCP2518FD and ADM3055E. The field connectors carry CAN_H, CAN_L and that channel’s isolated return. The two field returns are separate domains. The hardware holds both ADM3055E PHYs silent, both controller TXCAN pins are disconnected, and the board has no permanent line termination. J2 host VIO and J3 regulated 5 V are separate feeds.",
+      "R06A and CAN34 can expose four logical channels once J8, service firmware and power integration are confirmed. Assign permanent channel identifiers and check independent count, frequency, BRS flags, clock error and loss in the simultaneous synthetic bench run. Further boards require a new host link, channel inventory and total USB bandwidth budget."
+    ],
+    "verification": [
+      "R02 DRC/ERC/parity and CAD connectivity passed. The nominal adjacent AUX5-to-CAN34 copper spacing in the checked stack is 8.50 mm. Independent capture, hardware silence, boot backfeed and the cable bend are bench acceptance gates."
+    ],
+    "artifacts": {
+      "KiCad and circuit": "hardware/expansion/CAN34-R02",
+      "Board file": "hardware/expansion/CAN34-R02/CAN34-R02.kicad_pcb",
+      "Full BOM": "hardware/expansion/CAN34-R02/CAN34-R02-BOM.csv",
+      "Prototype fabrication and placement": "manufacturing/CAN34-R02",
+      "Populated STEP": "mechanical/CAN34-R02-Populated.step",
+      "J8 mapping": "hardware/expansion/R06A-J8.csv",
+      "Bench plan": "docs/four-channel-bench.md"
+    },
+    "sources": [
+      {
+        "id": "mcp2518fd",
+        "title": "Microchip MCP2518FD product, datasheet and CAD",
+        "url": "https://www.microchip.com/en-us/product/MCP2518FD",
+        "appliesTo": "Two CAN FD controllers"
+      },
+      {
+        "id": "mcp2518fd-datasheet",
+        "title": "Microchip MCP2518FD datasheet",
+        "url": "https://ww1.microchip.com/downloads/en/DeviceDoc/MCP2518FD-External-CAN-FD-Controller-with-SPI-Interface-DS20006027B.pdf",
+        "appliesTo": "Controllers"
+      },
+      {
+        "id": "adm3055e",
+        "title": "Analog Devices ADM3055E/ADM3057E datasheet",
+        "url": "https://www.analog.com/media/en/technical-documentation/data-sheets/adm3055e-adm3057e.pdf",
+        "appliesTo": "PHYs"
+      },
+      {
+        "id": "jst-gh",
+        "title": "JST GH 1.25 mm connector catalog",
+        "url": "https://www.jst-mfg.com/product/detail_e.php?series=105",
+        "appliesTo": "CAN34 keyed connectors"
+      }
+    ]
+  },
+  {
+    "id": "aux5",
+    "title": "AUX5 regulated 5 V distribution",
+    "revision": "R01",
+    "kind": "PCB",
+    "status": "CAD verified · bench pending",
+    "purpose": "Distributes an existing regulated 5 V supply to compatible boards with reverse-current blocking and current limiting.",
+    "capabilities": [
+      "power-distribution"
+    ],
+    "ports": [
+      {
+        "name": "J1",
+        "role": "Regulated 5 V input",
+        "pins": {
+          "1": "+5V",
+          "2": "+5V",
+          "3": "GND",
+          "4": "GND"
+        }
+      },
+      {
+        "name": "J2",
+        "role": "Current-limited output",
+        "pins": {
+          "1": "+5V_OUT",
+          "2": "+5V_OUT",
+          "3": "Key / NC",
+          "4": "GND",
+          "5": "GND"
+        }
+      }
+    ],
+    "flow": [
+      "Regulated 5 V only",
+      "LM66100 reverse-current blocking",
+      "TPS2553-1 latching current limiter",
+      "Protected feed for add-ons"
+    ],
+    "details": [
+      "The LM66100 routes power forward while guarding against reverse current. The latching TPS2553-1 switch limits load fault current. Paired contacts and widened copper carry supply and return on the regulator side. The board is independent of R06A vehicle wiring and never takes 12 V or 24 V directly.",
+      "The PCB's service edge notches leave room for lower field connectors. Isolated CAN bus return current, UNO Q supply, and AUX5 ground remain separately documented domains. Measure the load before choosing the upstream supply."
+    ],
+    "verification": [
+      "ERC/DRC/connectivity/parity passed. Current limit, recovery after a fault, two-channel load, thermal margin and shutdown backfeed remain physical checks."
+    ],
+    "artifacts": {
+      "KiCad and circuit": "hardware/expansion/AUX5-R01",
+      "Board file": "hardware/expansion/AUX5-R01/AUX5-R01.kicad_pcb",
+      "Full BOM": "hardware/expansion/AUX5-R01/AUX5-R01-BOM.csv",
+      "Prototype fabrication and placement": "manufacturing/AUX5-R01",
+      "Populated STEP": "mechanical/AUX5-R01-Populated.step"
+    },
+    "sources": [
+      {
+        "id": "lm66100",
+        "title": "TI LM66100 ideal diode datasheet",
+        "url": "https://www.ti.com/lit/ds/symlink/lm66100.pdf",
+        "appliesTo": "U1 LM66100DCKR"
+      },
+      {
+        "id": "tps2553",
+        "title": "TI TPS2553-1 latching power switch datasheet",
+        "url": "https://www.ti.com/lit/ds/symlink/tps2553-1.pdf",
+        "appliesTo": "U2 TPS2553DBVR-1"
+      },
+      {
+        "id": "jst-gh",
+        "title": "JST GH connector catalog",
+        "url": "https://www.jst-mfg.com/product/detail_e.php?series=105",
+        "appliesTo": "J1 and J2"
+      }
+    ]
+  },
+  {
+    "id": "truck-j1939",
+    "title": "Heavy-truck J1939 Type II cable",
+    "revision": "R01",
+    "kind": "Harness",
+    "status": "Drawing and wire list · OEM validation pending",
+    "purpose": "Uses an existing isolated CAN receiver with the OEM-documented Deutsch diagnostic connector and primary J1939 pair.",
+    "capabilities": [
+      "harness-reference",
+      "can-capture"
+    ],
+    "ports": [
+      {
+        "name": "Type II J1939-13 connector",
+        "role": "Verify against the exact chassis drawing",
+        "pins": {
+          "C": "Primary CAN_H",
+          "D": "Primary CAN_L",
+          "A": "Field return after OEM confirmation",
+          "B": "Unwired · battery feed",
+          "E": "Shield kept separate"
+        }
+      },
+      {
+        "name": "Isolated CAN three-contact field port",
+        "role": "Use one channel only",
+        "pins": {
+          "1": "CAN_H",
+          "2": "CAN_L",
+          "3": "Isolated channel return"
+        }
+      }
+    ],
+    "flow": [
+      "Vehicle Deutsch Type II",
+      "Keyed passive three-conductor harness",
+      "Compatible isolated CAN receiver",
+      "J1939 decoding from records"
+    ],
+    "details": [
+      "The primary bus uses cavities C and D on the documented Type II assignment. The harness does not pick up battery at cavity B. It never ties cable shield into the receiver ground by assumption. Spare cavities stay unwired until separately identified with the OEM diagram.",
+      "A green Type II shell allows 500 kbit/s use. Verify the actual segment and bit rate by the chassis documentation. J1939 can use Classical CAN extended IDs, while J1939-22 requires an independently verified CAN FD bus. Secondary pairs and J1708 are separate interfaces."
+    ],
+    "verification": [
+      "Confirm year/model and chassis wiring. Check cavity keying, end-to-end continuity, unused positions, shield disposition and no extra termination on a powered fixture."
+    ],
+    "artifacts": {
+      "Harness BOM": "hardware/expansion/Truck-Type2-R01/Truck-Type2-R01-BOM.csv",
+      "Wire schedule": "hardware/expansion/Truck-Type2-R01/Truck-Type2-R01-Wires.csv",
+      "Assembly and pin evidence": "hardware/expansion/Truck-Type2-R01/README.md"
+    },
+    "sources": [
+      {
+        "id": "sae-j1939-13",
+        "title": "SAE J1939/13 off-board diagnostic connector",
+        "url": "https://saemobilus.sae.org/standards/j193913_202611-off-board-diagnostic-connector",
+        "appliesTo": "Connector specification"
+      },
+      {
+        "id": "peak-j1939",
+        "title": "PEAK-System PCAN-Cable J1939 wiring",
+        "url": "https://www.peak-system.com/products/accessories/cables/pcan-cable-j1939/",
+        "appliesTo": "Harness cross-check"
+      },
+      {
+        "id": "mack-vecu",
+        "title": "Mack VECU 5.1 body-builder electrical documentation",
+        "url": "https://www.macktrucks.com/media/files/body-builder/2026/mack-section-3-vecu-5-1.pdf",
+        "appliesTo": "OEM example, verify target chassis separately"
+      }
+    ]
+  },
+  {
+    "id": "truck-power",
+    "title": "Protected 12/24 V power layer",
+    "revision": "Interface",
+    "kind": "Proposed PCB",
+    "status": "Interface drawing · no routed PCB",
+    "purpose": "A separate dedicated power layer for an independently specified vehicle or bench supply, feeding regulated 5 V to AUX5.",
+    "capabilities": [
+      "power-reference"
+    ],
+    "ports": [
+      {
+        "name": "Protected input",
+        "role": "Future keyed power-only inlet, rating TBD",
+        "pins": {}
+      },
+      {
+        "name": "Regulated output",
+        "role": "AUX5 5 V input after electrical qualification",
+        "pins": {}
+      }
+    ],
+    "flow": [
+      "Vehicle or bench power source",
+      "Fuse, reverse-polarity and transient protection",
+      "Regulated or isolated 5 V converter",
+      "AUX5 protected distribution"
+    ],
+    "details": [
+      "Keep the vehicle feed separate from the CAN field cables and from the 3.3 V host interface. The AUX5-R01 receives an already regulated 5 V supply only. A compact prototype based on a commercial converter that allows 9–36 V would require a conditioned inlet, power-path analysis, and measured transient survival before the raw truck supply is considered.",
+      "Specify the cold-crank voltage and startup behavior, jump-start and load-dump envelope, converter derating, fault currents, fusing and return scheme from the intended installation. The 9–36 V candidate operating range is neither a transient rating nor a verified operating envelope for the assembled layer."
+    ],
+    "verification": [
+      "Board thickness, standoff length, converter part choice and conformance remain open. Require loaded thermal, transient, reverse polarity, short and brownout testing."
+    ],
+    "artifacts": {},
+    "sources": [
+      {
+        "id": "lm7480-q1",
+        "title": "TI LM7480-Q1 automotive ideal-diode controller datasheet",
+        "url": "https://www.ti.com/lit/ds/symlink/lm7480-q1.pdf",
+        "appliesTo": "Protection topology reference; not selected"
+      },
+      {
+        "id": "traco-thn15wi",
+        "title": "TRACO THN 15WI isolated converter datasheet",
+        "url": "https://www.tracopower.com/sites/default/files/products/datasheets/thn15wi_datasheet.pdf",
+        "appliesTo": "THN 15-2411WI candidate reference"
+      }
+    ]
+  },
+  {
+    "id": "j1708",
+    "title": "J1708 / J1587 receiver",
+    "revision": "J1708-RX-R01",
+    "kind": "Bench PCB",
+    "status": "Routed · CAD checks pass · fixture testing pending",
+    "purpose": "Captures legacy heavy-truck J1708 serial traffic through a dedicated, low-loading receive-only path.",
+    "capabilities": [
+      "serial-capture"
+    ],
+    "ports": [
+      {
+        "name": "J1",
+        "role": "Differential signal generator bench input",
+        "pins": {
+          "1": "FIXTURE_A",
+          "2": "FIXTURE_B",
+          "3": "FIXTURE_GND"
+        }
+      },
+      {
+        "name": "J2",
+        "role": "3.3 V fixture supply and receive data to qualified recorder",
+        "pins": {
+          "1": "ISOLATED_BENCH_3V3",
+          "2": "RECEIVE_DATA",
+          "3": "FIXTURE_GND",
+          "4": "FIXTURE_GND"
+        }
+      }
+    ],
+    "flow": [
+      "Differential J1708 waveform fixture",
+      "SN65HVD37D input A/B",
+      "Logic-level receive output",
+      "External isolated recorder",
+      "Offline J1587 decoder"
+    ],
+    "details": [
+      "J1708 is a differential serial interface. Use the exact OEM wiring before any field cable design. The R01 PCB accepts a controlled differential source on the bench and can present decoded logic levels to an external recorder. Supply and recorder isolation are external.",
+      "U1 pins 11 and 12 are the receiver inputs. Pins 3–5 are grounded, so the receiver is enabled and the driver is disabled. Pins 9 and 10 have unconnected pads with no tracks or vias. The PCB adds neither a termination nor a line bias resistor. Confirm actual unpowered loading and timing on a known fixture.",
+      "The two-layer layout routes the input pair directly to the receiver side of U1 and takes recorded data to the opposite edge. Both supply pins have local decoupling. The PCB reuses R06B's four mounting centers."
+    ],
+    "verification": [
+      "KiCad 10.0.5 ERC, DRC, opens and schematic parity are all zero.",
+      "The populated CAD measures 61.50 × 53.34 × 5.84 mm and contains six solids including the PCB. Verify the mating cables and populated clearances separately.",
+      "Measure input polarity, unpowered loading, common mode, and 9,600 bit/s timing on a synthetic fixture. J1587 decoding, vehicle transients, external isolation and OEM harness validation remain pending."
+    ],
+    "artifacts": {
+      "Native KiCad and fixture notes": "hardware/expansion/J1708-RX-R01",
+      "Board file": "hardware/expansion/J1708-RX-R01/J1708-RX-R01.kicad_pcb",
+      "Full BOM": "hardware/expansion/J1708-RX-R01/J1708-RX-R01-BOM.csv",
+      "Populated STEP": "mechanical/J1708-RX-R01-Populated.step",
+      "KiCad ERC": "docs/evidence/J1708-RX-R01-ERC.json",
+      "KiCad DRC, opens and parity": "docs/evidence/J1708-RX-R01-DRC.json",
+      "Native Fusion archive": "mechanical/J1708-RX-R01-Fixture.f3d"
+    },
+    "sources": [
+      {
+        "id": "sae-j1708",
+        "title": "SAE J1708 standard reference",
+        "url": "https://www.sae.org/standards/content/j1708_201609/",
+        "appliesTo": "Vehicle-side physical interface"
+      },
+      {
+        "id": "sn65hvd37",
+        "title": "TI SN65HVD3x full-duplex RS-485 datasheet",
+        "url": "https://www.ti.com/lit/ds/symlink/sn65hvd37.pdf",
+        "appliesTo": "U1 SN65HVD37D, D-package pin table"
+      },
+      {
+        "id": "mack-vecu",
+        "title": "Mack VECU 5.1 body-builder electrical documentation",
+        "url": "https://www.macktrucks.com/media/files/body-builder/2026/mack-section-3-vecu-5-1.pdf",
+        "appliesTo": "Example, require target OEM vehicle drawing"
+      },
+      {
+        "id": "jst-gh-drawing",
+        "title": "JST GH family mating drawing and terminal dimensions",
+        "url": "https://www.jst-mfg.com/product/pdf/eng/eGH.pdf",
+        "appliesTo": "J1 and J2"
+      }
+    ]
+  },
+  {
+    "id": "legacy-j1850",
+    "title": "Light-truck J1850 PWM / VPW receiver",
+    "revision": "J1850-RX-R01",
+    "kind": "Bench PCB",
+    "status": "Routed · CAD checks pass · fixture testing pending",
+    "purpose": "Separates the Ford two-wire PWM receive path from GM Class 2 single-wire VPW.",
+    "capabilities": [
+      "pulse-capture"
+    ],
+    "ports": [
+      {
+        "name": "J1",
+        "role": "Three synthetic receive waveforms, 0–8 V relative to fixture ground",
+        "pins": {
+          "1": "PWM_PLUS_SENSE",
+          "2": "PWM_MINUS_SENSE",
+          "3": "VPW_SENSE",
+          "4": "FIXTURE_GND"
+        }
+      },
+      {
+        "name": "J2",
+        "role": "Bench supply and timestamp recorder",
+        "pins": {
+          "1": "BENCH_5V",
+          "2": "RECORDER_3V3",
+          "3": "FIXTURE_GND",
+          "4": "PWM_PLUS_RX",
+          "5": "PWM_MINUS_RX",
+          "6": "VPW_RX"
+        }
+      }
+    ],
+    "flow": [
+      "Synthetic PWM pair and VPW line",
+      "Three 69 kΩ input dividers",
+      "TLV1704AQPWRQ1 signal thresholds",
+      "Three open-collector outputs at 3.3 V",
+      "External isolated recorder"
+    ],
+    "details": [
+      "The first Ranger evidence is for a U.S. 2006 2WD 2.3 L VIN-D manual. Its service description includes SCP, CAN and ISO 9141 at the diagnostic connector and identifies SCP for tool-to-PCM communication. These details guide the eventual field interface. The R01 PCB is a synthetic-fidelity fixture front end with no vehicle-facing cable specified.",
+      "R1–R6 attenuate each input with a separate 47 kΩ / 22 kΩ divider. U1 uses the same reference for both PWM legs and a separate reference for VPW. R7–R10 set the references. The nominal input-side switch points at a 5.00 V reference rail are 2.466 V for PWM and 3.770 V for VPW. These are fixture values. R11–R13 pull up the three outputs from an external 3.3 V source.",
+      "The two-layer layout uses a contiguous front-side ground fill with through-via transitions for crossing signals. J1 and J2 are on opposite service edges, and the four mounting centers are copied from R06B. The fixture leaves the capture and power isolation boundary external to the board."
+    ],
+    "verification": [
+      "KiCad 10.0.5 ERC, DRC, opens and schematic parity are all zero. The schematic and PCB are in the design folder.",
+      "The populated CAD measures 61.50 × 53.34 × 5.84 mm and contains 21 solids including the PCB. Stacked mating and cable tolerances remain unmeasured.",
+      "Use defined 0–8 V synthetic signals. Measure thresholds, false edges with slow or noisy transitions, pulse distortion, and input loading powered and unpowered. A compliant protected vehicle tap, external isolation, and dual protocol decoding remain open."
+    ],
+    "artifacts": {
+      "Native KiCad and fixture notes": "hardware/expansion/J1850-RX-R01",
+      "Board file": "hardware/expansion/J1850-RX-R01/J1850-RX-R01.kicad_pcb",
+      "Full BOM": "hardware/expansion/J1850-RX-R01/J1850-RX-R01-BOM.csv",
+      "Populated STEP": "mechanical/J1850-RX-R01-Populated.step",
+      "KiCad ERC": "docs/evidence/J1850-RX-R01-ERC.json",
+      "KiCad DRC, opens and parity": "docs/evidence/J1850-RX-R01-DRC.json",
+      "First Ranger and Polaris references": "hardware/expansion/Vehicle-Interfaces.md",
+      "Native Fusion archive": "mechanical/J1850-RX-R01-Fixture.f3d"
+    },
+    "sources": [
+      {
+        "id": "tlv1704-q1",
+        "title": "TI TLV170x-Q1 comparator datasheet",
+        "url": "https://www.ti.com/lit/ds/symlink/tlv1704-q1.pdf",
+        "appliesTo": "U1 TLV1704AQPWRQ1"
+      },
+      {
+        "id": "nxp-mc33390",
+        "title": "NXP MC33390 legacy VPW transceiver datasheet",
+        "url": "https://www.nxp.com/docs/en/data-sheet/MC33390.pdf",
+        "appliesTo": "VPW waveform reference only"
+      },
+      {
+        "id": "ford-ranger",
+        "title": "Ford 2006 Ranger 2WD 2.3L VIN-D service information mirror",
+        "url": "https://charm.li/Ford/2006/Ranger%202WD%20L4-2.3L%20VIN%20D/Repair%20and%20Diagnosis/Powertrain%20Management/Computers%20and%20Control%20Systems/Information%20Bus/Description%20and%20Operation/",
+        "appliesTo": "Vehicle buses and model applicability"
+      },
+      {
+        "id": "jst-gh-drawing",
+        "title": "JST GH family mating drawing and terminal dimensions",
+        "url": "https://www.jst-mfg.com/product/pdf/eng/eGH.pdf",
+        "appliesTo": "J1 and J2"
+      }
+    ]
+  },
+  {
+    "id": "legacy-single-wire",
+    "title": "LIN and K-line receivers",
+    "revision": "Interface",
+    "kind": "Proposed PCB",
+    "status": "Interface drawing · no routed PCB",
+    "purpose": "Provides independent receive-only channels for LIN and ISO 9141/KWP2000 where the vehicle exposes them.",
+    "capabilities": [
+      "serial-capture"
+    ],
+    "ports": [
+      {
+        "name": "LIN",
+        "role": "Dedicated OEM-documented LIN line and field return",
+        "pins": {}
+      },
+      {
+        "name": "K-line",
+        "role": "Separate ISO 9141/14230 line and field return",
+        "pins": {}
+      }
+    ],
+    "flow": [
+      "Documented single-wire circuit",
+      "Protocol-specific high-impedance front end",
+      "Isolated serial capture",
+      "Offline LIN or K-line decoder"
+    ],
+    "details": [
+      "LIN timing, bias and field voltages differ from K-line. Keep separate front ends and connector keys and capture existing traffic without adding a master pull-up or initiation path. Confirm each receiver's input impedance and behavior while unpowered.",
+      "A quiet K-line is common when there is no compatible diagnostic tool making requests. No new master, fast initialization or wake procedure is included in the passive layer."
+    ],
+    "verification": [
+      "Resolve explicit power-off load, default mode behavior, actual line thresholds, fault survival, timestamping and receiver isolation before routing release."
+    ],
+    "artifacts": {},
+    "sources": [
+      {
+        "id": "tlIN",
+        "title": "TI TLIN1021A-Q1 LIN transceiver datasheet",
+        "url": "https://www.ti.com/lit/ds/symlink/tlin1021a-q1.pdf",
+        "appliesTo": "LIN candidate, receive-state behavior pending"
+      },
+      {
+        "id": "l9637",
+        "title": "ST L9637 K-line interface product and datasheet",
+        "url": "https://www.st.com/en/automotive-analog-and-power/l9637.html",
+        "appliesTo": "K-line circuit reference"
+      }
+    ]
+  },
+  {
+    "id": "legacy-can",
+    "title": "SWCAN and fault-tolerant CAN receivers",
+    "revision": "Interface",
+    "kind": "Proposed PCB",
+    "status": "Interface drawing · no routed PCB",
+    "purpose": "Accommodates two legacy CAN physical layers where a high-speed differential CAN channel is unsuitable.",
+    "capabilities": [
+      "can-capture"
+    ],
+    "ports": [
+      {
+        "name": "SWCAN",
+        "role": "OEM-identified single-wire line",
+        "pins": {}
+      },
+      {
+        "name": "FT CAN",
+        "role": "OEM-identified fault-tolerant differential pair",
+        "pins": {}
+      }
+    ],
+    "flow": [
+      "Legacy CAN harness",
+      "Physical-layer-specific receiver",
+      "Isolated timestamped CAN capture",
+      "Offline frame decode"
+    ],
+    "details": [
+      "SWCAN and ISO 11898-3 fault-tolerant low-speed CAN require different PHYs, biasing and keyed cabling. Keep profiles independent and require receive-only hardware across reset for each. A common software CAN decoder does not make the electrical ports interchangeable.",
+      "Candidate devices include the onsemi NCV7356 and NXP TJA1055 family. Confirm exact devices, manufacturer support, timing, manufacturing availability and isolated domain design before PCB release."
+    ],
+    "verification": [
+      "Load, silent mode, physical-layer error modes and wake-state behavior are pending."
+    ],
+    "artifacts": {},
+    "sources": [
+      {
+        "id": "ncv7356",
+        "title": "onsemi NCV7356 single-wire CAN datasheet",
+        "url": "https://www.onsemi.com/pdf/datasheet/ncv7356-d.pdf",
+        "appliesTo": "SWCAN candidate"
+      },
+      {
+        "id": "tja1055",
+        "title": "NXP TJA1055 fault-tolerant transceiver datasheet",
+        "url": "https://www.nxp.com/docs/en/data-sheet/TJA1055.pdf",
+        "appliesTo": "FT CAN candidate"
+      }
+    ]
+  },
+  {
+    "id": "utv",
+    "title": "Polaris UTV field harness",
+    "revision": "Interface",
+    "kind": "Proposed harness",
+    "status": "Interface drawing · exact vehicle identification pending",
+    "purpose": "Reuses an isolated CAN port where a known Polaris diagnostic connector exposes the target bus.",
+    "capabilities": [
+      "harness-reference"
+    ],
+    "ports": [
+      {
+        "name": "Polaris OEM service connector",
+        "role": "Unassigned until exact model and year",
+        "pins": {}
+      },
+      {
+        "name": "Isolated receiver",
+        "role": "Select the verified field channel after OEM pin mapping",
+        "pins": {}
+      }
+    ],
+    "flow": [
+      "Identified Polaris model and year",
+      "OEM connector drawing and keyed adapter",
+      "Isolated receive channel",
+      "Recorded vehicle traffic"
+    ],
+    "details": [
+      "More than one Polaris NorthStar model has cabin A/C. Select the vehicle profile from the model badge and year before laying out or wiring a vehicle-side connector. A passive capture can show existing frames on an exposed bus and does not command cabin HVAC.",
+      "Treat accessible diagnostic traffic, a documented network and confirmed HVAC message decoding as separate evidence items. Store only public reference material and manufactured harness drawings that match the chosen model."
+    ],
+    "verification": [
+      "Exact trim, year, connector manufacturer, mating drawing, compatible bus, which messages can be observed and enclosure strain relief remain open."
+    ],
+    "artifacts": {
+      "Polaris evidence and source links": "hardware/expansion/Vehicle-Interfaces.md"
+    },
+    "sources": [
+      {
+        "id": "polaris-xpedition",
+        "title": "Polaris XPEDITION owner manual",
+        "url": "https://publications.polaris.com/owner/owners-manuals/0000774903.xml?onepage=true",
+        "appliesTo": "XPEDITION reference"
+      },
+      {
+        "id": "polaris-northstar",
+        "title": "Polaris 2026 NorthStar product catalog",
+        "url": "https://cdn1.polaris.com/globalassets/orv/2026/pga/catalog-homepage/02-catalog-pdf/update/my26-xpedition-catalog-web.pdf?v=dce86a5d",
+        "appliesTo": "Model identification reference"
+      },
+      {
+        "id": "polaris-oem-service",
+        "title": "Polaris Digital Wrench II OEM bulletin via NHTSA",
+        "url": "https://static.nhtsa.gov/odi/tsbs/2026/MC-11037095-0001.pdf",
+        "appliesTo": "Vehicle identification and service context"
+      }
+    ]
+  },
+  {
+    "id": "automotive-ethernet",
+    "title": "Automotive Ethernet capture",
+    "revision": "Interface",
+    "kind": "Proposed PCB family",
+    "status": "Interface drawing · no routed PCB",
+    "purpose": "Reserves separate 10BASE-T1S, 100BASE-T1 and 1000BASE-T1 front ends for a documented capture path.",
+    "capabilities": [
+      "ethernet-capture"
+    ],
+    "ports": [
+      {
+        "name": "Target Ethernet MDI",
+        "role": "Physical connector and profile determined by target",
+        "pins": {}
+      },
+      {
+        "name": "Capture host",
+        "role": "Bandwidth appropriate to the selected physical link",
+        "pins": {}
+      }
+    ],
+    "flow": [
+      "Identified T1S / 100BASE-T1 / 1000BASE-T1 segment",
+      "Suitable tap or mirrored port",
+      "Timestamped packet capture",
+      "Host protocol analysis"
+    ],
+    "details": [
+      "10BASE-T1S multidrop and point-to-point 100/1000BASE-T1 need separate PHY, topology and capture designs. Link configuration and capture transport come from the target; the unqualified CAN host header does not establish a suitable high-speed interface.",
+      "When recorded, DoIP, SOME/IP and TSN traffic can be analyzed using the matching host tools. Electrical link lock, mirrored traffic visibility and full-rate delivery are distinct validation tasks."
+    ],
+    "verification": [
+      "Pending exact speed/profile, topology, qualification, capture bandwidth, PHY sleep states, plant drawing and physical fit."
+    ],
+    "artifacts": {},
+    "sources": [
+      {
+        "id": "lan8650",
+        "title": "Microchip LAN8650 10BASE-T1S MAC-PHY and resources",
+        "url": "https://www.microchip.com/en-us/product/LAN8650",
+        "appliesTo": "10BASE-T1S candidate"
+      },
+      {
+        "id": "tja1103",
+        "title": "NXP TJA1103 100BASE-T1 PHY product resources",
+        "url": "https://docs.nxp.com/bundle/TJA1103/page/topics/general_description.html",
+        "appliesTo": "100BASE-T1 candidate"
+      },
+      {
+        "id": "marvell-88q2112",
+        "title": "Marvell 88Q2112 single-pair PHY product brief",
+        "url": "https://www.marvell.com/content/dam/marvell/en/public-collateral/automotive/marvell-automotive-ethernet-phys-88q2112-product-brief-2019-11.pdf",
+        "appliesTo": "1000BASE-T1 reference"
+      },
+      {
+        "id": "ad3300",
+        "title": "Analog Devices AD3300 automotive 10BASE-T1S MAC-PHY",
+        "url": "https://www.analog.com/en/products/AD3300.html",
+        "appliesTo": "10BASE-T1S candidate"
+      },
+      {
+        "id": "lan8650-datasheet",
+        "title": "Microchip LAN8650/1 datasheet",
+        "url": "https://ww1.microchip.com/downloads/aemDocuments/documents/AIS/ProductDocuments/DataSheets/LAN8650-1-Data-Sheet-60001734.pdf",
+        "appliesTo": "10BASE-T1S exact candidate"
+      },
+      {
+        "id": "tja1103-datasheet",
+        "title": "NXP 100BASE-T1 TJA1103 datasheet",
+        "url": "https://www.nxp.com/docs/en/data-sheet/TJA1103.pdf",
+        "appliesTo": "100BASE-T1 candidate"
+      }
+    ]
+  },
+  {
+    "id": "can-xl",
+    "title": "CAN XL capture",
+    "revision": "Interface",
+    "kind": "Proposed PCB",
+    "status": "Interface drawing · no routed PCB",
+    "purpose": "Reserves a physical layer and host path for CAN XL capture when an exact controller and PHY can be qualified.",
+    "capabilities": [
+      "can-capture"
+    ],
+    "ports": [
+      {
+        "name": "CAN XL target port",
+        "role": "Independent qualified physical link",
+        "pins": {}
+      },
+      {
+        "name": "Capture uplink",
+        "role": "Controller and driver dependency",
+        "pins": {}
+      }
+    ],
+    "flow": [
+      "CAN XL segment",
+      "XL-rated controller and PHY",
+      "Host capture interface",
+      "Recorded frame inspection"
+    ],
+    "details": [
+      "Bit timing, CAN SIC XL physical-layer modes, maximum payload and host clocking each need validation. Reuse base mechanical constraints where they fit. Current R06A and CAN34 are CAN FD designs, and their CAN PHYs and host firmware were never verified for XL."
+    ],
+    "verification": [
+      "Exact controller, RX sample logging, PHY interoperability, thermal support, capture throughput and software support are unresolved."
+    ],
+    "artifacts": {},
+    "sources": [
+      {
+        "id": "cia-can-xl",
+        "title": "CAN in Automation CAN XL overview",
+        "url": "https://www.can-cia.org/can-knowledge/can-xl",
+        "appliesTo": "Protocol and PHY requirements"
+      },
+      {
+        "id": "bosch-xs-can",
+        "title": "Bosch CAN XL Protocol Controller reference",
+        "url": "https://www.bosch-semiconductors.com/ip-modules/can-ip-modules/xs-can/",
+        "appliesTo": "Controller IP reference; no part selected"
+      }
+    ]
+  },
+  {
+    "id": "flexray",
+    "title": "FlexRay capture",
+    "revision": "Interface",
+    "kind": "Proposed PCB",
+    "status": "Interface drawing · no routed PCB",
+    "purpose": "Reserves a dedicated isolated receive layer for a documented FlexRay segment.",
+    "capabilities": [
+      "flexray-capture"
+    ],
+    "ports": [
+      {
+        "name": "FlexRay A or B",
+        "role": "Independent target-specific field port",
+        "pins": {}
+      },
+      {
+        "name": "Capture host",
+        "role": "Timing and data link to be qualified",
+        "pins": {}
+      }
+    ],
+    "flow": [
+      "FlexRay A or B",
+      "Dedicated PHY and controller",
+      "Timestamped frame transport",
+      "Offline analyzer"
+    ],
+    "details": [
+      "Separate FlexRay channels and existing termination topology remain explicit in the harness. A PHY candidate must match the identified network and remain silent through startup and resets. Select controller availability and decoder compatibility before committing a PCB."
+    ],
+    "verification": [
+      "Target topology, qualified parts, timing acceptance and software capture remain pending."
+    ],
+    "artifacts": {},
+    "sources": [
+      {
+        "id": "tja1081b",
+        "title": "NXP TJA1081B FlexRay transceiver datasheet",
+        "url": "https://www.nxp.com/docs/en/data-sheet/TJA1081B.pdf",
+        "appliesTo": "Candidate reference"
+      },
+      {
+        "id": "tja1081b-mirror",
+        "title": "NXP TJA1081B manufacturer datasheet hosted by Mouser",
+        "url": "https://www.mouser.com/datasheet/2/302/TJA1081B-1391767.pdf",
+        "appliesTo": "FlexRay PHY candidate reference"
+      },
+      {
+        "id": "tja1081b-block",
+        "title": "NXP TJA1081B schematic block drawing",
+        "url": "https://www.nxp.com/assets/block-diagram/en/TJA1081B.pdf",
+        "appliesTo": "FlexRay PHY architecture"
+      }
+    ]
+  },
+  {
+    "id": "most",
+    "title": "MOST media bus capture",
+    "revision": "Interface",
+    "kind": "Proposed PCB or external interface",
+    "status": "Interface drawing · target medium pending",
+    "purpose": "Reserves a separate automotive media capture option if a concrete optical or electrical MOST variant is identified.",
+    "capabilities": [
+      "media-capture"
+    ],
+    "ports": [
+      {
+        "name": "Target MOST port",
+        "role": "Optical or electrical variant identified first",
+        "pins": {}
+      },
+      {
+        "name": "Capture host",
+        "role": "Qualified dedicated interface",
+        "pins": {}
+      }
+    ],
+    "flow": [
+      "Identified MOST ring",
+      "Appropriate medium and certified capture point",
+      "Dedicated timing adapter",
+      "Offline record handling"
+    ],
+    "details": [
+      "Determine medium, ring rate and topology before selecting an interface. A receive-only observation plan must preserve ring continuity. Copper CAN hardware cannot be used as a media substitute."
+    ],
+    "verification": [
+      "Manufacturer drawings, ring tap, component availability, keepout and decoder support remain unresolved."
+    ],
+    "artifacts": {},
+    "sources": [
+      {
+        "id": "microchip-most",
+        "title": "Microchip MOST technology and tooling references",
+        "url": "https://www.microchip.com/en-us/solutions/automotive-and-transportation/automotive-infotainment/most-technology",
+        "appliesTo": "Technology and manufacturer product families"
+      },
+      {
+        "id": "os81118-brochure",
+        "title": "Microchip OS81118 application brochure",
+        "url": "https://ww1.microchip.com/downloads/aemDocuments/documents/OTH/ProductDocuments/Brochures/00001935B.pdf",
+        "appliesTo": "MOST150 candidate reference, medium and qualifier TBD"
+      }
+    ]
+  },
+  {
+    "id": "sensors",
+    "title": "Auxiliary sensors and RF reception",
+    "revision": "Interface",
+    "kind": "Proposed add-ons",
+    "status": "Interface drawing · sensor selection pending",
+    "purpose": "Reserves add-ons for independent sensor inputs, TPMS reception, GNSS/IMU and capture storage when the UNO Q alone cannot provide them.",
+    "capabilities": [
+      "sensor-recording"
+    ],
+    "ports": [
+      {
+        "name": "Sensor inlet",
+        "role": "Per-sensor shrouded connector or receive antenna",
+        "pins": {}
+      },
+      {
+        "name": "Host",
+        "role": "Recorded data interface, profile TBD",
+        "pins": {}
+      }
+    ],
+    "flow": [
+      "Optional sensor or receive antenna",
+      "Dedicated low-voltage interface",
+      "Timestamp alignment with CAN",
+      "Host correlation and storage"
+    ],
+    "details": [
+      "Keep onboard GNSS, IMU, TPMS radio receiving, 0–5 V analog inputs and dedicated sensors as distinct profiles. A radio front end for TPMS requires a chosen market and band. Any future powered sensor input requires its own ground reference and protection definition.",
+      "Use the UNO Q for storage, compute and communications where adequate. Correlate all logs against the same timebase and record calibration provenance separately for each profile."
+    ],
+    "verification": [
+      "Select a first sensor, accuracy, expected range and timestamp target before naming a circuit, footprint or mating height."
+    ],
+    "artifacts": {},
+    "sources": [
+      {
+        "id": "uno-q",
+        "title": "Arduino official UNO Q hardware documentation",
+        "url": "https://docs.arduino.cc/hardware/uno-q/",
+        "appliesTo": "Host reference"
+      }
+    ]
+  }
+]

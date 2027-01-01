@@ -1,0 +1,27 @@
+{
+  "id": "automotive-ethernet",
+  "title": "Automotive Ethernet capture",
+  "revision": "Interface",
+  "kind": "Proposed PCB family",
+  "status": "Interface drawing · no routed PCB",
+  "purpose": "Reserves separate 10BASE-T1S, 100BASE-T1 and 1000BASE-T1 front ends for a documented capture path.",
+  "capabilities": [
+    "ethernet-capture"
+  ],
+  "ports": [
+    {
+      "name": "Target Ethernet MDI",
+      "role": "Physical connector and profile determined by target",
+      "pins": {}
+    },
+    {
+      "name": "Capture host",
+      "role": "Bandwidth appropriate to the selected physical link",
+      "pins": {}
+    }
+  ],
+  "artifacts": {},
+  "limitations": [
+    "Pending exact speed/profile, topology, qualification, capture bandwidth, PHY sleep states, plant drawing and physical fit."
+  ]
+}

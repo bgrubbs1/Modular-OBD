@@ -1,0 +1,14 @@
+{
+  "mcpServers": {
+    "modular-obd-legacy-can": {
+      "type": "stdio",
+      "command": "python",
+      "args": [
+        "-B",
+        "-u",
+        "server/module_mcp.py"
+      ],
+      "cwd": "."
+    }
+  }
+}

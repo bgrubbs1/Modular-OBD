@@ -1,0 +1,27 @@
+{
+  "id": "truck-power",
+  "title": "Protected 12/24 V power layer",
+  "revision": "Interface",
+  "kind": "Proposed PCB",
+  "status": "Interface drawing · no routed PCB",
+  "purpose": "A separate dedicated power layer for an independently specified vehicle or bench supply, feeding regulated 5 V to AUX5.",
+  "capabilities": [
+    "power-reference"
+  ],
+  "ports": [
+    {
+      "name": "Protected input",
+      "role": "Future keyed power-only inlet, rating TBD",
+      "pins": {}
+    },
+    {
+      "name": "Regulated output",
+      "role": "AUX5 5 V input after electrical qualification",
+      "pins": {}
+    }
+  ],
+  "artifacts": {},
+  "limitations": [
+    "Board thickness, standoff length, converter part choice and conformance remain open. Require loaded thermal, transient, reverse polarity, short and brownout testing."
+  ]
+}

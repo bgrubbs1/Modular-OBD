@@ -1,0 +1,11 @@
+{
+  "https://docs.arduino.cc/hardware/uno-q/": {
+    "status": "cached product page",
+    "content_type": "text/html",
+    "kind": "html",
+    "source": "https://docs.arduino.cc/hardware/uno-q/",
+    "bytes": 467850,
+    "sha256": "e4098af5593766954f2c606b2a2a46ef0ae3104b2cb561c9e616d537d347b232",
+    "file": "cache/uno-q.html"
+  }
+}

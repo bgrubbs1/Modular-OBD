@@ -1,0 +1,73 @@
+{
+  "id": "r06a",
+  "title": "M0 USB CAN base",
+  "revision": "R06A",
+  "kind": "PCB",
+  "status": "CAD verified · bench pending",
+  "purpose": "The base board captures two isolated CAN channels to a computer over its own USB-C port. The optional UNO Q is a second host for decoded or recorded data.",
+  "capabilities": [
+    "can-capture",
+    "usb-capture"
+  ],
+  "ports": [
+    {
+      "name": "J2 USB-C",
+      "role": "Computer USB data and base supply",
+      "pins": {}
+    },
+    {
+      "name": "J1 J1962",
+      "role": "CAN1 vehicle-side connector, host powered from USB",
+      "pins": {
+        "5": "CAN1 isolated return",
+        "6": "OBD_CAN_H",
+        "14": "OBD_CAN_L",
+        "16": "NC"
+      }
+    },
+    {
+      "name": "J7",
+      "role": "CAN2 isolated three-contact field connector",
+      "pins": {
+        "1": "CAN2_H",
+        "2": "CAN2_L",
+        "3": "CAN2 isolated return"
+      }
+    },
+    {
+      "name": "J8",
+      "role": "Optional expansion host port · DNP in PCBWay quote",
+      "pins": {
+        "1": "SCK",
+        "2": "MISO",
+        "3": "MOSI",
+        "4": "CAN3 CS_N",
+        "5": "CAN4 CS_N",
+        "6": "CAN3 IRQ_N",
+        "7": "CAN4 IRQ_N",
+        "8": "HOST_GND"
+      }
+    },
+    {
+      "name": "J9",
+      "role": "DF40 M0-to-R06B log and reference link",
+      "pins": {
+        "1": "M0_LOG_TX",
+        "2": "HOST_GND",
+        "3": "+3V3_HOST",
+        "4": "HOST_GND"
+      }
+    }
+  ],
+  "artifacts": {
+    "KiCad and net design": "hardware/R06A",
+    "Board file": "hardware/R06A/M0-R06A-USB-CAN.kicad_pcb",
+    "Full BOM": "hardware/R06A/R06A-BOM.csv",
+    "PCBWay quote files": "manufacturing/R06A",
+    "Model": "mechanical/R06A-Native-Geometry.step",
+    "Verification": "docs/verification.md"
+  },
+  "limitations": [
+    "PCB size 80.00 × 53.34 × 1.60 mm, four copper layers. Electrical checks passed on the exact R06A artwork. USB enumeration, two-channel captures, silence across reset, and populated mating require a prototype."
+  ]
+}

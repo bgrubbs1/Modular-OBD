@@ -1,0 +1,27 @@
+{
+  "id": "sensors",
+  "title": "Auxiliary sensors and RF reception",
+  "revision": "Interface",
+  "kind": "Proposed add-ons",
+  "status": "Interface drawing · sensor selection pending",
+  "purpose": "Reserves add-ons for independent sensor inputs, TPMS reception, GNSS/IMU and capture storage when the UNO Q alone cannot provide them.",
+  "capabilities": [
+    "sensor-recording"
+  ],
+  "ports": [
+    {
+      "name": "Sensor inlet",
+      "role": "Per-sensor shrouded connector or receive antenna",
+      "pins": {}
+    },
+    {
+      "name": "Host",
+      "role": "Recorded data interface, profile TBD",
+      "pins": {}
+    }
+  ],
+  "artifacts": {},
+  "limitations": [
+    "Select a first sensor, accuracy, expected range and timestamp target before naming a circuit, footprint or mating height."
+  ]
+}
