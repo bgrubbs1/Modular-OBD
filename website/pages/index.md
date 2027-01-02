@@ -9,7 +9,7 @@
 <div class="obd-hero" markdown="1">
 <div class="obd-intro" markdown="1">
 
-**GrubBUS is a stackable, listen-only vehicle-network capture prototype.** The M0 Base Block is designed to record up to two isolated Classical CAN or CAN FD channels over USB-C. Use the offline sample to inspect frames and compare logs in CANExplorer. **Live-vehicle testing is pending.**
+**GrubBUS is an open-source, stackable, listen-only vehicle-network capture prototype.** The M0 Base Block is designed to record up to two isolated Classical CAN or CAN FD channels over USB-C. Use the offline sample to inspect frames and compare logs in CANExplorer. **Live-vehicle testing is pending.**
 
 [Try a sample capture](modules/logic.md#run-the-offline-example){ .md-button .md-button--primary }
 [See the milestones](#milestone-ladder){ .md-button }
@@ -83,9 +83,11 @@ A **power pancake** is an optional thin board that provides a separate power fee
 
 Two power pancakes are reserved on the roadmap. The **18 V** option is for an add-on that requires that supply. The [**24 V truck** option](modules/boards/truck-power.md) would accept a truck feed through a protected input and supply regulated power downstream. Both are future options. [Power flow and bench checks](modules/logic.md#power-flow)
 
-## Current build
+## Open source and PCBWay { #current-build }
 
-The PCBWay quote covers **one M0 Base Block**, with five copies of each of its two PCB designs and one assembled pair. [Manufacturing package](hardware/manufacturing.md) · [Capture software](software/index.md)
+The native KiCad designs, Gerbers, BOMs, placement files, and firmware are available on GitHub. [GrubBUS source](https://github.com/bgrubbs1/Modular-OBD) · [Open-source licenses](hardware/licenses.md) · [Capture software](software/index.md)
+
+The documented PCBWay quote covers **one M0 Base Block**, with five copies of each of its two PCB designs and one assembled pair. Start with the board files and settings in the manufacturing package. [Manufacturing package](hardware/manufacturing.md) · [PCBWay prototype quote](https://www.pcbway.com/orderonline.aspx)
 
 ## Project credits
 

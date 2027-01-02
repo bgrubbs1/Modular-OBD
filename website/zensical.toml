@@ -19,6 +19,7 @@ nav = [
     { "Bills of materials" = "hardware/boms.md" },
     { "Assembly" = "hardware/assembly.md" },
     { "Manufacturing" = "hardware/manufacturing.md" },
+    { "Open-source licenses" = "hardware/licenses.md" },
   ] },
   { "Verification" = [
     { "KiCad results" = "verification/kicad.md" },

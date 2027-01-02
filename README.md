@@ -2,7 +2,7 @@
 
 <img src="media/grubbus-mark.png" width="96" height="96" align="right" alt="GrubBUS badge combining an OBD plug and stacked circuit boards">
 
-GrubBUS is a stackable, listen-only vehicle-network capture prototype. The two-board M0 Base Block is designed to record up to two isolated Classical CAN or CAN FD channels over USB-C. The optional Arduino UNO Q is the planned headless logging host. **Live-vehicle testing is pending.**
+GrubBUS is an open-source, stackable, listen-only vehicle-network capture prototype. The two-board M0 Base Block is designed to record up to two isolated Classical CAN or CAN FD channels over USB-C. The optional Arduino UNO Q is the planned headless logging host. **Live-vehicle testing is pending.**
 
 ## Verified now
 
@@ -51,7 +51,9 @@ The modeled PCB face gap between R06A and R06B is **3.60 mm**. Including the J19
 | [R06A KiCad](hardware/R06A) | [R06A BOM](hardware/R06A/R06A-BOM.csv) | [R06A factory BOM](manufacturing/R06A/R06A-Factory-BOM.csv) |
 | [R06B KiCad](hardware/R06B) | [R06B BOM](hardware/R06B/R06B-BOM.csv) | [R06B factory BOM](manufacturing/R06B/R06B-Factory-BOM.csv) |
 
-[PCBWay options, exact Gerbers, and placement files](manufacturing/README.md) · [Assembly notes](docs/assembly.md) · [SHA-256 manifest](SHA256SUMS.txt)
+The original hardware is released under CERN-OHL-P-2.0. The original firmware and capture tools use MIT. [Open-source licenses](LICENSE.md)
+
+Use the GrubBUS manufacturing package for the exact Gerbers, drill files, BOMs, placement files, and PCBWay settings for the M0 base. [Manufacturing package](manufacturing/README.md) · [PCBWay prototype quote](https://www.pcbway.com/orderonline.aspx) · [Assembly notes](docs/assembly.md) · [SHA-256 manifest](SHA256SUMS.txt)
 
 ## How the blocks stack
 

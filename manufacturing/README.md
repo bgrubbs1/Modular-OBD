@@ -2,6 +2,8 @@
 
 The quote covers the R06A carrier and R06B stacking companion. Fabricate **five of each** and assemble **one of each from that lot**. The lot yields one assembled pair and four spare bare pairs. PCBWay sources and installs every component in the factory BOM. The owner installs the Nuvoton M463SGCAE MCU in LQFP-64 at R06A U1 after delivery. R06A J8 remains unpopulated in the base build.
 
+Use the [PCBWay prototype quote form](https://www.pcbway.com/orderonline.aspx) with this package and the settings below.
+
 ## Selected options
 
 | Setting | R06A carrier | R06B stacking companion |

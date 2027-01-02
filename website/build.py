@@ -203,6 +203,7 @@ def assemble_source(staging, revision, release):
         "mechanical/README.md": "hardware/cad.md",
         "docs/assembly.md": "hardware/assembly.md",
         "manufacturing/README.md": "hardware/manufacturing.md",
+        "LICENSE.md": "hardware/licenses.md",
         f"{evidence_path}/README.md": "verification/kicad.md",
         "docs/verification.md": "verification/base.md",
         "docs/four-channel-bench.md": "verification/bench.md",
