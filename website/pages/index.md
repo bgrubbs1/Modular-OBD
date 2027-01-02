@@ -1,6 +1,6 @@
 <div class="obd-title" markdown="1">
 
-![](media/grubbus-mark.png){ .obd-mark width=96 height=96 }
+![](media/grubbus-logo.jpg){ .obd-mark width=240 height=135 }
 
 # GrubBUS
 
@@ -86,6 +86,8 @@ Two power pancakes are reserved on the roadmap. The **18 V** option is for an ad
 ## Open source and PCBWay { #current-build }
 
 The native KiCad designs, Gerbers, BOMs, placement files, and firmware are available on GitHub. [GrubBUS source](https://github.com/bgrubbs1/Modular-OBD) · [Open-source licenses](hardware/licenses.md) · [Capture software](software/index.md)
+
+Suggestions, new modules, and remixes are welcome. [Suggest an addition](https://github.com/bgrubbs1/Modular-OBD/issues) · [Fork to make your own version](https://github.com/bgrubbs1/Modular-OBD/fork) · [Contribute a change](https://github.com/bgrubbs1/Modular-OBD/pulls)
 
 The documented PCBWay quote covers **one M0 Base Block**, with five copies of each of its two PCB designs and one assembled pair. Start with the board files and settings in the manufacturing package. [Manufacturing package](hardware/manufacturing.md) · [PCBWay prototype quote](https://www.pcbway.com/orderonline.aspx)
 

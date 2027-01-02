@@ -28,6 +28,7 @@
 
 .md-typeset .obd-title {
   display: flex;
+  flex-wrap: wrap;
   align-items: center;
   gap: 0.85rem;
   margin-bottom: 1.25rem;
@@ -39,8 +40,9 @@
 
 .md-typeset .obd-mark {
   display: block;
-  width: clamp(3.5rem, 8vw, 4.8rem);
+  width: clamp(8rem, 28vw, 12rem);
   height: auto;
+  border-radius: 0.4rem;
 }
 
 .md-typeset .obd-hero {

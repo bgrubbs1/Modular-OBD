@@ -1,8 +1,12 @@
 # GrubBUS
 
-<img src="media/grubbus-mark.png" width="96" height="96" align="right" alt="GrubBUS badge combining an OBD plug and stacked circuit boards">
+<p align="center">
+  <img src="media/grubbus-logo.jpg" width="384" height="216" alt="GrubBUS logo with a goggled grub holding a wrench and a USB plug">
+</p>
 
 GrubBUS is an open-source, stackable, listen-only vehicle-network capture prototype. The two-board M0 Base Block is designed to record up to two isolated Classical CAN or CAN FD channels over USB-C. The optional Arduino UNO Q is the planned headless logging host. **Live-vehicle testing is pending.**
+
+Suggestions, new modules, and remixes are welcome. [Suggest an addition](https://github.com/bgrubbs1/Modular-OBD/issues) · [Fork to make your own version](https://github.com/bgrubbs1/Modular-OBD/fork) · [Contribute a change](https://github.com/bgrubbs1/Modular-OBD/pulls)
 
 ## Verified now
 

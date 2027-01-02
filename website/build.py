@@ -215,7 +215,7 @@ def assemble_source(staging, revision, release):
         pages[f"modules/{slug}/drawings/interface.md"] = f"modules/interfaces/{slug}.md"
 
     assets = {f"media/{name}": f"media/{name}" for name in CAD_RENDERS.values()}
-    assets["media/grubbus-mark.png"] = "media/grubbus-mark.png"
+    assets["media/grubbus-logo.jpg"] = "media/grubbus-logo.jpg"
     assets["docs/fixtures/modular-obd-example.log"] = "files/examples/modular-obd-example.log"
     assets.update({path: f"files/bom/{Path(path).name}" for path in BOM_SOURCES.values()})
     assets.update({
