@@ -10,7 +10,7 @@ extra_css = ["stylesheets/modular.css"]
 nav = [
   { "Home" = "index.md" },
   { "Modules" = [
-    { "Catalogue" = "modules/index.md" },
+    { "Drawing gallery" = "modules/index.md" },
     { "Choose a module" = "modules/choose.md" },
   ] },
   { "Hardware" = [

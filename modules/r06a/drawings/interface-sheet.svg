@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="875" viewBox="0 0 1200 875" role="img" aria-labelledby="title description">
+<title id="title">M0 USB CAN base · Interface drawing</title>
+<desc id="description">The base board captures two isolated CAN channels to a computer over its own USB-C port. The optional UNO Q is a second host for decoded or recorded data.</desc>
+<style>
+text { fill: #22413c; font-family: "Segoe UI", Arial, sans-serif; font-size: 19px; }
+.title { font-size: 34px; font-weight: 700; }
+.subtitle { font-size: 19px; fill: #375b53; }
+.section { font-size: 23px; font-weight: 700; }
+.label { font-size: 18px; font-weight: 650; }
+.note { font-size: 16px; fill: #42645c; }
+.contact { font-size: 16px; font-family: Consolas, monospace; fill: #17534b; }
+.dimension { font-size: 19px; font-weight: 650; fill: #17534b; }
+.line { fill: none; stroke: #477269; stroke-width: 2; }
+.signal { fill: none; stroke: #1d6a5a; stroke-width: 3; marker-end: url(#arrow); }
+.dimline { fill: none; stroke: #477269; stroke-width: 1.5; marker-start: url(#arrow); marker-end: url(#arrow); }
+.card { fill: #f0f7f4; stroke: #bbd0c8; stroke-width: 2; }
+</style>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 Z" fill="#477269"/></marker></defs>
+<rect width="1200" height="875" fill="#fff"/>
+<rect width="1200" height="8" fill="#1d6a5a"/>
+<text x="42" y="57" text-anchor="start" class="title"><tspan x="42" dy="0">M0 USB CAN base</tspan></text>
+<text x="42" y="88" text-anchor="start" class="subtitle"><tspan x="42" dy="0">Interface drawing · R06A · CAD verified · bench pending</tspan></text>
+<path d="M42 109 L1158 109" class="line"/>
+<text x="42" y="148" text-anchor="start" class="section"><tspan x="42" dy="0">Functional path</tspan></text>
+<rect x="42.0" y="164" width="198.4" height="105" rx="9" class="card"/>
+<text x="141.2" y="211" text-anchor="middle" class="label"><tspan x="141.2" dy="0">Two isolated CAN</tspan><tspan x="141.2" dy="20">buses</tspan></text>
+<path d="M244.4 216 L265.4 216" class="signal"/>
+<rect x="271.4" y="164" width="198.4" height="105" rx="9" class="card"/>
+<text x="370.59999999999997" y="221" text-anchor="middle" class="label"><tspan x="370.59999999999997" dy="0">ADM3055E devices</tspan></text>
+<path d="M473.79999999999995 216 L494.79999999999995 216" class="signal"/>
+<rect x="500.8" y="164" width="198.4" height="105" rx="9" class="card"/>
+<text x="600.0" y="211" text-anchor="middle" class="label"><tspan x="600.0" dy="0">M463SGCAE</tspan><tspan x="600.0" dy="20">controllers</tspan></text>
+<path d="M703.2 216 L724.2 216" class="signal"/>
+<rect x="730.2" y="164" width="198.4" height="105" rx="9" class="card"/>
+<text x="829.4000000000001" y="221" text-anchor="middle" class="label"><tspan x="829.4000000000001" dy="0">R06A USB-C</tspan></text>
+<path d="M932.6 216 L953.6 216" class="signal"/>
+<rect x="959.6" y="164" width="198.4" height="105" rx="9" class="card"/>
+<text x="1058.8" y="211" text-anchor="middle" class="label"><tspan x="1058.8" dy="0">Computer</tspan><tspan x="1058.8" dy="20">recording</tspan></text>
+<text x="42" y="298" text-anchor="start" class="section"><tspan x="42" dy="0">External interfaces</tspan></text>
+<rect x="42" y="314" width="548" height="128" rx="9" class="card"/>
+<text x="59" y="343" text-anchor="start" class="label"><tspan x="59" dy="0">J2 USB-C</tspan></text>
+<text x="59" y="370" text-anchor="start" class=""><tspan x="59" dy="0">Computer USB data and base supply</tspan></text>
+<rect x="609" y="314" width="548" height="128" rx="9" class="card"/>
+<text x="626" y="343" text-anchor="start" class="label"><tspan x="626" dy="0">J1 J1962</tspan></text>
+<text x="626" y="370" text-anchor="start" class=""><tspan x="626" dy="0">CAN1 vehicle-side connector, host powered from USB</tspan></text>
+<text x="626" y="398" text-anchor="start" class="contact"><tspan x="626" dy="0">5 CAN1 isolated return  ·  6 OBD_CAN_H  ·  14</tspan><tspan x="626" dy="19">OBD_CAN_L  ·  16 NC</tspan></text>
+<rect x="42" y="455" width="548" height="147" rx="9" class="card"/>
+<text x="59" y="484" text-anchor="start" class="label"><tspan x="59" dy="0">J7</tspan></text>
+<text x="59" y="511" text-anchor="start" class=""><tspan x="59" dy="0">CAN2 isolated three-contact field connector</tspan></text>
+<text x="59" y="539" text-anchor="start" class="contact"><tspan x="59" dy="0">1 CAN2_H  ·  2 CAN2_L  ·  3 CAN2 isolated return</tspan></text>
+<rect x="609" y="455" width="548" height="147" rx="9" class="card"/>
+<text x="626" y="484" text-anchor="start" class="label"><tspan x="626" dy="0">J8</tspan></text>
+<text x="626" y="511" text-anchor="start" class=""><tspan x="626" dy="0">Optional expansion host port · DNP in PCBWay quote</tspan></text>
+<text x="626" y="539" text-anchor="start" class="contact"><tspan x="626" dy="0">1 SCK  ·  2 MISO  ·  3 MOSI  ·  4 CAN3 CS_N  ·  5</tspan><tspan x="626" dy="19">CAN4 CS_N  ·  6 CAN3 IRQ_N  ·  7 CAN4 IRQ_N  ·  8</tspan><tspan x="626" dy="19">HOST_GND</tspan></text>
+<rect x="42" y="615" width="548" height="128" rx="9" class="card"/>
+<text x="59" y="644" text-anchor="start" class="label"><tspan x="59" dy="0">J9</tspan></text>
+<text x="59" y="671" text-anchor="start" class=""><tspan x="59" dy="0">DF40 M0-to-R06B log and reference link</tspan></text>
+<text x="59" y="699" text-anchor="start" class="contact"><tspan x="59" dy="0">1 M0_LOG_TX  ·  2 HOST_GND  ·  3 +3V3_HOST  ·  4</tspan><tspan x="59" dy="19">HOST_GND</tspan></text>
+<text x="42" y="779" text-anchor="start" class="section"><tspan x="42" dy="0">Qualification status</tspan></text>
+<text x="42" y="810" text-anchor="start" class="note"><tspan x="42" dy="0">PCB size 80.00 × 53.34 × 1.60 mm, four copper layers. Electrical checks passed on the exact R06A artwork. USB</tspan><tspan x="42" dy="21">enumeration, two-channel captures, silence across reset, and populated mating require a prototype.</tspan></text>
+</svg>

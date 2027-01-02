@@ -5,6 +5,7 @@ Usage: python website/build.py --output modular-obd-pages-preview
 
 import argparse
 import csv
+from hashlib import sha256
 import json
 from pathlib import Path
 import posixpath
@@ -91,6 +92,98 @@ def rewrite_links(markdown, source, destination, destinations, revision):
     return MARKDOWN_LINK.sub(replace, markdown)
 
 
+def module_catalogue(modules, revision):
+    groups = {
+        "M0 base boards": [],
+        "Routed expansions": [],
+        "Vehicle harnesses": [],
+        "Planned interfaces": [],
+    }
+    for module in modules:
+        slug = module["id"]
+        if slug in {"r06a", "r06b"}:
+            group = "M0 base boards"
+        elif module["artifacts"].get("Board file"):
+            group = "Routed expansions"
+        elif "harness" in module["kind"].lower():
+            group = "Vehicle harnesses"
+        else:
+            group = "Planned interfaces"
+        groups[group].append(module)
+
+    lines = [
+        "# Module drawings",
+        "",
+        "Browse placement drawings, schematics, copper plots, harness drawings, and interface sheets by module.",
+        "",
+        f"[Choose a configuration](choose.md) · [GitHub files and branches]({REPOSITORY}/tree/{revision}/modules)",
+        "",
+    ]
+    for group, entries in groups.items():
+        if not entries:
+            continue
+        lines.extend([f"## {group}", "", '<div class="module-gallery" markdown="1">', ""])
+        for module in entries:
+            slug = module["id"]
+            title = module["title"]
+            drawing = "pcb-placement.svg" if module["artifacts"].get("Board file") else "interface-sheet.svg"
+            image = f"../files/modules/{slug}/{drawing}"
+            lines.extend([
+                '<div class="module-tile" markdown="1">',
+                "",
+                f"[![{title} drawing]({image}){{ loading=lazy }}]({image})",
+                "",
+                f"[**{title}**](boards/{slug}.md)",
+                "",
+                f'{module["revision"]} · {module["status"]}',
+                "",
+                "</div>",
+                "",
+            ])
+        lines.extend(["</div>", ""])
+    return "\n".join(lines)
+
+
+def module_drawing_section(module, names):
+    slug = module["id"]
+    title = module["title"]
+    relative = f"../../files/modules/{slug}"
+    lines = ["## Drawings", ""]
+    if "pcb-placement.svg" in names:
+        placement = f"{relative}/pcb-placement.svg"
+        lines.extend([
+            f"[![Dimensioned front and back placement for {title}]({placement}){{ .module-plate }}]({placement})",
+            "",
+            f"[Full-size placement SVG]({placement}) · [Schematic PDF]({relative}/schematic.pdf) · "
+            f"[Routed-net CSV]({relative}/routed-nets.csv)",
+            "",
+            "### PCB copper",
+            "",
+        ])
+        copper_links = {
+            "copper-f-cu.svg": "Front",
+            "copper-in1-cu.svg": "Inner 1",
+            "copper-in2-cu.svg": "Inner 2",
+            "copper-b-cu.svg": "Back",
+        }
+        lines.extend([
+            " · ".join(f"[{label}]({relative}/{name})" for name, label in copper_links.items() if name in names),
+            "",
+            "### Interface sheet",
+            "",
+        ])
+    interface = f"{relative}/interface-sheet.svg"
+    lines.extend([
+        f"[![Interface and connector drawing for {title}]({interface}){{ .module-plate }}]({interface})",
+        "",
+        f"[Full-size interface SVG]({interface}) · [Port details and checks](../interfaces/{slug}.md)",
+        "",
+    ])
+    if wire_schedule := module["artifacts"].get("Wire schedule"):
+        lines.extend([f"[Download wire schedule CSV]({relative}/{Path(wire_schedule).name})", ""])
+    return "\n".join(lines)
+
+
 def assemble_source(staging, revision, release):
     receipts = sorted(
         directory for directory in (ROOT / "docs/evidence").glob("kicad-recheck-*")
@@ -108,8 +201,11 @@ def assemble_source(staging, revision, release):
         "docs/verification.md": "verification/base.md",
         "docs/four-channel-bench.md": "verification/bench.md",
     }
-    for module in sorted((ROOT / "modules").glob("*/README.md")):
-        pages[module.relative_to(ROOT).as_posix()] = f"modules/boards/{module.parent.name}.md"
+    modules = json.loads((ROOT / "tools/module_specs.json").read_text(encoding="utf-8"))
+    by_id = {module["id"]: module for module in modules}
+    for slug in by_id:
+        pages[f"modules/{slug}/README.md"] = f"modules/boards/{slug}.md"
+        pages[f"modules/{slug}/drawings/interface.md"] = f"modules/interfaces/{slug}.md"
 
     assets = {f"media/{name}": f"media/{name}" for name in CAD_RENDERS.values()}
     assets.update({path: f"files/bom/{Path(path).name}" for path in BOM_SOURCES.values()})
@@ -117,6 +213,23 @@ def assemble_source(staging, revision, release):
         item.relative_to(ROOT).as_posix(): f"files/kicad/{item.name}"
         for item in evidence.glob("*.json")
     })
+    drawing_assets = {}
+    for slug, module in by_id.items():
+        directory = ROOT / "modules" / slug / "drawings"
+        names = {"interface-sheet.svg"}
+        if board := module["artifacts"].get("Board file"):
+            placement = directory / "pcb-placement.svg"
+            board_hash = sha256((ROOT / board).read_bytes()).hexdigest()
+            if not placement.is_file() or board_hash not in placement.read_text(encoding="utf-8"):
+                raise ValueError(f"{slug} placement needs to be regenerated from its current PCB")
+            names.update({"pcb-placement.svg", "schematic.pdf", "routed-nets.csv", "copper-f-cu.svg", "copper-b-cu.svg"})
+            names.update(item.name for item in directory.glob("copper-in*-cu.svg"))
+        drawing_assets[slug] = names
+        assets.update({
+            f"modules/{slug}/drawings/{name}": f"files/modules/{slug}/{name}" for name in names
+        })
+        if source := module["artifacts"].get("Wire schedule"):
+            assets[source] = f"files/modules/{slug}/{Path(source).name}"
     destinations = pages | assets
 
     for source, destination in assets.items():
@@ -127,7 +240,14 @@ def assemble_source(staging, revision, release):
     for source, destination in pages.items():
         original = (ROOT / source).read_text(encoding="utf-8")
         content = rewrite_links(original, source, destination, destinations, revision)
-        if destination == "hardware/cad.md":
+        if destination == "modules/index.md":
+            content = module_catalogue(modules, revision)
+        elif destination.startswith("modules/boards/"):
+            slug = Path(destination).stem
+            introduction, separator, details = content.partition("## Circuit and routing\n")
+            section = module_drawing_section(by_id[slug], drawing_assets[slug])
+            content = introduction.rstrip() + "\n\n" + section + "\n" + separator + details
+        elif destination == "hardware/cad.md":
             cards = "\n</div>\n<div markdown=\"1\">\n\n".join(
                 f'[![{label}](../media/{name}){{ loading=lazy }}](../media/{name})\n\n{label}'
                 for label, name in CAD_RENDERS.items()

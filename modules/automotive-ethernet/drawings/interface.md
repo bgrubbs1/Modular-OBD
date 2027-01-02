@@ -2,6 +2,8 @@
 
 Revision **Interface**. Status **Interface drawing · no routed PCB**.
 
+[![Module interface drawing](interface-sheet.svg)](interface-sheet.svg)
+
 ```mermaid
 flowchart LR
     N0["Identified T1S / 100BASE-T1 / 1000BASE-T1 segment"]

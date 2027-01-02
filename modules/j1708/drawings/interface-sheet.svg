@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="575" viewBox="0 0 1200 575" role="img" aria-labelledby="title description">
+<title id="title">J1708 / J1587 receiver · Interface drawing</title>
+<desc id="description">Captures legacy heavy-truck J1708 serial traffic through a dedicated, low-loading receive-only path.</desc>
+<style>
+text { fill: #22413c; font-family: "Segoe UI", Arial, sans-serif; font-size: 19px; }
+.title { font-size: 34px; font-weight: 700; }
+.subtitle { font-size: 19px; fill: #375b53; }
+.section { font-size: 23px; font-weight: 700; }
+.label { font-size: 18px; font-weight: 650; }
+.note { font-size: 16px; fill: #42645c; }
+.contact { font-size: 16px; font-family: Consolas, monospace; fill: #17534b; }
+.dimension { font-size: 19px; font-weight: 650; fill: #17534b; }
+.line { fill: none; stroke: #477269; stroke-width: 2; }
+.signal { fill: none; stroke: #1d6a5a; stroke-width: 3; marker-end: url(#arrow); }
+.dimline { fill: none; stroke: #477269; stroke-width: 1.5; marker-start: url(#arrow); marker-end: url(#arrow); }
+.card { fill: #f0f7f4; stroke: #bbd0c8; stroke-width: 2; }
+</style>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 Z" fill="#477269"/></marker></defs>
+<rect width="1200" height="575" fill="#fff"/>
+<rect width="1200" height="8" fill="#1d6a5a"/>
+<text x="42" y="57" text-anchor="start" class="title"><tspan x="42" dy="0">J1708 / J1587 receiver</tspan></text>
+<text x="42" y="88" text-anchor="start" class="subtitle"><tspan x="42" dy="0">Interface drawing · J1708-RX-R01 · Routed · CAD checks pass · fixture testing pending</tspan></text>
+<path d="M42 109 L1158 109" class="line"/>
+<text x="42" y="148" text-anchor="start" class="section"><tspan x="42" dy="0">Functional path</tspan></text>
+<rect x="42.0" y="164" width="198.4" height="105" rx="9" class="card"/>
+<text x="141.2" y="201" text-anchor="middle" class="label"><tspan x="141.2" dy="0">Differential</tspan><tspan x="141.2" dy="20">J1708 waveform</tspan><tspan x="141.2" dy="20">fixture</tspan></text>
+<path d="M244.4 216 L265.4 216" class="signal"/>
+<rect x="271.4" y="164" width="198.4" height="105" rx="9" class="card"/>
+<text x="370.59999999999997" y="211" text-anchor="middle" class="label"><tspan x="370.59999999999997" dy="0">SN65HVD37D input</tspan><tspan x="370.59999999999997" dy="20">A/B</tspan></text>
+<path d="M473.79999999999995 216 L494.79999999999995 216" class="signal"/>
+<rect x="500.8" y="164" width="198.4" height="105" rx="9" class="card"/>
+<text x="600.0" y="211" text-anchor="middle" class="label"><tspan x="600.0" dy="0">Logic-level</tspan><tspan x="600.0" dy="20">receive output</tspan></text>
+<path d="M703.2 216 L724.2 216" class="signal"/>
+<rect x="730.2" y="164" width="198.4" height="105" rx="9" class="card"/>
+<text x="829.4000000000001" y="211" text-anchor="middle" class="label"><tspan x="829.4000000000001" dy="0">External isolated</tspan><tspan x="829.4000000000001" dy="20">recorder</tspan></text>
+<path d="M932.6 216 L953.6 216" class="signal"/>
+<rect x="959.6" y="164" width="198.4" height="105" rx="9" class="card"/>
+<text x="1058.8" y="211" text-anchor="middle" class="label"><tspan x="1058.8" dy="0">Offline J1587</tspan><tspan x="1058.8" dy="20">decoder</tspan></text>
+<text x="42" y="298" text-anchor="start" class="section"><tspan x="42" dy="0">External interfaces</tspan></text>
+<rect x="42" y="314" width="548" height="150" rx="9" class="card"/>
+<text x="59" y="343" text-anchor="start" class="label"><tspan x="59" dy="0">J1</tspan></text>
+<text x="59" y="370" text-anchor="start" class=""><tspan x="59" dy="0">Differential signal generator bench input</tspan></text>
+<text x="59" y="398" text-anchor="start" class="contact"><tspan x="59" dy="0">1 FIXTURE_A  ·  2 FIXTURE_B  ·  3 FIXTURE_GND</tspan></text>
+<rect x="609" y="314" width="548" height="150" rx="9" class="card"/>
+<text x="626" y="343" text-anchor="start" class="label"><tspan x="626" dy="0">J2</tspan></text>
+<text x="626" y="370" text-anchor="start" class=""><tspan x="626" dy="0">3.3 V fixture supply and receive data to qualified</tspan><tspan x="626" dy="22">recorder</tspan></text>
+<text x="626" y="420" text-anchor="start" class="contact"><tspan x="626" dy="0">1 ISOLATED_BENCH_3V3  ·  2 RECEIVE_DATA  ·  3</tspan><tspan x="626" dy="19">FIXTURE_GND  ·  4 FIXTURE_GND</tspan></text>
+<text x="42" y="500" text-anchor="start" class="section"><tspan x="42" dy="0">Qualification status</tspan></text>
+<text x="42" y="531" text-anchor="start" class="note"><tspan x="42" dy="0">KiCad 10.0.5 ERC, DRC, opens and schematic parity are all zero.</tspan></text>
+</svg>

@@ -2,6 +2,8 @@
 
 Revision **R02**. Status **CAD verified · bench pending**.
 
+[![Module interface drawing](interface-sheet.svg)](interface-sheet.svg)
+
 ```mermaid
 flowchart LR
     N0["Two separate CAN field taps"]
@@ -29,6 +31,7 @@ flowchart LR
 ## KiCad drawings
 
 - [Native PCB](../../../hardware/expansion/CAN34-R02/CAN34-R02.kicad_pcb)
+- [Dimensioned front and back placement](pcb-placement.svg)
 - [Schematic PDF](schematic.pdf)
 - [Net, pad, route width, layer and via inventory](routed-nets.csv)
 - [F.Cu copper](copper-f-cu.svg)

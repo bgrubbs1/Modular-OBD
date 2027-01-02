@@ -22,6 +22,19 @@ python -B tools/sync_module_packages.py --cad
 
 The CAD form uses the installed KiCad CLI and its Python bindings. It regenerates schematic PDFs, individual copper plots, and route inventories for modules with a PCB. The route CSV is a CAD inventory. DRC and electrical timing or current qualification use separate evidence. The existing [Fusion refresh add-in](../mechanical/README.md#open-the-current-version-in-fusion) pins the model and SHA-256 manifest to the same repository commit.
 
+## Module drawing sheets
+
+Generate the SVG interface drawings from the module specs. Add the dimensioned front and back placement sheets using the KiCad Python interpreter.
+
+~~~powershell
+python -B tools/render_module_drawings.py
+$kicadCli = (Get-Command kicad-cli).Source
+$kicadPython = Join-Path (Split-Path -Parent $kicadCli) 'python.exe'
+& $kicadPython -B tools/render_module_drawings.py --cad
+~~~
+
+Each PCB placement sheet includes the native board dimensions and source SHA-256. The interface sheets carry the current design status and show the specified functional path and contacts. GitHub Pages publishes these files from each module's `drawings` directory.
+
 ## Manufacturer materials
 
 ```powershell

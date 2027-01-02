@@ -2,6 +2,8 @@
 
 Revision **R06B**. Status **CAD verified · bench pending**.
 
+[![Module interface drawing](interface-sheet.svg)](interface-sheet.svg)
+
 ```mermaid
 flowchart LR
     N0["M0 UART log source"]
@@ -26,6 +28,7 @@ flowchart LR
 ## KiCad drawings
 
 - [Native PCB](../../../hardware/R06B/M0-R06B-STACK.kicad_pcb)
+- [Dimensioned front and back placement](pcb-placement.svg)
 - [Schematic PDF](schematic.pdf)
 - [Net, pad, route width, layer and via inventory](routed-nets.csv)
 - [F.Cu copper](copper-f-cu.svg)

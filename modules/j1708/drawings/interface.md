@@ -2,6 +2,8 @@
 
 Revision **J1708-RX-R01**. Status **Routed · CAD checks pass · fixture testing pending**.
 
+[![Module interface drawing](interface-sheet.svg)](interface-sheet.svg)
+
 ```mermaid
 flowchart LR
     N0["Differential J1708 waveform fixture"]
@@ -29,6 +31,7 @@ flowchart LR
 ## KiCad drawings
 
 - [Native PCB](../../../hardware/expansion/J1708-RX-R01/J1708-RX-R01.kicad_pcb)
+- [Dimensioned front and back placement](pcb-placement.svg)
 - [Schematic PDF](schematic.pdf)
 - [Net, pad, route width, layer and via inventory](routed-nets.csv)
 - [F.Cu copper](copper-f-cu.svg)

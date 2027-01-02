@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="825" viewBox="0 0 1200 825" role="img" aria-labelledby="title description">
+<title id="title">Heavy-truck J1939 Type II cable · Interface drawing</title>
+<desc id="description">Uses an existing isolated CAN receiver with the OEM-documented Deutsch diagnostic connector and primary J1939 pair.</desc>
+<style>
+text { fill: #22413c; font-family: "Segoe UI", Arial, sans-serif; font-size: 19px; }
+.title { font-size: 34px; font-weight: 700; }
+.subtitle { font-size: 19px; fill: #375b53; }
+.section { font-size: 23px; font-weight: 700; }
+.label { font-size: 18px; font-weight: 650; }
+.note { font-size: 16px; fill: #42645c; }
+.contact { font-size: 16px; font-family: Consolas, monospace; fill: #17534b; }
+.dimension { font-size: 19px; font-weight: 650; fill: #17534b; }
+.line { fill: none; stroke: #477269; stroke-width: 2; }
+.signal { fill: none; stroke: #1d6a5a; stroke-width: 3; marker-end: url(#arrow); }
+.dimline { fill: none; stroke: #477269; stroke-width: 1.5; marker-start: url(#arrow); marker-end: url(#arrow); }
+.card { fill: #f0f7f4; stroke: #bbd0c8; stroke-width: 2; }
+</style>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 Z" fill="#477269"/></marker></defs>
+<rect width="1200" height="825" fill="#fff"/>
+<rect width="1200" height="8" fill="#1d6a5a"/>
+<text x="42" y="57" text-anchor="start" class="title"><tspan x="42" dy="0">Heavy-truck J1939 Type II cable</tspan></text>
+<text x="42" y="88" text-anchor="start" class="subtitle"><tspan x="42" dy="0">Interface drawing · R01 · Drawing and wire list · OEM validation pending</tspan></text>
+<path d="M42 109 L1158 109" class="line"/>
+<text x="42" y="148" text-anchor="start" class="section"><tspan x="42" dy="0">Functional path</tspan></text>
+<rect x="42.0" y="164" width="255.75" height="105" rx="9" class="card"/>
+<text x="169.875" y="221" text-anchor="middle" class="label"><tspan x="169.875" dy="0">Vehicle Deutsch Type II</tspan></text>
+<path d="M301.75 216 L322.75 216" class="signal"/>
+<rect x="328.75" y="164" width="255.75" height="105" rx="9" class="card"/>
+<text x="456.625" y="211" text-anchor="middle" class="label"><tspan x="456.625" dy="0">Keyed passive three-</tspan><tspan x="456.625" dy="20">conductor harness</tspan></text>
+<path d="M588.5 216 L609.5 216" class="signal"/>
+<rect x="615.5" y="164" width="255.75" height="105" rx="9" class="card"/>
+<text x="743.375" y="211" text-anchor="middle" class="label"><tspan x="743.375" dy="0">Compatible isolated CAN</tspan><tspan x="743.375" dy="20">receiver</tspan></text>
+<path d="M875.25 216 L896.25 216" class="signal"/>
+<rect x="902.25" y="164" width="255.75" height="105" rx="9" class="card"/>
+<text x="1030.125" y="211" text-anchor="middle" class="label"><tspan x="1030.125" dy="0">J1939 decoding from</tspan><tspan x="1030.125" dy="20">records</tspan></text>
+<text x="42" y="298" text-anchor="start" class="section"><tspan x="42" dy="0">External interfaces</tspan></text>
+<rect x="42" y="314" width="548" height="147" rx="9" class="card"/>
+<text x="59" y="343" text-anchor="start" class="label"><tspan x="59" dy="0">Type II J1939-13 connector</tspan></text>
+<text x="59" y="370" text-anchor="start" class=""><tspan x="59" dy="0">Verify against the exact chassis drawing</tspan></text>
+<text x="59" y="398" text-anchor="start" class="contact"><tspan x="59" dy="0">C Primary CAN_H  ·  D Primary CAN_L  ·  A Field</tspan><tspan x="59" dy="19">return after OEM confirmation  ·  B Unwired ·</tspan><tspan x="59" dy="19">battery feed  ·  E Shield kept separate</tspan></text>
+<rect x="609" y="314" width="548" height="147" rx="9" class="card"/>
+<text x="626" y="343" text-anchor="start" class="label"><tspan x="626" dy="0">Isolated CAN three-contact field port</tspan></text>
+<text x="626" y="370" text-anchor="start" class=""><tspan x="626" dy="0">Use one channel only</tspan></text>
+<text x="626" y="398" text-anchor="start" class="contact"><tspan x="626" dy="0">1 CAN_H  ·  2 CAN_L  ·  3 Isolated channel return</tspan></text>
+<text x="42" y="489" text-anchor="start" class="section"><tspan x="42" dy="0">Wire schedule · proposed terminations</tspan></text>
+<rect x="42" y="505" width="1116" height="168" rx="9" class="card"/>
+<text x="64" y="532" text-anchor="start" class="label"><tspan x="64" dy="0">Deutsch Type II</tspan></text>
+<text x="1136" y="532" text-anchor="end" class="label"><tspan x="1136" dy="0">Isolated CAN field port</tspan></text>
+<text x="64" y="563" text-anchor="start" class="contact"><tspan x="64" dy="0">Cavity A</tspan></text>
+<path d="M166 558 L359 558" class="line"/>
+<text x="600" y="563" text-anchor="middle" class="label"><tspan x="600" dy="0">Isolated field return</tspan></text>
+<path d="M841 558 L1025 558" class="line"/>
+<text x="1136" y="563" text-anchor="end" class="contact"><tspan x="1136" dy="0">Pin 3</tspan></text>
+<text x="64" y="593" text-anchor="start" class="contact"><tspan x="64" dy="0">Cavity C</tspan></text>
+<path d="M166 588 L359 588" class="line"/>
+<text x="600" y="593" text-anchor="middle" class="label"><tspan x="600" dy="0">CAN high</tspan></text>
+<path d="M841 588 L1025 588" class="line"/>
+<text x="1136" y="593" text-anchor="end" class="contact"><tspan x="1136" dy="0">Pin 1</tspan></text>
+<text x="64" y="623" text-anchor="start" class="contact"><tspan x="64" dy="0">Cavity D</tspan></text>
+<path d="M166 618 L359 618" class="line"/>
+<text x="600" y="623" text-anchor="middle" class="label"><tspan x="600" dy="0">CAN low</tspan></text>
+<path d="M841 618 L1025 618" class="line"/>
+<text x="1136" y="623" text-anchor="end" class="contact"><tspan x="1136" dy="0">Pin 2</tspan></text>
+<text x="64" y="657" text-anchor="start" class="note"><tspan x="64" dy="0">Confirm cavity A is diagnostic ground. Battery and shield cavities remain empty.</tspan></text>
+<text x="42" y="729" text-anchor="start" class="section"><tspan x="42" dy="0">Qualification status</tspan></text>
+<text x="42" y="760" text-anchor="start" class="note"><tspan x="42" dy="0">Confirm year/model and chassis wiring. Check cavity keying, end-to-end continuity, unused positions, shield</tspan><tspan x="42" dy="21">disposition and no extra termination on a powered fixture.</tspan></text>
+</svg>

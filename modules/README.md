@@ -21,4 +21,4 @@ Each module has a branch linked from this catalogue. The 2027-01-01 KiCad rechec
 | [MOST media bus capture](most/README.md) | Interface · Interface drawing · target medium pending | [Drawings](most/drawings/interface.md) | [Sources](most/manufacturer/README.md) | [module/most](https://github.com/bgrubbs1/Modular-OBD/tree/module/most/modules/most) |
 | [Auxiliary sensors and RF reception](sensors/README.md) | Interface · Interface drawing · sensor selection pending | [Drawings](sensors/drawings/interface.md) | [Sources](sensors/manufacturer/README.md) | [module/sensors](https://github.com/bgrubbs1/Modular-OBD/tree/module/sensors/modules/sensors) |
 
-[Module development and MCP tools](../docs/module-development.md)
+[Browse the module drawing gallery](https://bgrubbs1.github.io/Modular-OBD/modules/) · [Module development and MCP tools](../docs/module-development.md)

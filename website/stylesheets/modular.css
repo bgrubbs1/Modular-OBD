@@ -72,8 +72,39 @@
   overflow-x: auto;
 }
 
+.md-typeset .module-gallery {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1rem;
+}
+
+.md-typeset .module-tile {
+  padding: 0.8rem;
+  border: 1px solid var(--obd-border);
+  border-radius: 0.55rem;
+  background: var(--obd-panel);
+}
+
+.md-typeset .module-tile img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 3 / 2;
+  object-fit: contain;
+  border: 1px solid var(--obd-border);
+  border-radius: 0.3rem;
+  background: #fff;
+}
+
+.md-typeset .module-plate {
+  display: block;
+  width: 100%;
+  border: 1px solid var(--obd-border);
+  border-radius: 0.3rem;
+  background: #fff;
+}
+
 @media (max-width: 40rem) {
-  .md-typeset .obd-hero, .md-typeset .cad-gallery {
+  .md-typeset .obd-hero, .md-typeset .cad-gallery, .md-typeset .module-gallery {
     grid-template-columns: 1fr;
   }
 }

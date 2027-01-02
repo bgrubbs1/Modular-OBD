@@ -2,6 +2,8 @@
 
 Revision **Interface**. Status **Interface drawing · exact vehicle identification pending**.
 
+[![Module interface drawing](interface-sheet.svg)](interface-sheet.svg)
+
 ```mermaid
 flowchart LR
     N0["Identified Polaris model and year"]

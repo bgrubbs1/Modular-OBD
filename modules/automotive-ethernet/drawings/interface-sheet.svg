@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="536" viewBox="0 0 1200 536" role="img" aria-labelledby="title description">
+<title id="title">Automotive Ethernet capture · Interface drawing</title>
+<desc id="description">Reserves separate 10BASE-T1S, 100BASE-T1 and 1000BASE-T1 front ends for a documented capture path.</desc>
+<style>
+text { fill: #22413c; font-family: "Segoe UI", Arial, sans-serif; font-size: 19px; }
+.title { font-size: 34px; font-weight: 700; }
+.subtitle { font-size: 19px; fill: #375b53; }
+.section { font-size: 23px; font-weight: 700; }
+.label { font-size: 18px; font-weight: 650; }
+.note { font-size: 16px; fill: #42645c; }
+.contact { font-size: 16px; font-family: Consolas, monospace; fill: #17534b; }
+.dimension { font-size: 19px; font-weight: 650; fill: #17534b; }
+.line { fill: none; stroke: #477269; stroke-width: 2; }
+.signal { fill: none; stroke: #1d6a5a; stroke-width: 3; marker-end: url(#arrow); }
+.dimline { fill: none; stroke: #477269; stroke-width: 1.5; marker-start: url(#arrow); marker-end: url(#arrow); }
+.card { fill: #f0f7f4; stroke: #bbd0c8; stroke-width: 2; }
+</style>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 Z" fill="#477269"/></marker></defs>
+<rect width="1200" height="536" fill="#fff"/>
+<rect width="1200" height="8" fill="#1d6a5a"/>
+<text x="42" y="57" text-anchor="start" class="title"><tspan x="42" dy="0">Automotive Ethernet capture</tspan></text>
+<text x="42" y="88" text-anchor="start" class="subtitle"><tspan x="42" dy="0">Interface drawing · no routed PCB</tspan></text>
+<path d="M42 109 L1158 109" class="line"/>
+<text x="42" y="148" text-anchor="start" class="section"><tspan x="42" dy="0">Functional path</tspan></text>
+<rect x="42.0" y="164" width="255.75" height="105" rx="9" class="card"/>
+<text x="169.875" y="201" text-anchor="middle" class="label"><tspan x="169.875" dy="0">Identified T1S /</tspan><tspan x="169.875" dy="20">100BASE-T1 /</tspan><tspan x="169.875" dy="20">1000BASE-T1 segment</tspan></text>
+<path d="M301.75 216 L322.75 216" class="signal"/>
+<rect x="328.75" y="164" width="255.75" height="105" rx="9" class="card"/>
+<text x="456.625" y="211" text-anchor="middle" class="label"><tspan x="456.625" dy="0">Suitable tap or</tspan><tspan x="456.625" dy="20">mirrored port</tspan></text>
+<path d="M588.5 216 L609.5 216" class="signal"/>
+<rect x="615.5" y="164" width="255.75" height="105" rx="9" class="card"/>
+<text x="743.375" y="211" text-anchor="middle" class="label"><tspan x="743.375" dy="0">Timestamped packet</tspan><tspan x="743.375" dy="20">capture</tspan></text>
+<path d="M875.25 216 L896.25 216" class="signal"/>
+<rect x="902.25" y="164" width="255.75" height="105" rx="9" class="card"/>
+<text x="1030.125" y="221" text-anchor="middle" class="label"><tspan x="1030.125" dy="0">Host protocol analysis</tspan></text>
+<text x="42" y="298" text-anchor="start" class="section"><tspan x="42" dy="0">External interfaces</tspan></text>
+<rect x="42" y="314" width="548" height="90" rx="9" class="card"/>
+<text x="59" y="343" text-anchor="start" class="label"><tspan x="59" dy="0">Target Ethernet MDI</tspan></text>
+<text x="59" y="370" text-anchor="start" class=""><tspan x="59" dy="0">Physical connector and profile determined by target</tspan></text>
+<rect x="609" y="314" width="548" height="90" rx="9" class="card"/>
+<text x="626" y="343" text-anchor="start" class="label"><tspan x="626" dy="0">Capture host</tspan></text>
+<text x="626" y="370" text-anchor="start" class=""><tspan x="626" dy="0">Bandwidth appropriate to the selected physical link</tspan></text>
+<text x="42" y="440" text-anchor="start" class="section"><tspan x="42" dy="0">Qualification status</tspan></text>
+<text x="42" y="471" text-anchor="start" class="note"><tspan x="42" dy="0">Pending exact speed/profile, topology, qualification, capture bandwidth, PHY sleep states, plant drawing and</tspan><tspan x="42" dy="21">physical fit.</tspan></text>
+</svg>

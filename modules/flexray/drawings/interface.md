@@ -2,6 +2,8 @@
 
 Revision **Interface**. Status **Interface drawing · no routed PCB**.
 
+[![Module interface drawing](interface-sheet.svg)](interface-sheet.svg)
+
 ```mermaid
 flowchart LR
     N0["FlexRay A or B"]

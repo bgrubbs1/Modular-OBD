@@ -2,6 +2,8 @@
 
 Revision **R01**. Status **Drawing and wire list · OEM validation pending**.
 
+[![Module interface drawing](interface-sheet.svg)](interface-sheet.svg)
+
 ```mermaid
 flowchart LR
     N0["Vehicle Deutsch Type II"]

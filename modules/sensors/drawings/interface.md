@@ -2,6 +2,8 @@
 
 Revision **Interface**. Status **Interface drawing · sensor selection pending**.
 
+[![Module interface drawing](interface-sheet.svg)](interface-sheet.svg)
+
 ```mermaid
 flowchart LR
     N0["Optional sensor or receive antenna"]

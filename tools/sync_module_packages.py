@@ -12,6 +12,8 @@ import re
 import shutil
 import subprocess
 
+from render_module_drawings import interface_sheet
+
 
 ROOT = Path(__file__).resolve().parents[1]
 REPO = "https://github.com/bgrubbs1/Modular-OBD"
@@ -47,6 +49,7 @@ def ports_table(ports):
 
 def drawings(module, folder, cad):
     figures = folder / "drawings"
+    write(figures / "interface-sheet.svg", interface_sheet(module))
     nodes = [f'    N{i}["{name.replace(chr(34), chr(39))}"]' for i, name in enumerate(module["flow"])]
     for i in range(1, len(module["flow"])):
         nodes.append(f"    N{i - 1} --> N{i}")
@@ -54,6 +57,8 @@ def drawings(module, folder, cad):
         f"# {module['title']} interface drawing",
         "",
         f"Revision **{module['revision']}**. Status **{module['status']}**.",
+        "",
+        "[![Module interface drawing](interface-sheet.svg)](interface-sheet.svg)",
         "",
         "'''mermaid",
         "flowchart LR",
@@ -76,6 +81,7 @@ def drawings(module, folder, cad):
             "## KiCad drawings",
             "",
             f"- [Native PCB](../../../{native.as_posix()})",
+            "- [Dimensioned front and back placement](pcb-placement.svg)",
             "- [Schematic PDF](schematic.pdf)",
             "- [Net, pad, route width, layer and via inventory](routed-nets.csv)",
             *[f"- [{layer} copper](copper-{layer.lower().replace('.', '-')}.svg)" for layer in layers],
