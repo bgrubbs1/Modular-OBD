@@ -35,6 +35,13 @@
   background: var(--obd-panel);
 }
 
+.md-typeset .obd-stack {
+  display: grid;
+  grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr);
+  align-items: center;
+  gap: clamp(1rem, 3vw, 1.75rem);
+}
+
 .md-typeset .obd-render img, .md-typeset .cad-gallery img {
   display: block;
   width: 100%;
@@ -104,7 +111,7 @@
 }
 
 @media (max-width: 40rem) {
-  .md-typeset .obd-hero, .md-typeset .cad-gallery, .md-typeset .module-gallery {
+  .md-typeset .obd-hero, .md-typeset .obd-stack, .md-typeset .cad-gallery, .md-typeset .module-gallery {
     grid-template-columns: 1fr;
   }
 }

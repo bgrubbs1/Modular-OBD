@@ -117,7 +117,7 @@ def module_catalogue(modules, revision):
     lines = [
         "# Module drawings",
         "",
-        "Browse placement drawings, schematics, copper plots, harness drawings, and interface sheets by module.",
+        f"These {len(modules)} engineering entries cover individual PCBs, harnesses, and interface studies. [See the five GrubBlox block families](../index.md#the-physical-roadmap).",
         "",
         f"[System logic and setup](logic.md) · [Choose a configuration](choose.md) · [GitHub files and branches]({REPOSITORY}/tree/{revision}/modules)",
         "",
@@ -289,6 +289,7 @@ def assemble_source(staging, revision, release):
         "{{SOURCE_URL}}": REPOSITORY,
         "{{REVISION}}": revision,
         "{{SHORT_REVISION}}": revision[:7],
+        "{{MODULE_ENTRY_COUNT}}": str(len(modules)),
         "{{SOFTWARE_TAG}}": tag,
         "{{SOFTWARE_DOWNLOAD}}": download,
     }
