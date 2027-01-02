@@ -1,6 +1,27 @@
 # GrubBUS
 
-GrubBUS is a modular USB system for recording vehicle network traffic. Its M0 Base Block is a compact, two-board USB vehicle-data acquisition prototype. The R06A carrier has two isolated CAN FD channels and is designed for direct USB-C capture to a computer. The R06B companion mates with an optional Arduino UNO Q for local decoding, logging, and analysis.
+<img src="media/grubbus-mark.png" width="96" height="96" align="right" alt="GrubBUS badge combining an OBD plug and stacked circuit boards">
+
+GrubBUS is a stackable, listen-only vehicle-network capture prototype. The two-board M0 Base Block is designed to record up to two isolated Classical CAN or CAN FD channels over USB-C. The optional Arduino UNO Q is the planned headless logging host. **Live-vehicle testing is pending.**
+
+## Verified now
+
+- **PCB designs.** The M0 base and four routed add-on or bench boards passed KiCad electrical, routing, and schematic parity checks. [Native KiCad reports](docs/evidence/kicad-recheck-20270101/README.md)
+- **Capture software.** The software path delivered all 448 synthetic test frames to CANExplorer. USB Capture v0.2.0 includes Windows launchers, session loss reporting, and offline CSV and optional DBC analysis. [Windows release](https://github.com/bgrubbs1/Modular-OBD-Software/releases/tag/v0.2.0) · [R06 firmware](firmware/m0-r06/README.md) · [Software credits](https://github.com/bgrubbs1/Modular-OBD-Software/blob/v0.2.0/CREDITS.md)
+- **Mechanical CAD.** The nominal fit model uses the official UNO Q geometry. [Fit measurements](docs/verification.md)
+
+Bench qualification covers bus loading, termination, and behavior during startup, reset, and power loss. [Bench plan](docs/four-channel-bench.md)
+
+## Milestone ladder
+
+The populated-hardware milestones are pending.
+
+1. **Two CAN channels over USB.** Populate M0 and match both USB receive streams to known frames on an isolated bench fixture.
+2. **Four simultaneous CAN channels.** Add CAN34 and its qualified supplies. Verify all four isolated streams and measure timing and frame loss.
+3. **Headless UNO Q logging.** Verify the one-way log link and confirm that the separately powered UNO Q can record without a tethered computer.
+4. **Protocol blocks and power pancakes.** Qualify the J1850 and J1708 receivers and the vehicle-specific J1939 harness. Develop LIN/K-line and automotive Ethernet capture, and qualify the planned 18 V and 24 V power layers.
+
+## M0 Base Block
 
 ![Standalone Modular OBD R06 prototype, showing the current boards and the J1962 plug](media/modular-obd-r06-standalone.png)
 
@@ -10,10 +31,6 @@ GrubBUS is a modular USB system for recording vehicle network traffic. Its M0 Ba
 | --- | --- | --- | --- |
 | [R06A](hardware/R06A/M0-R06A-USB-CAN.kicad_pro) | Nuvoton M463SGCAE, USB-C, two isolated CAN FD channels, J1962 plug | 80.00 × 53.34 × 1.60 mm | 4 |
 | [R06B](hardware/R06B/M0-R06B-STACK.kicad_pro) | Stack connector, UNO Q mating headers, isolated one-way log link | 61.50 × 53.34 × 1.60 mm | 2 |
-
-Both boards passed the KiCad 10.0.5 electrical, routing, and schematic parity recheck. Standalone USB on populated hardware, physical mating, and vehicle operation still need bench validation. [Native KiCad reports](docs/evidence/kicad-recheck-20270101/README.md#r06-base)
-
-USB Capture v0.2.0 has one-, two-, and four-channel Windows launchers, session loss reporting, and offline CSV and optional DBC analysis. The companion R06 firmware and host software preserved all 448 synthetic frames in CANExplorer. [Windows release](https://github.com/bgrubbs1/Modular-OBD-Software/releases/tag/v0.2.0) · [R06 firmware](firmware/m0-r06/README.md) · [Software source and credits](https://github.com/bgrubbs1/Modular-OBD-Software/blob/v0.2.0/CREDITS.md)
 
 [GrubBUS homepage and power guide](https://bgrubbs1.github.io/Modular-OBD/) · [System logic and setup](docs/module-logic.md) · [Module flowchart](https://bgrubbs1.github.io/Modular-OBD/modules/choose/)
 

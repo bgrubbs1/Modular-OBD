@@ -7,6 +7,7 @@
   --md-typeset-a-color: #126653;
   --md-accent-fg-color: #007657;
   --obd-panel: #eef3f1;
+  --obd-hero-panel: #f8f5ea;
   --obd-border: #d9e4df;
 }
 
@@ -15,6 +16,7 @@
   --md-typeset-a-color: #79d8bd;
   --md-accent-fg-color: #99e7cf;
   --obd-panel: #202f2e;
+  --obd-hero-panel: #26352f;
   --obd-border: #3f5450;
 }
 
@@ -22,6 +24,23 @@
   color: var(--md-default-fg-color);
   font-weight: 700;
   letter-spacing: -0.025em;
+}
+
+.md-typeset .obd-title {
+  display: flex;
+  align-items: center;
+  gap: 0.85rem;
+  margin-bottom: 1.25rem;
+}
+
+.md-typeset .obd-title h1, .md-typeset .obd-title p {
+  margin: 0;
+}
+
+.md-typeset .obd-mark {
+  display: block;
+  width: clamp(3.5rem, 8vw, 4.8rem);
+  height: auto;
 }
 
 .md-typeset .obd-hero {
@@ -32,7 +51,7 @@
   padding: clamp(1rem, 3vw, 1.75rem);
   border: 1px solid var(--obd-border);
   border-radius: 0.75rem;
-  background: var(--obd-panel);
+  background: var(--obd-hero-panel);
 }
 
 .md-typeset .obd-stack {
