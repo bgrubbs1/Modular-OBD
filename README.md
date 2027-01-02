@@ -1,6 +1,6 @@
-# Modular OBD
+# GrubBUS
 
-GrubBlox is the stackable hardware system for Modular OBD. Its M0 Base Block is a compact, two-board USB vehicle-data acquisition prototype. The R06A carrier has two isolated CAN FD channels and is designed for direct USB-C capture to a computer. The R06B companion mates with an optional Arduino UNO Q for local decoding, logging, and analysis.
+GrubBUS is a modular USB system for recording vehicle network traffic. Its M0 Base Block is a compact, two-board USB vehicle-data acquisition prototype. The R06A carrier has two isolated CAN FD channels and is designed for direct USB-C capture to a computer. The R06B companion mates with an optional Arduino UNO Q for local decoding, logging, and analysis.
 
 ![Standalone Modular OBD R06 prototype, showing the current boards and the J1962 plug](media/modular-obd-r06-standalone.png)
 
@@ -15,7 +15,7 @@ Both boards passed the KiCad 10.0.5 electrical, routing, and schematic parity re
 
 USB Capture v0.2.0 has one-, two-, and four-channel Windows launchers, session loss reporting, and offline CSV and optional DBC analysis. The companion R06 firmware and host software preserved all 448 synthetic frames in CANExplorer. [Windows release](https://github.com/bgrubbs1/Modular-OBD-Software/releases/tag/v0.2.0) · [R06 firmware](firmware/m0-r06/README.md) · [Software source and credits](https://github.com/bgrubbs1/Modular-OBD-Software/blob/v0.2.0/CREDITS.md)
 
-[GrubBlox homepage and power guide](https://bgrubbs1.github.io/Modular-OBD/) · [System logic and setup](docs/module-logic.md) · [Module flowchart](https://bgrubbs1.github.io/Modular-OBD/modules/choose/)
+[GrubBUS homepage and power guide](https://bgrubbs1.github.io/Modular-OBD/) · [System logic and setup](docs/module-logic.md) · [Module flowchart](https://bgrubbs1.github.io/Modular-OBD/modules/choose/)
 
 ## Arduino UNO Q
 

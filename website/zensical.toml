@@ -1,6 +1,6 @@
 [project]
-site_name = "GrubBlox · Modular OBD"
-site_description = "GrubBlox is a modular OBD capture project with a standalone USB base, stackable function blocks, and optional power pancakes."
+site_name = "GrubBUS · Modular OBD"
+site_description = "GrubBUS is a modular OBD capture project with a standalone USB base, stackable function blocks, and optional power pancakes."
 site_url = "https://bgrubbs1.github.io/Modular-OBD/"
 docs_dir = "docs"
 site_dir = "site"

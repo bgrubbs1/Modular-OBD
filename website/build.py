@@ -117,7 +117,7 @@ def module_catalogue(modules, revision):
     lines = [
         "# Module drawings",
         "",
-        f"These {len(modules)} engineering entries cover individual PCBs, harnesses, and interface studies. [See the five GrubBlox block families](../index.md#the-physical-roadmap).",
+        f"These {len(modules)} engineering entries cover individual PCBs, harnesses, and interface studies. [See the five GrubBUS block families](../index.md#the-physical-roadmap).",
         "",
         f"[System logic and setup](logic.md) · [Choose a configuration](choose.md) · [GitHub files and branches]({REPOSITORY}/tree/{revision}/modules)",
         "",
