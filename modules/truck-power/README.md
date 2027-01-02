@@ -4,7 +4,7 @@
 
 A separate dedicated power layer for an independently specified vehicle or bench supply, feeding regulated 5 V to AUX5.
 
-[Interface and routing drawings](drawings/interface.md) · [Manufacturer sources](manufacturer/README.md) · [MCP plugin](plugin.json) · [Skill](skills/modular-obd-truck-power/SKILL.md) · [Development branch](https://github.com/bgrubbs1/Modular-OBD/tree/module/truck-power/modules/truck-power)
+[How to use](USE.md) · [Interface and routing drawings](drawings/interface.md) · [Manufacturer sources](manufacturer/README.md) · [MCP plugin](plugin.json) · [Skill](skills/modular-obd-truck-power/SKILL.md) · [Development branch](https://github.com/bgrubbs1/Modular-OBD/tree/module/truck-power/modules/truck-power)
 
 ## Circuit and routing
 

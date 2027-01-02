@@ -121,6 +121,7 @@ def export_drawings(cli, native, figures, layers):
 
 def module_readme(module, folder):
     slug = module["id"]
+    use_link = "[How to use](USE.md) · " if (folder / "USE.md").is_file() else ""
     lines = [
         f"# {module['title']}",
         "",
@@ -128,7 +129,7 @@ def module_readme(module, folder):
         "",
         module["purpose"],
         "",
-        "[Interface and routing drawings](drawings/interface.md) · "
+        f"{use_link}[Interface and routing drawings](drawings/interface.md) · "
         "[Manufacturer sources](manufacturer/README.md) · [MCP plugin](plugin.json) · "
         f"[Skill](skills/{plugin_name(module)}/SKILL.md) · "
         f"[Development branch]({REPO}/tree/module/{slug}/modules/{slug})",

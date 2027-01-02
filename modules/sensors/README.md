@@ -4,7 +4,7 @@
 
 Reserves add-ons for independent sensor inputs, TPMS reception, GNSS/IMU and capture storage when the UNO Q alone cannot provide them.
 
-[Interface and routing drawings](drawings/interface.md) · [Manufacturer sources](manufacturer/README.md) · [MCP plugin](plugin.json) · [Skill](skills/modular-obd-sensors/SKILL.md) · [Development branch](https://github.com/bgrubbs1/Modular-OBD/tree/module/sensors/modules/sensors)
+[How to use](USE.md) · [Interface and routing drawings](drawings/interface.md) · [Manufacturer sources](manufacturer/README.md) · [MCP plugin](plugin.json) · [Skill](skills/modular-obd-sensors/SKILL.md) · [Development branch](https://github.com/bgrubbs1/Modular-OBD/tree/module/sensors/modules/sensors)
 
 ## Circuit and routing
 

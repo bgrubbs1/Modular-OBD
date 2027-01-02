@@ -78,15 +78,18 @@ def rewrite_links(markdown, source, destination, destinations, revision):
         mapped = destinations.get(path)
         if mapped is None and location.is_dir():
             mapped = destinations.get(posixpath.join(path, "README.md"))
+        fragment = link.fragment
         if mapped is not None:
-            url = posixpath.relpath(mapped, posixpath.dirname(destination) or ".")
+            target, _, anchor = mapped.partition("#")
+            fragment = fragment or anchor
+            url = "" if target == destination and fragment else posixpath.relpath(target, posixpath.dirname(destination) or ".")
         else:
             view = "tree" if location.is_dir() else "blob"
             url = f"{REPOSITORY}/{view}/{revision}/{quote(path)}"
         if link.query:
             url += "?" + link.query
-        if link.fragment:
-            url += "#" + link.fragment
+        if fragment:
+            url += "#" + fragment
         return url
 
     return MARKDOWN_LINK.sub(replace, markdown)
@@ -116,7 +119,7 @@ def module_catalogue(modules, revision):
         "",
         "Browse placement drawings, schematics, copper plots, harness drawings, and interface sheets by module.",
         "",
-        f"[Choose a configuration](choose.md) · [GitHub files and branches]({REPOSITORY}/tree/{revision}/modules)",
+        f"[System logic and setup](logic.md) · [Choose a configuration](choose.md) · [GitHub files and branches]({REPOSITORY}/tree/{revision}/modules)",
         "",
     ]
     for group, entries in groups.items():
@@ -136,6 +139,8 @@ def module_catalogue(modules, revision):
                 f"[**{title}**](boards/{slug}.md)",
                 "",
                 f'{module["revision"]} · {module["status"]}',
+                "",
+                f'[How to use](boards/{slug}.md#how-to-use){{ aria-label="How to use {title}" }}',
                 "",
                 "</div>",
                 "",
@@ -193,6 +198,7 @@ def assemble_source(staging, revision, release):
     evidence_path = evidence.relative_to(ROOT).as_posix()
     pages = {
         "docs/choose-a-module.md": "modules/choose.md",
+        "docs/module-logic.md": "modules/logic.md",
         "modules/README.md": "modules/index.md",
         "mechanical/README.md": "hardware/cad.md",
         "docs/assembly.md": "hardware/assembly.md",
@@ -208,6 +214,7 @@ def assemble_source(staging, revision, release):
         pages[f"modules/{slug}/drawings/interface.md"] = f"modules/interfaces/{slug}.md"
 
     assets = {f"media/{name}": f"media/{name}" for name in CAD_RENDERS.values()}
+    assets["docs/fixtures/modular-obd-example.log"] = "files/examples/modular-obd-example.log"
     assets.update({path: f"files/bom/{Path(path).name}" for path in BOM_SOURCES.values()})
     assets.update({
         item.relative_to(ROOT).as_posix(): f"files/kicad/{item.name}"
@@ -230,7 +237,8 @@ def assemble_source(staging, revision, release):
         })
         if source := module["artifacts"].get("Wire schedule"):
             assets[source] = f"files/modules/{slug}/{Path(source).name}"
-    destinations = pages | assets
+    guides = {f"modules/{slug}/USE.md": f"modules/boards/{slug}.md#how-to-use" for slug in by_id}
+    destinations = pages | assets | guides
 
     for source, destination in assets.items():
         target = staging / destination
@@ -246,7 +254,10 @@ def assemble_source(staging, revision, release):
             slug = Path(destination).stem
             introduction, separator, details = content.partition("## Circuit and routing\n")
             section = module_drawing_section(by_id[slug], drawing_assets[slug])
-            content = introduction.rstrip() + "\n\n" + section + "\n" + separator + details
+            guide_source = f"modules/{slug}/USE.md"
+            guide = (ROOT / guide_source).read_text(encoding="utf-8").removeprefix("# How to use\n")
+            guide = rewrite_links(guide, guide_source, destination, destinations, revision)
+            content = f"{introduction.rstrip()}\n\n{section}\n## How to use\n\n{guide.strip()}\n\n{separator}{details}"
         elif destination == "hardware/cad.md":
             cards = "\n</div>\n<div markdown=\"1\">\n\n".join(
                 f'[![{label}](../media/{name}){{ loading=lazy }}](../media/{name})\n\n{label}'

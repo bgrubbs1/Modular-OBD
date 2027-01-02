@@ -4,7 +4,7 @@
 
 Carries M0 log data in one direction to the optional UNO Q and locates its physical mating features.
 
-[Interface and routing drawings](drawings/interface.md) · [Manufacturer sources](manufacturer/README.md) · [MCP plugin](plugin.json) · [Skill](skills/modular-obd-r06b/SKILL.md) · [Development branch](https://github.com/bgrubbs1/Modular-OBD/tree/module/r06b/modules/r06b)
+[How to use](USE.md) · [Interface and routing drawings](drawings/interface.md) · [Manufacturer sources](manufacturer/README.md) · [MCP plugin](plugin.json) · [Skill](skills/modular-obd-r06b/SKILL.md) · [Development branch](https://github.com/bgrubbs1/Modular-OBD/tree/module/r06b/modules/r06b)
 
 ## Circuit and routing
 

@@ -4,7 +4,7 @@
 
 Captures legacy heavy-truck J1708 serial traffic through a dedicated, low-loading receive-only path.
 
-[Interface and routing drawings](drawings/interface.md) · [Manufacturer sources](manufacturer/README.md) · [MCP plugin](plugin.json) · [Skill](skills/modular-obd-j1708/SKILL.md) · [Development branch](https://github.com/bgrubbs1/Modular-OBD/tree/module/j1708/modules/j1708)
+[How to use](USE.md) · [Interface and routing drawings](drawings/interface.md) · [Manufacturer sources](manufacturer/README.md) · [MCP plugin](plugin.json) · [Skill](skills/modular-obd-j1708/SKILL.md) · [Development branch](https://github.com/bgrubbs1/Modular-OBD/tree/module/j1708/modules/j1708)
 
 ## Circuit and routing
 

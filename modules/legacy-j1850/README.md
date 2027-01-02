@@ -4,7 +4,7 @@
 
 Separates the Ford two-wire PWM receive path from GM Class 2 single-wire VPW.
 
-[Interface and routing drawings](drawings/interface.md) · [Manufacturer sources](manufacturer/README.md) · [MCP plugin](plugin.json) · [Skill](skills/modular-obd-legacy-j1850/SKILL.md) · [Development branch](https://github.com/bgrubbs1/Modular-OBD/tree/module/legacy-j1850/modules/legacy-j1850)
+[How to use](USE.md) · [Interface and routing drawings](drawings/interface.md) · [Manufacturer sources](manufacturer/README.md) · [MCP plugin](plugin.json) · [Skill](skills/modular-obd-legacy-j1850/SKILL.md) · [Development branch](https://github.com/bgrubbs1/Modular-OBD/tree/module/legacy-j1850/modules/legacy-j1850)
 
 ## Circuit and routing
 

@@ -4,7 +4,7 @@
 
 Adds two separate isolated CAN FD receive paths to the two on the base.
 
-[Interface and routing drawings](drawings/interface.md) · [Manufacturer sources](manufacturer/README.md) · [MCP plugin](plugin.json) · [Skill](skills/modular-obd-can34/SKILL.md) · [Development branch](https://github.com/bgrubbs1/Modular-OBD/tree/module/can34/modules/can34)
+[How to use](USE.md) · [Interface and routing drawings](drawings/interface.md) · [Manufacturer sources](manufacturer/README.md) · [MCP plugin](plugin.json) · [Skill](skills/modular-obd-can34/SKILL.md) · [Development branch](https://github.com/bgrubbs1/Modular-OBD/tree/module/can34/modules/can34)
 
 ## Circuit and routing
 

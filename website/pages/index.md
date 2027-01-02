@@ -5,7 +5,7 @@
 
 Modular OBD is a compact vehicle-data capture prototype. The M0 base has two isolated CAN FD receive channels and connects directly to a computer over USB-C. Add the Arduino UNO Q for local logging or CAN34 for two more independent buses.
 
-[Choose a module](modules/choose.md){ .md-button .md-button--primary }
+[System logic and setup](modules/logic.md){ .md-button .md-button--primary }
 [Get Windows capture](software/index.md){ .md-button }
 
 </div>

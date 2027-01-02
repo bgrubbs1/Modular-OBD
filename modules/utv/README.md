@@ -4,7 +4,7 @@
 
 Reuses an isolated CAN port where a known Polaris diagnostic connector exposes the target bus.
 
-[Interface and routing drawings](drawings/interface.md) · [Manufacturer sources](manufacturer/README.md) · [MCP plugin](plugin.json) · [Skill](skills/modular-obd-utv/SKILL.md) · [Development branch](https://github.com/bgrubbs1/Modular-OBD/tree/module/utv/modules/utv)
+[How to use](USE.md) · [Interface and routing drawings](drawings/interface.md) · [Manufacturer sources](manufacturer/README.md) · [MCP plugin](plugin.json) · [Skill](skills/modular-obd-utv/SKILL.md) · [Development branch](https://github.com/bgrubbs1/Modular-OBD/tree/module/utv/modules/utv)
 
 ## Circuit and routing
 

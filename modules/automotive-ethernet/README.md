@@ -4,7 +4,7 @@
 
 Reserves separate 10BASE-T1S, 100BASE-T1 and 1000BASE-T1 front ends for a documented capture path.
 
-[Interface and routing drawings](drawings/interface.md) · [Manufacturer sources](manufacturer/README.md) · [MCP plugin](plugin.json) · [Skill](skills/modular-obd-automotive-ethernet/SKILL.md) · [Development branch](https://github.com/bgrubbs1/Modular-OBD/tree/module/automotive-ethernet/modules/automotive-ethernet)
+[How to use](USE.md) · [Interface and routing drawings](drawings/interface.md) · [Manufacturer sources](manufacturer/README.md) · [MCP plugin](plugin.json) · [Skill](skills/modular-obd-automotive-ethernet/SKILL.md) · [Development branch](https://github.com/bgrubbs1/Modular-OBD/tree/module/automotive-ethernet/modules/automotive-ethernet)
 
 ## Circuit and routing
 

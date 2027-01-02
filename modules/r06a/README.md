@@ -4,7 +4,7 @@
 
 The base board captures two isolated CAN channels to a computer over its own USB-C port. The optional UNO Q is a second host for decoded or recorded data.
 
-[Interface and routing drawings](drawings/interface.md) · [Manufacturer sources](manufacturer/README.md) · [MCP plugin](plugin.json) · [Skill](skills/modular-obd-r06a/SKILL.md) · [Development branch](https://github.com/bgrubbs1/Modular-OBD/tree/module/r06a/modules/r06a)
+[How to use](USE.md) · [Interface and routing drawings](drawings/interface.md) · [Manufacturer sources](manufacturer/README.md) · [MCP plugin](plugin.json) · [Skill](skills/modular-obd-r06a/SKILL.md) · [Development branch](https://github.com/bgrubbs1/Modular-OBD/tree/module/r06a/modules/r06a)
 
 ## Circuit and routing
 

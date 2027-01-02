@@ -4,7 +4,7 @@
 
 Uses an existing isolated CAN receiver with the OEM-documented Deutsch diagnostic connector and primary J1939 pair.
 
-[Interface and routing drawings](drawings/interface.md) · [Manufacturer sources](manufacturer/README.md) · [MCP plugin](plugin.json) · [Skill](skills/modular-obd-truck-j1939/SKILL.md) · [Development branch](https://github.com/bgrubbs1/Modular-OBD/tree/module/truck-j1939/modules/truck-j1939)
+[How to use](USE.md) · [Interface and routing drawings](drawings/interface.md) · [Manufacturer sources](manufacturer/README.md) · [MCP plugin](plugin.json) · [Skill](skills/modular-obd-truck-j1939/SKILL.md) · [Development branch](https://github.com/bgrubbs1/Modular-OBD/tree/module/truck-j1939/modules/truck-j1939)
 
 ## Circuit and routing
 

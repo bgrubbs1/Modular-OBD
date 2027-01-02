@@ -4,7 +4,7 @@
 
 Reserves a physical layer and host path for CAN XL capture when an exact controller and PHY can be qualified.
 
-[Interface and routing drawings](drawings/interface.md) · [Manufacturer sources](manufacturer/README.md) · [MCP plugin](plugin.json) · [Skill](skills/modular-obd-can-xl/SKILL.md) · [Development branch](https://github.com/bgrubbs1/Modular-OBD/tree/module/can-xl/modules/can-xl)
+[How to use](USE.md) · [Interface and routing drawings](drawings/interface.md) · [Manufacturer sources](manufacturer/README.md) · [MCP plugin](plugin.json) · [Skill](skills/modular-obd-can-xl/SKILL.md) · [Development branch](https://github.com/bgrubbs1/Modular-OBD/tree/module/can-xl/modules/can-xl)
 
 ## Circuit and routing
 

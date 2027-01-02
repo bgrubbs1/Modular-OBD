@@ -4,7 +4,7 @@
 
 Reserves a dedicated isolated receive layer for a documented FlexRay segment.
 
-[Interface and routing drawings](drawings/interface.md) · [Manufacturer sources](manufacturer/README.md) · [MCP plugin](plugin.json) · [Skill](skills/modular-obd-flexray/SKILL.md) · [Development branch](https://github.com/bgrubbs1/Modular-OBD/tree/module/flexray/modules/flexray)
+[How to use](USE.md) · [Interface and routing drawings](drawings/interface.md) · [Manufacturer sources](manufacturer/README.md) · [MCP plugin](plugin.json) · [Skill](skills/modular-obd-flexray/SKILL.md) · [Development branch](https://github.com/bgrubbs1/Modular-OBD/tree/module/flexray/modules/flexray)
 
 ## Circuit and routing
 

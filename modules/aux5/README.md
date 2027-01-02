@@ -4,7 +4,7 @@
 
 Distributes an existing regulated 5 V supply to compatible boards with reverse-current blocking and current limiting.
 
-[Interface and routing drawings](drawings/interface.md) · [Manufacturer sources](manufacturer/README.md) · [MCP plugin](plugin.json) · [Skill](skills/modular-obd-aux5/SKILL.md) · [Development branch](https://github.com/bgrubbs1/Modular-OBD/tree/module/aux5/modules/aux5)
+[How to use](USE.md) · [Interface and routing drawings](drawings/interface.md) · [Manufacturer sources](manufacturer/README.md) · [MCP plugin](plugin.json) · [Skill](skills/modular-obd-aux5/SKILL.md) · [Development branch](https://github.com/bgrubbs1/Modular-OBD/tree/module/aux5/modules/aux5)
 
 ## Circuit and routing
 

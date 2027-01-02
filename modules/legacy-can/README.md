@@ -4,7 +4,7 @@
 
 Accommodates two legacy CAN physical layers where a high-speed differential CAN channel is unsuitable.
 
-[Interface and routing drawings](drawings/interface.md) · [Manufacturer sources](manufacturer/README.md) · [MCP plugin](plugin.json) · [Skill](skills/modular-obd-legacy-can/SKILL.md) · [Development branch](https://github.com/bgrubbs1/Modular-OBD/tree/module/legacy-can/modules/legacy-can)
+[How to use](USE.md) · [Interface and routing drawings](drawings/interface.md) · [Manufacturer sources](manufacturer/README.md) · [MCP plugin](plugin.json) · [Skill](skills/modular-obd-legacy-can/SKILL.md) · [Development branch](https://github.com/bgrubbs1/Modular-OBD/tree/module/legacy-can/modules/legacy-can)
 
 ## Circuit and routing
 
