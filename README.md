@@ -15,6 +15,8 @@ Both boards passed the KiCad 10.0.5 electrical, routing, and schematic parity re
 
 USB Capture v0.2.0 has one-, two-, and four-channel Windows launchers, session loss reporting, and offline CSV and optional DBC analysis. The companion R06 firmware and host software preserved all 448 synthetic frames in CANExplorer. [Windows release](https://github.com/bgrubbs1/Modular-OBD-Software/releases/tag/v0.2.0) · [R06 firmware](firmware/m0-r06/README.md) · [Software source and credits](https://github.com/bgrubbs1/Modular-OBD-Software/blob/v0.2.0/CREDITS.md)
 
+[Modular OBD documentation site](https://bgrubbs1.github.io/Modular-OBD/) · [Module flowchart](https://bgrubbs1.github.io/Modular-OBD/modules/choose/)
+
 ## Arduino UNO Q
 
 | Mated assembly | Exploded assembly |

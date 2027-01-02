@@ -1,0 +1,198 @@
+"""Build the Modular OBD GitHub Pages site from the current checkout.
+
+Usage: python website/build.py --output modular-obd-pages-preview
+"""
+
+import argparse
+import csv
+import json
+from pathlib import Path
+import posixpath
+import re
+import shutil
+import subprocess
+import sys
+from tempfile import TemporaryDirectory
+from urllib.parse import quote, unquote, urlsplit
+from urllib.request import Request, urlopen
+
+
+WEBSITE = Path(__file__).resolve().parent
+ROOT = WEBSITE.parent
+REPOSITORY = "https://github.com/bgrubbs1/Modular-OBD"
+SOFTWARE_REPOSITORY = "https://github.com/bgrubbs1/Modular-OBD-Software"
+WINDOWS_ARCHIVE = "Modular-OBD-USB-Capture-Windows.zip"
+KNOWN_TAG = "v0.2.0"
+MARKDOWN_LINK = re.compile(r"(?<=\]\()([^\s()]+)(?=\))")
+
+BOM_SOURCES = {
+    "R06A carrier · full design": "hardware/R06A/R06A-BOM.csv",
+    "R06A carrier · factory population": "manufacturing/R06A/R06A-Factory-BOM.csv",
+    "R06B stack companion · full design": "hardware/R06B/R06B-BOM.csv",
+    "R06B stack companion · factory population": "manufacturing/R06B/R06B-Factory-BOM.csv",
+    "CAN34-R02 · isolated CAN FD expansion": "hardware/expansion/CAN34-R02/CAN34-R02-BOM.csv",
+    "AUX5-R01 · regulated 5 V distribution": "hardware/expansion/AUX5-R01/AUX5-R01-BOM.csv",
+    "J1850-RX-R01 · bench receive fixture": "hardware/expansion/J1850-RX-R01/J1850-RX-R01-BOM.csv",
+    "J1708-RX-R01 · bench receive fixture": "hardware/expansion/J1708-RX-R01/J1708-RX-R01-BOM.csv",
+    "J1939 Type II · harness": "hardware/expansion/Truck-Type2-R01/Truck-Type2-R01-BOM.csv",
+}
+
+CAD_RENDERS = {
+    "Standalone R06": "modular-obd-r06-standalone.png",
+    "R06 mated to the official Arduino UNO Q": "modular-obd-r06-mated.png",
+    "Exploded assembly with UNO Q, R06A, R06B, and mounting hardware": "modular-obd-r06-exploded.png",
+}
+
+
+def select_release(refresh):
+    if refresh:
+        endpoint = "https://api.github.com/repos/bgrubbs1/Modular-OBD-Software/releases?per_page=12"
+        request = Request(endpoint, headers={"User-Agent": "Modular-OBD-Pages"})
+        try:
+            with urlopen(request, timeout=8) as response:
+                releases = json.load(response)
+            for release in releases:
+                tag = release["tag_name"]
+                if release["draft"] or not re.fullmatch(r"v[0-9]+\.[0-9]+\.[0-9]+(?:-[A-Za-z0-9.-]+)?", tag):
+                    continue
+                url = f"{SOFTWARE_REPOSITORY}/releases/download/{tag}/{WINDOWS_ARCHIVE}"
+                if any(asset["browser_download_url"] == url for asset in release["assets"]):
+                    return tag, url
+        except (OSError, ValueError, TypeError, KeyError) as error:
+            print(f"Using the verified software release because the public lookup failed: {error}", file=sys.stderr)
+    return KNOWN_TAG, f"{SOFTWARE_REPOSITORY}/releases/download/{KNOWN_TAG}/{WINDOWS_ARCHIVE}"
+
+
+def rewrite_links(markdown, source, destination, destinations, revision):
+    def replace(match):
+        link = urlsplit(match[0])
+        if link.scheme or link.netloc or not link.path:
+            return match[0]
+
+        path = posixpath.normpath(posixpath.join(posixpath.dirname(source), unquote(link.path)))
+        location = (ROOT / path).resolve()
+        if not location.is_relative_to(ROOT) or not location.exists():
+            raise ValueError(f"{source} has an unresolved link to {link.path}")
+
+        mapped = destinations.get(path)
+        if mapped is None and location.is_dir():
+            mapped = destinations.get(posixpath.join(path, "README.md"))
+        if mapped is not None:
+            url = posixpath.relpath(mapped, posixpath.dirname(destination) or ".")
+        else:
+            view = "tree" if location.is_dir() else "blob"
+            url = f"{REPOSITORY}/{view}/{revision}/{quote(path)}"
+        if link.query:
+            url += "?" + link.query
+        if link.fragment:
+            url += "#" + link.fragment
+        return url
+
+    return MARKDOWN_LINK.sub(replace, markdown)
+
+
+def assemble_source(staging, revision, release):
+    receipts = sorted(
+        directory for directory in (ROOT / "docs/evidence").glob("kicad-recheck-*")
+        if (directory / "README.md").is_file() and (directory / "manifest.json").is_file()
+    )
+    evidence = receipts[-1]
+    evidence_path = evidence.relative_to(ROOT).as_posix()
+    pages = {
+        "docs/choose-a-module.md": "modules/choose.md",
+        "modules/README.md": "modules/index.md",
+        "mechanical/README.md": "hardware/cad.md",
+        "docs/assembly.md": "hardware/assembly.md",
+        "manufacturing/README.md": "hardware/manufacturing.md",
+        f"{evidence_path}/README.md": "verification/kicad.md",
+        "docs/verification.md": "verification/base.md",
+        "docs/four-channel-bench.md": "verification/bench.md",
+    }
+    for module in sorted((ROOT / "modules").glob("*/README.md")):
+        pages[module.relative_to(ROOT).as_posix()] = f"modules/boards/{module.parent.name}.md"
+
+    assets = {f"media/{name}": f"media/{name}" for name in CAD_RENDERS.values()}
+    assets.update({path: f"files/bom/{Path(path).name}" for path in BOM_SOURCES.values()})
+    assets.update({
+        item.relative_to(ROOT).as_posix(): f"files/kicad/{item.name}"
+        for item in evidence.glob("*.json")
+    })
+    destinations = pages | assets
+
+    for source, destination in assets.items():
+        target = staging / destination
+        target.parent.mkdir(parents=True, exist_ok=True)
+        shutil.copyfile(ROOT / source, target)
+
+    for source, destination in pages.items():
+        original = (ROOT / source).read_text(encoding="utf-8")
+        content = rewrite_links(original, source, destination, destinations, revision)
+        if destination == "hardware/cad.md":
+            cards = "\n</div>\n<div markdown=\"1\">\n\n".join(
+                f'[![{label}](../media/{name}){{ loading=lazy }}](../media/{name})\n\n{label}'
+                for label, name in CAD_RENDERS.items()
+            )
+            heading, _, details = content.partition("\n")
+            content = f'{heading}\n\n<div class="cad-gallery" markdown="1">\n<div markdown="1">\n\n{cards}\n\n</div>\n</div>\n{details}'
+        target = staging / destination
+        target.parent.mkdir(parents=True, exist_ok=True)
+        target.write_text(content, encoding="utf-8", newline="\n")
+
+    rows = [
+        "# Bills of materials",
+        "",
+        "The design CSVs include the schematic parts. The R06A factory CSV excludes U1 and J8 for the quoted population.",
+        "",
+        "| Board or harness | CSV | Part rows |",
+        "| --- | --- | ---: |",
+    ]
+    for label, source in BOM_SOURCES.items():
+        with (ROOT / source).open(encoding="utf-8-sig", newline="") as file:
+            count = sum(1 for row in csv.DictReader(file) if any(row.values()))
+        rows.append(f"| {label} | [Download {Path(source).name}](../{assets[source]}) | {count} |")
+    rows.extend(["", "[Assembly and fabrication options](manufacturing.md) · [Module catalogue](../modules/index.md)", ""])
+    (staging / "hardware/boms.md").write_text("\n".join(rows), encoding="utf-8", newline="\n")
+
+    tag, download = release
+    variables = {
+        "{{SOURCE_URL}}": REPOSITORY,
+        "{{REVISION}}": revision,
+        "{{SHORT_REVISION}}": revision[:7],
+        "{{SOFTWARE_TAG}}": tag,
+        "{{SOFTWARE_DOWNLOAD}}": download,
+    }
+    for original, destination in {"index.md": "index.md", "software.md": "software/index.md"}.items():
+        content = (WEBSITE / "pages" / original).read_text(encoding="utf-8")
+        for key, value in variables.items():
+            content = content.replace(key, value)
+        target = staging / destination
+        target.parent.mkdir(parents=True, exist_ok=True)
+        target.write_text(content, encoding="utf-8", newline="\n")
+
+    (staging / "stylesheets").mkdir()
+    shutil.copyfile(WEBSITE / "stylesheets/modular.css", staging / "stylesheets/modular.css")
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--output", type=Path, required=True, help="path for a new site directory")
+    parser.add_argument("--refresh-software", action="store_true", help="read the current public Windows release")
+    args = parser.parse_args()
+    output = args.output.resolve()
+    if output.exists():
+        parser.error("Choose a new output directory")
+    revision = subprocess.check_output(["git", "rev-parse", "HEAD"], cwd=ROOT, text=True).strip()
+
+    with TemporaryDirectory(prefix="modular-obd-pages-") as temporary:
+        workspace = Path(temporary)
+        stage = workspace / "docs"
+        stage.mkdir()
+        assemble_source(stage, revision, select_release(args.refresh_software))
+        shutil.copyfile(WEBSITE / "zensical.toml", workspace / "zensical.toml")
+        subprocess.run([sys.executable, "-m", "zensical", "build", "--strict"], cwd=workspace, check=True)
+        shutil.copytree(workspace / "site", output)
+    print(f"Documentation built at {output}")
+
+
+if __name__ == "__main__":
+    main()

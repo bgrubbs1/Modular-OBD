@@ -1,0 +1,58 @@
+[project]
+site_name = "Modular OBD"
+site_description = "Hardware, modules, verified CAD, and USB capture software for Modular OBD"
+site_url = "https://bgrubbs1.github.io/Modular-OBD/"
+docs_dir = "docs"
+site_dir = "site"
+use_directory_urls = true
+extra_css = ["stylesheets/modular.css"]
+
+nav = [
+  { "Home" = "index.md" },
+  { "Modules" = [
+    { "Catalogue" = "modules/index.md" },
+    { "Choose a module" = "modules/choose.md" },
+  ] },
+  { "Hardware" = [
+    { "CAD and renders" = "hardware/cad.md" },
+    { "Bills of materials" = "hardware/boms.md" },
+    { "Assembly" = "hardware/assembly.md" },
+    { "Manufacturing" = "hardware/manufacturing.md" },
+  ] },
+  { "Verification" = [
+    { "KiCad results" = "verification/kicad.md" },
+    { "R06 base and fit" = "verification/base.md" },
+    { "Four-channel bench plan" = "verification/bench.md" },
+  ] },
+  { "Software" = "software/index.md" },
+  { "GitHub" = "https://github.com/bgrubbs1/Modular-OBD" },
+]
+
+[project.theme]
+variant = "classic"
+font = false
+features = ["navigation.tabs", "navigation.sections", "navigation.indexes", "navigation.top", "search.highlight"]
+
+[project.theme.icon]
+logo = "material/car"
+
+[[project.theme.palette]]
+scheme = "default"
+primary = "custom"
+accent = "teal"
+toggle = { icon = "material/weather-night", name = "Switch to dark mode" }
+
+[[project.theme.palette]]
+scheme = "slate"
+primary = "custom"
+accent = "teal"
+toggle = { icon = "material/weather-sunny", name = "Switch to light mode" }
+
+[project.markdown_extensions]
+attr_list = {}
+md_in_html = {}
+tables = {}
+toc = { permalink = true }
+pymdownx.superfences.custom_fences = [
+  { name = "mermaid", class = "mermaid", format = "pymdownx.superfences.fence_code_format" },
+]
